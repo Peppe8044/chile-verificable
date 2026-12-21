@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Versión 0.1.2 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Versión 0.1.3 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -17,12 +17,14 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-003 | Medioambiente | Los Bronces, expediente SMA D-310-2026; alerta sanitaria regional y medida de detención autorizada. | [Procedimiento en curso](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate. | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
+| CV-006 | Regulación ambiental | Retiro de 43 decretos el 12/03/2026; MMA reportó 11 reingresados al 16/11. | [Decisión actual documentada; legalidad por evaluar](casos/CV-006-decretos-ambientales.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
 ## Acceso
 - [Método, criterios de prueba y revisión](METODOLOGIA.md)
 - [Panorama y agenda nacional](AGENDA-NACIONAL.md)
+- [Matriz de atribución de actos y resultados a la gestión iniciada en marzo de 2026](MATRIZ-ATRIBUCION-2026.md)
 - [Marco jurídico y vías ciudadanas](ACCIONES-LEGALES.md)
 - [Modelos de solicitudes y fiscalización](SOLICITUDES.md) (borradores, no ingresados)
 - [Registro estructurado de fuentes](fuentes.csv)
@@ -33,4 +35,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cinco dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre seis dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

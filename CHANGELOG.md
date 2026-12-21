@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## 0.1.3 — 2026-12-21
+- Matriz de atribución desde el cambio de mando, diferenciando gestión actual, hechos anteriores, competencias y efectos.
+- CV-006: retiro documentado de 43 decretos del MMA, inventario trazable, respuestas oficiales y revisión de plazos legales en versiones respectivas.
+- Comparación interanual de empleo y resultados fiscales; no inferencia causal automática.
+- S-010 preparado y no ingresado; fuentes oficiales adicionales.
+
 ## 0.1.2 — 2026-12-21
 - Nuevo dossier CV-005: fraude de recursos públicos, tres estados procesales diferenciados y seguimiento de restitución.
 - Se precisan criterios de alerta de gravedad e intencionalidad y se refuerza CV-001 con requerimiento de antecedentes a Justicia y CV-003 con plazos de control SMA.

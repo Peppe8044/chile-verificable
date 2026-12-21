@@ -12,6 +12,7 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 | S-007 | CGR, CIC 20 y 21 | Borrador | — | Pedir seguimiento público |
 | S-008 | Defensoría Niñez, medidas | Borrador | — | Consultar antecedentes públicos |
 | S-009 | CDE / Minsal / SSMS, restitución y controles Hospital de Buin | Borrador | — | Verificar fallo y ejecutoria; consultar información pública sobre recuperación y medidas |
+| S-010 | MMA: expedientes y estado 43 decretos ambientales | Borrador | — | Contrastar estado de cada decreto y plazo vinculante |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -29,3 +30,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-002 y CV-004: sin cambio verificado de los estados vigentes en esta revisión focalizada; siguen pendientes antecedentes de seguimiento.
 - CV-003: incorporadas medidas SMA del 07/12 y plazos para contrastar cumplimiento; sin sentencia de fondo.
 - [CV-005](casos/CV-005-fraude-recursos-publicos.md): distinguir condena confirmada (Ejército), condena notificada por Fiscalía (Minsal) e investigación pendiente (Gobierno Regional Coquimbo). Dar seguimiento a restitución patrimonial y a controles institucionales. Ninguna atribución a toda una administración.
+
+## Revisión adicional 21/12/2026 — atribución de gestión
+- [Matriz](MATRIZ-ATRIBUCION-2026.md) incorporada para separar origen, competencias, acto actual, resultados y prueba pendiente.
+- [CV-006](casos/CV-006-decretos-ambientales.md) abierto con oficio original de retiro, respuesta ministerial 16/11, cambio legislativo de plazo e inventario de 43 decretos. No se acredita ilícito ni dolo; S-010 preparado, no ingresado.
