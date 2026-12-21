@@ -31,3 +31,10 @@ Usar tasas y denominadores equivalentes, periodos comparables, series con metodo
 
 ## Seguridad y privacidad
 Publicar solo fuentes públicas y datos agregados. Nunca cargar credenciales, RUN, identidades de niños/víctimas, historias clínicas, domicilios, evidencia reservada ni material que facilite hostigamiento. Ofrecer rectificación por issue con fuente y pasaje; denunciar hechos a canales institucionales, no a redes sociales.
+
+## Alertas por gravedad e intencionalidad
+- **Gravedad alta:** perjuicio público relevante, vulneración de derechos, riesgo actual para personas o incumplimiento concreto de deberes. Prioridad de seguimiento, no calificación penal.
+- **Indicio de intencionalidad:** antecedentes oficiales específicos sobre posible fraude, cohecho, ocultamiento deliberado u otra conducta intencional; distinguir la hipótesis de la entidad investigadora de lo acreditado.
+- **Condena reportada:** citar el tribunal, fecha, resultado, fuente, delitos y recursos; si el texto íntegro o la ejecutoria no están disponibles, declararlo. No inferir dolo de la institución, del mando o de la administración completa. Separar fecha de hechos, decisión administrativa y fallo judicial.
+- **Dolo acreditado:** utilizar esta etiqueta solo cuando se disponga de resolución judicial y fundamentos concretos pertinentes al elemento subjetivo y al sujeto; explicitar recursos o firmeza. El dolo civil y penal no se intercambian automáticamente; el [art. 44 del Código Civil](https://www.bcn.cl/leychile/Navegar?idNorma=172986&idParte=8717817&idVersion=2022-03-10) contiene una definición civil.
+- Las alertas deben indicar qué se sabe, qué falta, órgano competente, medidas correctivas, vías y plazos pertinentes. No duplicar acciones judicializadas sin hechos nuevos. Comunicar avances y rectificaciones, no repetir alertas sin cambios.

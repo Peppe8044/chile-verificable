@@ -11,6 +11,7 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 | S-006 | SMA/Minsal, monitoreo Mapocho | Borrador | — | Separar autoridades y acotar periodo |
 | S-007 | CGR, CIC 20 y 21 | Borrador | — | Pedir seguimiento público |
 | S-008 | Defensoría Niñez, medidas | Borrador | — | Consultar antecedentes públicos |
+| S-009 | CDE / Minsal / SSMS, restitución y controles Hospital de Buin | Borrador | — | Verificar fallo y ejecutoria; consultar información pública sobre recuperación y medidas |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -22,3 +23,9 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - [CV-003, Mapocho](https://github.com/Peppe8044/chile-verificable/issues/2)
 - [CV-004, probidad](https://github.com/Peppe8044/chile-verificable/issues/5)
 - [Inventario nacional](https://github.com/Peppe8044/chile-verificable/issues/3)
+
+## Revisión del 21/12/2026 — probidad y alertas
+- CV-001: precisar el posible atraso en responder a Defensoría; no se obtuvo fallo posterior ni resolución de CGR.
+- CV-002 y CV-004: sin cambio verificado de los estados vigentes en esta revisión focalizada; siguen pendientes antecedentes de seguimiento.
+- CV-003: incorporadas medidas SMA del 07/12 y plazos para contrastar cumplimiento; sin sentencia de fondo.
+- [CV-005](casos/CV-005-fraude-recursos-publicos.md): distinguir condena confirmada (Ejército), condena notificada por Fiscalía (Minsal) e investigación pendiente (Gobierno Regional Coquimbo). Dar seguimiento a restitución patrimonial y a controles institucionales. Ninguna atribución a toda una administración.

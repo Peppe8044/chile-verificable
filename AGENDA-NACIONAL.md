@@ -16,7 +16,7 @@ Corte 21/12/2026. No presume incumplimientos legales ni asigna responsabilidad p
 | Trabajo | [DT, cuarto informe Ley Karin](https://dt.gob.cl/portal/1626/articles-129626_archivo_01.pdf#page=17): 4.818 fiscalizaciones agosto 2024–junio 2026, 2.231 con al menos una multa; universo distinto al de denuncias. | Plazos de investigaciones, medidas preventivas y seguimiento institucional, distinguir denuncias, materias y fiscalizaciones. |
 | Agua y saneamiento | [SISS, informe gestión 2025](https://www.siss.gob.cl/589/w3-article-23734.html): duración promedio de interrupciones pasó de 3,8 a 3,7 horas a nivel nacional. | Continuidad, calidad, fiscalizaciones, compensaciones y brechas territoriales. |
 | Energía | [SEC, SAIDI](https://www.sec.cl/informe-sec-saidi/): mide duración promedio de interrupciones por cliente; series informadas y recalificadas distinguen causas. | Extraer datos oficiales comparables, revisar responsabilidades, compensaciones y sanciones por empresa. |
-| Justicia, salud, medioambiente, probidad | Ver casos CV-001 a 004. | Evidencia documental y obligaciones específicas. |
+| Justicia, salud, medioambiente, probidad | Ver casos CV-001 a 005. | Evidencia documental y obligaciones específicas. |
 
 ## Ampliaciones
 Energía y servicios básicos, transporte e infraestructura, trabajo, medioambiente y agua, desarrollo regional, ciencia/tecnología y seguridad de datos, protección social y acceso a justicia: abrir caso individual cuando existan deber, indicador oficial, periodo y evidencia. No prometer cobertura de todo Chile sin completar inventario y verificación.

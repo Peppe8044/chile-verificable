@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## 0.1.2 — 2026-12-21
+- Nuevo dossier CV-005: fraude de recursos públicos, tres estados procesales diferenciados y seguimiento de restitución.
+- Se precisan criterios de alerta de gravedad e intencionalidad y se refuerza CV-001 con requerimiento de antecedentes a Justicia y CV-003 con plazos de control SMA.
+- S-009, borrador de transparencia para controles y restitución Hospital de Buin; ninguna solicitud ingresada.
+- Fuentes oficiales adicionales; incertidumbre explícita de firmeza, hechos y montos donde no consta.
+
 ## 0.1.1 — 2026-12-21
 - Se enlazaron las cinco tareas públicas verificadas.
 - Se agregó línea base oficial de educación, trabajo, agua y energía, con periodos y límites de comparación.
