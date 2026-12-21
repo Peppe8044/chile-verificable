@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.4 — 2026-12-21
+- CV-007 incorpora evidencia original de CGR sobre demoras de sumarios, remuneraciones estimadas y avance de instrucciones en octubre; explicita divergencia cuantitativa y necesidad de corte actualizado.
+- Matriz de atribución y solicitud S-011 actualizadas. No se afirma incumplimiento posterior al plazo ni dolo. Sin gestiones ingresadas.
+
 ## 0.1.3 — 2026-12-21
 - Matriz de atribución desde el cambio de mando, diferenciando gestión actual, hechos anteriores, competencias y efectos.
 - CV-006: retiro documentado de 43 decretos del MMA, inventario trazable, respuestas oficiales y revisión de plazos legales en versiones respectivas.

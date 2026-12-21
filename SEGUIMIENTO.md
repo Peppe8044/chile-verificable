@@ -13,6 +13,7 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 | S-008 | Defensoría Niñez, medidas | Borrador | — | Consultar antecedentes públicos |
 | S-009 | CDE / Minsal / SSMS, restitución y controles Hospital de Buin | Borrador | — | Verificar fallo y ejecutoria; consultar información pública sobre recuperación y medidas |
 | S-010 | MMA: expedientes y estado 43 decretos ambientales | Borrador | — | Contrastar estado de cada decreto y plazo vinculante |
+| S-011 | CGR / SSMC: CIC 25 y cumplimiento instrucciones | Borrador | — | Estado posterior a 23/10 por entidad y respuesta al oficio 15/12 |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -34,3 +35,6 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 ## Revisión adicional 21/12/2026 — atribución de gestión
 - [Matriz](MATRIZ-ATRIBUCION-2026.md) incorporada para separar origen, competencias, acto actual, resultados y prueba pendiente.
 - [CV-006](casos/CV-006-decretos-ambientales.md) abierto con oficio original de retiro, respuesta ministerial 16/11, cambio legislativo de plazo e inventario de 43 decretos. No se acredita ilícito ni dolo; S-010 preparado, no ingresado.
+
+## Revisión adicional 21/12/2026 — sumarios
+- [CV-007](casos/CV-007-sumarios.md): identificada presentación original de CGR, acta de Comisión y requerimiento parlamentario posterior. Prioridad: verificar cumplimiento al último corte de órdenes de control de demoras. Se documenta una discrepancia de cifras para obtener definiciones originales. S-011 preparado.
