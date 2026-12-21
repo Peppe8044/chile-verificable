@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.5 — 2026-12-21
+- CV-008: fuente parlamentaria y declaración de CGR sobre tres procedimientos disciplinarios; cronología y atribución separadas de fallas precedentes, correcciones de 2026 y difusión de preinforme reservado durante el gobierno actual. No se acredita dolo, autoría ni incumplimiento posterior al plazo.
+- Matriz, agenda y seguimiento ampliados; S-012 borrador no ingresado. Nueve fuentes adicionales, incluidas normas aplicables.
+
 ## 0.1.4 — 2026-12-21
 - CV-007 incorpora evidencia original de CGR sobre demoras de sumarios, remuneraciones estimadas y avance de instrucciones en octubre; explicita divergencia cuantitativa y necesidad de corte actualizado.
 - Matriz de atribución y solicitud S-011 actualizadas. No se afirma incumplimiento posterior al plazo ni dolo. Sin gestiones ingresadas.

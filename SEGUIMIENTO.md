@@ -14,6 +14,7 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 | S-009 | CDE / Minsal / SSMS, restitución y controles Hospital de Buin | Borrador | — | Verificar fallo y ejecutoria; consultar información pública sobre recuperación y medidas |
 | S-010 | MMA: expedientes y estado 43 decretos ambientales | Borrador | — | Contrastar estado de cada decreto y plazo vinculante |
 | S-011 | CGR / SSMC: CIC 25 y cumplimiento instrucciones | Borrador | — | Estado posterior a 23/10 por entidad y respuesta al oficio 15/12 |
+| S-012 | CGR / SERMIG / PDI / Niñez / RR.EE.: Informe 541, protección y reserva | Borrador | — | Seguimiento posterior a 13/10; resoluciones y verificación de medidas |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -38,3 +39,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 
 ## Revisión adicional 21/12/2026 — sumarios
 - [CV-007](casos/CV-007-sumarios.md): identificada presentación original de CGR, acta de Comisión y requerimiento parlamentario posterior. Prioridad: verificar cumplimiento al último corte de órdenes de control de demoras. Se documenta una discrepancia de cifras para obtener definiciones originales. S-011 preparado.
+
+## Revisión adicional 21/12/2026 — protección de niñez migrante
+- [CV-008](casos/CV-008-ninez-migrante.md): informe CEI de 12/11 documenta tres procedimientos disciplinarios; se distingue origen de las fallas, medidas adoptadas durante 2026, difusión de preinforme reservado el 15/06 y deberes posteriores de corrección. No se localizó informe original CGR 541 ni seguimiento consolidado posterior a 13/10; no se prueba dolo o incumplimiento definitivo. S-012 preparado, no ingresado.
+- Se consultaron además antecedentes de Comisión Verdad y Niñez (oficio parlamentario 25590 y nota de 14/09); se reservó apertura de dossier hasta obtener respuesta sustantiva de CGR y corroboración de la situación contractual denunciada. No afirmar hechos por la sola denuncia.

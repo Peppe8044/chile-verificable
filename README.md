@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Versión 0.1.4 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Versión 0.1.5 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -19,6 +19,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate. | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos el 12/03/2026; MMA reportó 11 reingresados al 16/11. | [Decisión actual documentada; legalidad por evaluar](casos/CV-006-decretos-ambientales.md) |
 | CV-007 | Control administrativo | 485 suspensiones al corte marzo 2026; 11 de 77 entidades reportaron inicio de procedimientos por demoras al 15/10. | [Seguimiento de instrucciones CGR](casos/CV-007-sumarios.md) |
+| CV-008 | Niñez y migración; reserva administrativa | Tres procedimientos disciplinarios registrados por CEI; uno investiga la difusión de un preinforme reservado en junio 2026. | [Control y medidas correctivas por verificar](casos/CV-008-ninez-migrante.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -36,4 +37,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre siete dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre ocho dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
