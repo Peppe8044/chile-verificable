@@ -1,0 +1,29 @@
+# CV-001 — Reducción de condenas, seguridad y protección de víctimas
+**Estado:** evidencia oficial identificada. No hay imputación individual ni conclusión de ilegalidad. Corte: 21/12/2026.
+
+## Pregunta investigable
+¿Se aplicaron uniformemente las exigencias y exclusiones de la Ley 19.856, su reforma de 2022 y la jurisprudencia pertinente? ¿Cómo se verificó la protección, información y apoyo a las víctimas, y qué controles evitan errores?
+
+## Evidencia de partida
+| Hecho/posición documentada | Fuente oficial | Alcance |
+|---|---|---|
+| 56 decretos exentos de reducción de condena asociados a delitos sexuales contra menores, 27 abuso sexual y 29 violación, entre 11/03 y 13/09/2026. | [Exposición Defensoría de la Niñez ante Cámara, sección I, con referencia a ORD. N.º 7067](https://www.camara.cl/verDoc.aspx?prmID=37645&prmTipo=DOCUMENTO_COMISIONDOCUMENTO#page=1) | Decretos, no necesariamente 56 egresos efectivos. El oficio original y decretos individualizados faltan. |
+| La reforma de febrero de 2022 incorporó exclusiones específicas; el informe ministerial señala que no incluyó regla transitoria específica para la exclusión. | [Ley 21.421](https://www.bcn.cl/leychile/Navegar?idNorma=1172443), [Ley 19.856 art. 17](https://www.bcn.cl/leychile/navegar?idNorma=207292&idParte=7297215), [Informe del Ministerio, resumen ejecutivo](https://www.camara.cl/verdoc.aspx?prmID=183220&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA#page=3) | Verificar versión normativa y fecha de hechos de cada expediente, incluidas excepciones legales. |
+| El informe ministerial registra 324 decretos relativos a delitos sexuales contra menores en 2022–2026, de los cuales 307 se dictaron en cumplimiento de resoluciones judiciales. | [Informe ministerial § VII.2, p. 24 interna](https://www.camara.cl/verdoc.aspx?prmID=183220&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA) | Universo histórico distinto de 56 decretos. No inferir qué parte de esos 56 fue ordenada judicialmente. |
+| Gendarmería informa 504 egresos del régimen cerrado por reducción de condena asociados a delitos de la Ley de Drogas durante la administración iniciada en 2026 hasta 10/11/2026. | [Informe ministerial § VII, cuadro 4 y nota 22, pp. 21–22 internas](https://www.camara.cl/verdoc.aspx?prmID=183220&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA) | Categoría amplia, no todos equivalen a narcotráfico. Se contabiliza fecha de egreso, no de decreto; puede incluir decretos previos. Las categorías de delito pueden superponerse. |
+| La Defensoría presentó amparo el 30/10/2026; informó el 04/11 que fue declarado inadmisible y anunció impugnar la decisión. | [Presentación de acción](https://www.defensorianinez.cl/defensoria-de-la-ninez-presenta-recurso-de-amparo-para-dejar-sin-efecto-rebajas-de-condena-a-personas-sentenciadas-por-delitos-sexuales-contra-ninos-ninas-y-adolescentes/), [comunicado 04/11](https://www.defensorianinez.cl/defensoria-de-la-ninez-buscara-revertir-inadmisibilidad-de-amparo-ante-la-corte-suprema/) | El resultado posterior debe obtenerse del expediente judicial oficial antes de concluir. |
+| El 22/10 parlamentarios solicitaron a Contraloría revisión de los decretos; el 28/10 la Cámara pidió evaluar vías legales de revisión. | [Solicitud de fiscalización 22/10](https://www.camara.cl/verdoc.aspx?DESTINOID=298207&prmID=341279&prmTIPO=OFICIO), [respuesta del Ministerio a resolución 281, oficio 8351](https://www.camara.cl/verDoc.aspx?prmID=4977&prmNUMERO=8331&prmTIPO=ACUERDORESPUESTA) | Existe gestión institucional previa; falta resultado formal de CGR. |
+| El 30/11 la Cámara rechazó la admisibilidad de la acusación constitucional; 15/12 el Senado inició estudio de proyecto de derogación del mecanismo de reducción por buena conducta. | [Cámara 30/11](https://www.camara.cl/cms/2026/11/30/rechazan-admisibilidad-de-acusacion-en-contra-de-fernando-rabat/), [Senado 15/12, boletín 18881-25](https://www.senado.cl/actividad-legislativa/comisiones/186/23297) | Una decisión parlamentaria no equivale a una sentencia sobre cada decreto; un proyecto no es ley vigente. |
+
+## Posiciones contrapuestas
+El Ministerio explica en su informe que predomina jurisprudencia favorable a la aplicación de la ley penal vigente al momento de los hechos y que el reconocimiento del beneficio está reglado. La Defensoría cuestiona la aplicación del art. 17 e), la información recibida y el resguardo de víctimas. Ambas posiciones requieren contraste caso a caso, no una declaración general de responsabilidad.
+
+## Pruebas que faltan
+- ORD. 7067 y copias de decretos con datos personales disociados, distinguiendo condena, fecha del delito, tribunal, norma aplicable, rebaja efectiva, fecha administrativa y situación de egreso.
+- Copia pública de criterios jurídicos, pronunciamientos y decisiones judiciales vinculadas; distinguir orden judicial directa y decisión administrativa.
+- Protocolos y cifras agregadas de notificación, evaluación de riesgo, apoyo a víctimas y comunicación de inhabilidades; no solicitar nombres, RUN ni datos de víctimas.
+- Registro agregado de beneficios por clase de delito de la Ley 20.000 y tipo de salida; diferenciar reducción, libertad condicional, cumplimiento íntegro e indulto.
+- Estado y resultado público de la solicitud ante CGR, oficios parlamentarios y acción judicial; no duplicar investigaciones ya abiertas.
+
+## Acción ciudadana propuesta
+Preparar solicitudes de transparencia al MINJUS y Gendarmería, y pedir información pública sobre estado de fiscalización a CGR. Consultar Defensoría de la Niñez respecto de medidas institucionales sin requerir antecedentes de víctimas. Evaluar con abogado la impugnación de actos determinados solo si aparecen antecedentes suficientes y legitimación/plazo. Ciudadanos sin afectación directa pueden solicitar información y fiscalización; no pueden obtener automáticamente anulación de sentencias ni indemnización.

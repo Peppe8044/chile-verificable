@@ -1,0 +1,24 @@
+id,caso,organismo,documento,corte_o_fecha,ubicacion,url,alcance
+F001,CV-001,Defensoria de la Ninez/Camara,Exposicion comision sobre reducciones,2026-10 a 2026-11,Seccion I,https://www.camara.cl/verDoc.aspx?prmID=37645&prmTipo=DOCUMENTO_COMISIONDOCUMENTO,56 decretos; referencia a ORD 7067
+F002,CV-001,BCN,Ley 19856 art 17,vigencia a verificar por hecho,art 17,https://www.bcn.cl/leychile/navegar?idNorma=207292&idParte=7297215,reglas y excepciones
+F003,CV-001,BCN,Ley 21421,2022-02-09,art unico,https://www.bcn.cl/leychile/Navegar?idNorma=1172443,reforma
+F004,CV-001,Ministerio de Justicia/Camara,Informe sistema reduccion condenas,2026-11,Resumen y cuadros 4 y VII.2,https://www.camara.cl/verdoc.aspx?prmID=183220&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA,estadistica y posicion ministerial
+F005,CV-001,Camara,Solicitud revision CGR,2026-10-22,oficio,https://www.camara.cl/verdoc.aspx?DESTINOID=298207&prmID=341279&prmTIPO=OFICIO,solicitud no resultado
+F006,CV-001,Defensoria de la Ninez,Anuncio impugnacion inadmisibilidad,2026-11-04,comunicado,https://www.defensorianinez.cl/defensoria-de-la-ninez-buscara-revertir-inadmisibilidad-de-amparo-ante-la-corte-suprema/,estado a fecha de comunicado
+F007,CV-001,Camara,Rechazo admisibilidad acusacion,2026-11-30,nota institucional,https://www.camara.cl/cms/2026/11/30/rechazan-admisibilidad-de-acusacion-en-contra-de-fernando-rabat/,acto parlamentario
+F008,CV-001,Senado,Sesion comision boletin 18881-25,2026-12-15,acta,https://www.senado.cl/actividad-legislativa/comisiones/186/23297,proyecto no ley
+F009,CV-002,Minsal,Glosa 06 III trimestre 2026,2026-09-30,resumen y seccion GES,https://www.minsal.cl/wp-content/uploads/2026/12/Glosa-06-LE-III-trimestre-2026-oficio-e-informe.pdf,garantias y registros
+F010,CV-002,BCN,Ley 19966,vigencia aplicable,arts 38 43,https://www.bcn.cl/leychile/navegar?idNorma=229834,mediacion y responsabilidad sanitaria
+F011,CV-002,INDH,Informe anual 2026,2026,capitulo medicamentos,https://bibliotecadigital.indh.cl/items/611557c8-080d-46be-b167-1923dc401ccf,brechas derechos
+F012,CV-003,SMA,Expediente D-310-2026,2026-12-17,ficha,https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797,cargos proceso en curso
+F013,CV-003,SMA,Expediente MP-016-2026,2026-12-02,ficha,https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536,medidas
+F014,CV-003,Segundo Tribunal Ambiental,Autorizacion medida detencion,2026-12-19,comunicado,https://tribunalambiental.cl/por-10-dias-corridos-tribunal-autorizo-paralizacion-de-faenas-de-los-bronces/,medida no sentencia de fondo
+F015,CV-003,Minsal,Alerta sanitaria RM,2026-12-19,comunicado,https://www.minsal.cl/comunicado-de-prensa-como-ministerio-de-salud-hemos-decidido-decretar-alerta-sanitaria-en-la-region-metropolitana/,vigilancia reforzada
+F016,CV-003,BCN,Ley 19300,2026-11-01,arts 53-54,https://www.bcn.cl/leychile/Navegar?idNorma=30667&idParte=8640102&idVersion=2026-11-01,accion reparacion ambiental
+F017,CV-004,CGR,Recursos digitales SIAD CIC 20/21,2026,referencia informes,https://siad.contraloria.cl/en/recursos-digitales,seguimiento por solicitar
+F018,AGENDA,INE,Desocupacion nacional,2026-08 a 2026-10,boletin,https://ineportaldpr.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/11/27/la-tasa-de-desocupaci%C3%B3n-nacional-fue-10-0-en-el-trimestre-agosto-octubre-de-2026,10 por ciento
+F019,AGENDA,Banco Central,IPoM diciembre,2026-12-16,comunicado,https://www.bcentral.cl/en/content/-/detalle/prensa/nota-de-prensa/banco-central-publica-el-informe-de-politica-monetaria-ipom-de-diciembre-de-2026,inflacion anual nov 4.8
+F020,AGENDA,Dipres,Ejecucion tercer trimestre,2026-09-30,analisis fiscal,https://www.dipres.gob.cl/598/w3-article-437431.html,deuda GC y deficit movil
+F021,AGENDA,Minvu,Deficit habitacional,2024,censo,https://centrodeestudios.minvu.gob.cl/deficit-habitacional/,requerimientos vivienda
+F022,AGENDA,SERMIG,Ingresos por paso no habilitado,2026-01 a 2026-06,resumen ejecutivo,https://serviciomigraciones.cl/wp-content/uploads/2026/12/Ingresos-por-paso-no-habilitado.pdf#page=3,denuncias no totalidad ingresos
+F023,AGENDA,INE,ENUSC 2025,2025,nota institucional,https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/07/10/7-9-de-los-hogares-a-nivel-nacional-fue-v%C3%ADctima-de-delitos-violentos-en-los-%C3%BAltimos-doce-meses-seg%C3%BAn-la-enusc-2025,victimizacion hogares
