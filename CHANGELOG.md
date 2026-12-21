@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.6 — 2026-12-21
+- CV-009: ficha oficial CGR 658/2026 consultada directamente, incumplimientos en atención de urgencias SAMU Talca y exigencias de corrección; descargos, discrepancias del periodo y cálculos, competencias y atribución delimitadas. PDF íntegro pendiente.
+- CV-001: respuestas parlamentarias y oficio MINJUS 8333 sobre medidas declaradas; distingue solicitudes a Cámara y Defensoría. Seguimiento de oficio CGR 03/12.
+- Cola de investigación persistente por caso y sector, con próximas pruebas concretas y criterios de cierre; matriz, agenda, fuentes y S-013 ampliadas. No se presentaron escritos.
+
 ## 0.1.5 — 2026-12-21
 - CV-008: fuente parlamentaria y declaración de CGR sobre tres procedimientos disciplinarios; cronología y atribución separadas de fallas precedentes, correcciones de 2026 y difusión de preinforme reservado durante el gobierno actual. No se acredita dolo, autoría ni incumplimiento posterior al plazo.
 - Matriz, agenda y seguimiento ampliados; S-012 borrador no ingresado. Nueve fuentes adicionales, incluidas normas aplicables.

@@ -3,9 +3,9 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
-| S-001 | MINJUS, antecedentes decretos | Borrador | — | Revisión e ingreso ciudadano |
+| S-001 | MINJUS, antecedentes decretos | Borrador | — | Examinar respuestas parlamentarias 23/11 y 14/12; precisar faltantes |
 | S-002 | Gendarmería, egresos por causal | Borrador | — | Revisión e ingreso ciudadano |
-| S-003 | CGR, revisión decretos | Borrador | — | Verificar estado y documentos |
+| S-003 | CGR, revisión decretos | Borrador | — | Verificar oficios de 22/10 y 03/12 y estado de fiscalización |
 | S-004 | Salud, GES | Borrador | — | Separar solicitudes por órgano |
 | S-005 | Lo Barnechea, reparación | Borrador | — | Verificar acción ambiental ya deducida y presentar si procede |
 | S-006 | SMA/Minsal, monitoreo Mapocho | Borrador | — | Separar autoridades y acotar periodo |
@@ -15,6 +15,7 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 | S-010 | MMA: expedientes y estado 43 decretos ambientales | Borrador | — | Contrastar estado de cada decreto y plazo vinculante |
 | S-011 | CGR / SSMC: CIC 25 y cumplimiento instrucciones | Borrador | — | Estado posterior a 23/10 por entidad y respuesta al oficio 15/12 |
 | S-012 | CGR / SERMIG / PDI / Niñez / RR.EE.: Informe 541, protección y reserva | Borrador | — | Seguimiento posterior a 13/10; resoluciones y verificación de medidas |
+| S-013 | CGR / SSM / Hospital / municipio / Subsecretaría: SAMU Talca | Borrador | — | Verificar recepción, plazo, avances, denominadores y respuestas de oficios 31265–31269 |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -43,3 +44,8 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 ## Revisión adicional 21/12/2026 — protección de niñez migrante
 - [CV-008](casos/CV-008-ninez-migrante.md): informe CEI de 12/11 documenta tres procedimientos disciplinarios; se distingue origen de las fallas, medidas adoptadas durante 2026, difusión de preinforme reservado el 15/06 y deberes posteriores de corrección. No se localizó informe original CGR 541 ni seguimiento consolidado posterior a 13/10; no se prueba dolo o incumplimiento definitivo. S-012 preparado, no ingresado.
 - Se consultaron además antecedentes de Comisión Verdad y Niñez (oficio parlamentario 25590 y nota de 14/09); se reservó apertura de dossier hasta obtener respuesta sustantiva de CGR y corroboración de la situación contractual denunciada. No afirmar hechos por la sola denuncia.
+
+## Revisión adicional 21/12/2026 — SAMU y justicia
+- [CV-009](casos/CV-009-samu-talca.md): incorporadas conclusiones oficiales de Informe CGR 658/2026, brechas y transgresiones explícitas de procedimientos de traslado y coordinación, descargos y exigencias correctivas. Se registran diferencias de periodo y aritmética en la ficha; PDF íntegro, anexos y seguimiento pendientes. No se atribuye dolo ni se afirma incumplimiento de plazo posterior. S-013 preparado.
+- [CV-001](casos/CV-001-justicia.md): localizadas dos respuestas oficiales a oficio 26745, oficio ministerial 8333 con medidas declaradas y solicitud adicional a CGR del 03/12; no se equipara respuesta a Cámara con respuesta a Defensoría ni se acredita eficacia de las medidas.
+- Se incorpora [cola persistente](COLA-INVESTIGACION.md) por caso/sector: evidencia ya revisada, prueba pendiente, prioridad, próxima acción y reglas de cierre. No se han ingresado solicitudes.
