@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.1 — 2026-12-21
+- Se enlazaron las cinco tareas públicas verificadas.
+- Se agregó línea base oficial de educación, trabajo, agua y energía, con periodos y límites de comparación.
+
 ## 0.1 — 2026-12-21
 - Inicio público de Chile Verificable.
 - Metodología de fuentes primarias y tratamiento de incertidumbre.

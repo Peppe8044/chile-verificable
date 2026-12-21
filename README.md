@@ -25,7 +25,7 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 - [Marco jurídico y vías ciudadanas](ACCIONES-LEGALES.md)
 - [Modelos de solicitudes y fiscalización](SOLICITUDES.md) (borradores, no ingresados)
 - [Registro estructurado de fuentes](fuentes.csv)
-- [Registro de seguimiento](SEGUIMIENTO.md)
+- [Registro de seguimiento](SEGUIMIENTO.md) y [tablero de investigaciones abiertas](https://github.com/Peppe8044/chile-verificable/issues)
 - [Historial de cambios](CHANGELOG.md)
 - [Cómo aportar y corregir evidencia](CONTRIBUTING.md)
 
