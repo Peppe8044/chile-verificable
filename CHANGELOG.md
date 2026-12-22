@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.13 — 2026-12-22
+- CV-003: querella penal comunicada por CDE y nueva coordinación de Fiscalía; informe técnico 2026 y contraste IFA 2022 acreditan brechas de monitoreo y advertencia previa. Se separa origen privado, eventual omisión fiscalizadora heredada/actual y actuación penal autónoma. D-305-2024 y eventual impedimento de PdC en D-310, sin presunción de dolo o sanción.
+- CV-001: cuenta judicial 11/12, resolución no localizada. Fuentes F172–F188, cola, matriz, seguimiento, agenda y borrador S-006 actualizados. Sin escritos ingresados ni casos cerrados.
+
 ## 0.1.12 — 2026-12-22
 - CV-003: Minsal informa tres sumarios sanitarios y medidas de vigilancia; titular declara cese al 20/12 y presenta carta del 21/12; contrastar caudal y estado por acta posterior al plazo. Pista secundaria marcada como tal, sin elevar a prueba independiente. D-310 continúa sin sanción. Fuentes F166–F171, matriz, cola y seguimiento actualizados. No se ingresaron escritos.
 
