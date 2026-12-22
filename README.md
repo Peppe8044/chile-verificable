@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Versión 0.1.7 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **22 de diciembre de 2026**. Versión 0.1.8 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -12,7 +12,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 
 | ID | Materia | Hallazgo de partida | Estado |
 |---|---|---|---|
-| CV-001 | Justicia y víctimas | 56 decretos de reducción de condena por delitos sexuales contra menores registrados entre 11/03 y 13/09/2026; también hay egresos por delitos de la Ley de Drogas. | [Evidencia oficial identificada](casos/CV-001-justicia.md) |
+| CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías de oportunidad GES retrasadas al 30/09/2026. | [Evidencia oficial identificada](casos/CV-002-salud.md) |
 | CV-003 | Medioambiente | Los Bronces, expediente SMA D-310-2026; alerta sanitaria regional y medida de detención autorizada. | [Procedimiento en curso](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
@@ -24,6 +24,9 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-010 | Protección residencial y fondos de niñez | CGR 276/2026: demoras en denuncia y registros, brechas sanitarias; seguimiento 933/2024: 13 observaciones mantenidas, dos subsanadas y reparo desestimado. | [Fiscalización y corrección pendientes](casos/CV-010-proteccion-residencial.md) |
 | CV-011 | Seguridad y control de servicios policiales | CGR 732/2026: deficiencias de registros y control en 12 unidades RM durante 2025. | [Seguimiento de corrección, sin omisión actual probada](casos/CV-011-patrullajes.md) |
 | CV-012 | Educación y protección escolar | 1.719 expedientes de expulsión/cancelación 1S 2026 vs 855 1S 2025; no equivalen a personas ni sanciones firmes. | [Indicador adverso, causalidad pendiente](casos/CV-012-convivencia-escolar.md) |
+| CV-013 | Salud y recursos públicos | CGR 610/2026: 35.325 UF y $659.777.933 pendientes de recuperación, inhabilidades y remisión penal anunciada por eventual declaración inexacta. | [Fiscalización y cobranza pendientes](casos/CV-013-especialistas-maule.md) |
+| CV-014 | Hospital El Carmen, probidad | CGR 593/2026: pagos improcedentes, cobros y respaldos pendientes; 679 sumarios pendientes iniciados 2017–2025. | [Medidas y plazos por verificar](casos/CV-014-hospital-el-carmen.md) |
+| CV-015 | Energía y Vivienda, fondos | CGR 961/2024: registro contable inexacto histórico y fondos sin restituir; 12 observaciones mantenidas al 11/11/2026, más acciones derivadas. | [Seguimiento documentado; dolo no acreditado](casos/CV-015-transferencias-energia.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -42,4 +45,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre doce dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre quince dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

@@ -1,9 +1,9 @@
 # Seguimiento público
-Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 22/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
-| S-001 | MINJUS, antecedentes decretos | Borrador | — | Examinar respuestas parlamentarias 23/11 y 14/12; precisar faltantes |
+| S-001 | MINJUS, antecedentes decretos | Borrador | — | Contenido de respuestas verificado; acotar a datos agregados/disociados del subconjunto y protección; excluir anexos secretos |
 | S-002 | Gendarmería, egresos por causal | Borrador | — | Revisión e ingreso ciudadano |
 | S-003 | CGR, revisión decretos | Borrador | — | Verificar oficios de 22/10 y 03/12 y estado de fiscalización |
 | S-004 | Salud, GES | Borrador | — | Separar solicitudes por órgano |
@@ -19,6 +19,9 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 | S-014 | CGR / Servicio Protección Especializada / Subsecretaría Niñez: 276 y 933 | Borrador | — | Recepción, estado de acciones 15/60 días, protección y seguimiento de controles y recuperaciones |
 | S-015 | CGR / Carabineros / Seguridad Pública: 732 | Borrador | — | Recepción y medidas, agregado de control 2026, verificación nacional |
 | S-016 | Supereduc / Mineduc / SEREMI: convivencia y continuidad | Borrador | — | Desagregación mensual, resultados y cumplimiento de reubicación, formación y apoyo |
+| S-017 | CGR / Salud Maule / Subsecretaría Redes / empleadores: formación de especialistas | Borrador | — | Tabla 18, estado cobros, inhabilidades, medidas 15/60 días y remisión penal anunciada |
+| S-018 | CGR / Hospital El Carmen / SSMC: 593/2026 | Borrador | — | Fechas y estado de pagos, cobros, respaldo, sumarios y medidas 5/15/30/60 días |
+| S-019 | CGR / Energía / Vivienda: 961/2024 y seguimiento | Borrador | — | Regularización registro 2023, saldos reintegrables, 12 observaciones, acciones derivadas y celeridad sumarios |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -60,3 +63,10 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-011: CGR 732/2026, control de registros de patrullaje RM 2025; medidas y procedimiento disciplinario ordenados, atribución histórica; S-015 preparado.
 - CV-012: datos de Defensoría y tabla original, +101,05% expedientes interanuales, no sanciones firmes/personas; examen preliminar de deberes de reubicación y Ley 21.809; S-016 preparado. No inferir causalidad.
 - Fichas CGR consultadas directamente; PDF, anexos y recepción/estado posterior pendientes. Se registran discrepancias de fechas y límites, evidencia favorable y contraria. No se han presentado escritos.
+
+## Revisión 22/12/2026 — justicia, salud, probidad y fondos
+- CV-001: recuperados ambos PDF públicos del oficio 26745. 23/11 carta de Cámara constata remisión de copias reservadas; no se accedió a anexos secretos. 14/12 remite el informe ministerial fechado 26/11 que responde total/parcialmente a oficios, no es nueva auditoría independiente. Leídas pp. 1–4, cifras agregadas corroboradas, no desagregación de los 56 ni respuesta a Defensoría. Urgencia legislativa 15/12, proyecto no ley. S-001 acotada.
+- CV-013: ficha CGR 610/2026 verificada; cobros pendientes 35.325 UF y $659.777.933, contratación de profesionales inhábiles, declaración jurada posiblemente inexacta con remisión penal anunciada, reconocimiento de demoras. Hechos principalmente anteriores; confirmar fechas, saldos, prescripción y medidas posteriores. S-017 preparado.
+- CV-014: ficha CGR 593/2026 verificada, pagos improcedentes, respaldos y cobros pendientes, 679 procedimientos iniciados 2017–2025 pendientes al informe. Vinculado a CV-007 sin sumar universos, plazos específicos e inicio de sumario ordenado; falta notificación y seguimiento. S-018 preparado.
+- CV-015: contraste ficha original 20/05/2025 y seguimiento 11/11/2026 CGR 961/2024. Observación contable de $1.609.910.000 en 2023 (pago 2024), fondos históricos no ejecutados/restituidos, 12 observaciones mantenidas y acciones derivadas; 7.3 subsanada. Evidencia material de persistencia durante 2026, no pérdida neta ni dolo acreditado. S-019 preparado.
+- Fichas CGR consultadas directamente, PDF íntegros aún pendientes; la revisión del asociado 593 no fue posible, no sortear restricción. No se obtuvo nuevo seguimiento de CGR de 610/593 mediante búsqueda dirigida; no prueba falta de corrección. Ninguna solicitud ni denuncia ingresada. Se preservan las fechas de las revisiones previas y casos sin hito nuevo.

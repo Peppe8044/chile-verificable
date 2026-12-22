@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.8 — 2026-12-22
+- CV-001: verificado contenido de las dos respuestas públicas al oficio 26745; carta de reserva 23/11 e informe ministerial agregado 26/11 registrado 14/12. Sin acceso a documentos secretos; solicitud acotada. Urgencia legislativa 15/12, no ley.
+- CV-013: CGR 610, formación especialistas Maule, control de inhabilidades, cobranza y remisión penal anunciada. CV-014: CGR 593 Hospital El Carmen, pagos, respaldo, sumarios y medidas; enlaza CV-007 sin sumar universos. CV-015: CGR 961 original y seguimiento 11/11/26, registro histórico inexacto, persistencia de observaciones y corrección parcial. No dolo acreditado.
+- Tres borradores nuevos S-017 a S-019, matriz, fuentes, cola y agenda ampliadas. Fichas CGR verificadas; PDF completos, fechas, saldos y cumplimiento pendientes. No se presentaron escritos.
+
 ## 0.1.7 — 2026-12-21
 - CV-008: ficha CGR 541 localizada, omisiones de seguimiento comunicadas al preinforme y remisión de antecedentes a Fiscalía; no dolo acreditado. CV-006: CGR 177 sobre plan RECOGE vigente y validaciones abril 2026, separado del retiro de decretos.
 - CV-010: dos auditorías Protección Especializada; demoras de denuncia y salud, control de tarjetas y seguimiento con observaciones mantenidas, correcciones y reparo desestimado. CV-011: control de registros policiales 2025. CV-012: datos de expedientes escolares, denominadores y ley aplicable.
