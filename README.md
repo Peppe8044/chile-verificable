@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **22 de diciembre de 2026**. Versión 0.1.9 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **22 de diciembre de 2026**. Versión 0.1.10 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -14,7 +14,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 |---|---|---|---|
 | CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
-| CV-003 | Medioambiente | Los Bronces, expediente SMA D-310-2026; alerta sanitaria regional y medida de detención autorizada. | [Procedimiento en curso](casos/CV-003-mapocho.md) |
+| CV-003 | Medioambiente | SMA D-310-2026 en curso; nuevos requerimientos 18–19/12, plazo 22/12; CDE anuncia solicitud cautelar y SISS informa más de 2.400 análisis sin excedencias en agua potable del universo monitoreado. | [Cumplimiento y expediente judicial pendientes](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate. | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
@@ -28,6 +28,9 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-014 | Hospital El Carmen, probidad | CGR 593/2026: pagos improcedentes, cobros y respaldos pendientes; 679 sumarios pendientes iniciados 2017–2025. | [Medidas y plazos por verificar](casos/CV-014-hospital-el-carmen.md) |
 | CV-015 | Energía y Vivienda, fondos | CGR 961/2024: registro contable inexacto histórico y fondos sin restituir; 12 observaciones mantenidas al 11/11/2026, más acciones derivadas. | [Seguimiento documentado; dolo no acreditado](casos/CV-015-transferencias-energia.md) |
 | CV-016 | Discapacidad y acceso a derechos | COMPIN reconoce 96 mil solicitudes rezagadas al 13/07/2026, nueve meses de espera promedio y problemas de notificación; plan de octubre, resultado final pendiente. | [Riesgo grave; origen histórico y medidas actuales](casos/CV-016-certificacion-discapacidad.md) |
+| CV-017 | Vivienda y probidad | CGR 246/2026: irregularidades en dos adquisiciones 2024; procedimiento disciplinario y remisión anunciada; MINVU ordenó revisión nacional 26/10. | [Observaciones acreditadas; daño, dolo y seguimiento pendientes](casos/CV-017-adquisicion-terrenos-serviu.md) |
+| CV-018 | Pensiones, continuidad de pagos | IPS reconoce 53.970 rechazos de abonos de beneficios estatales en septiembre; reporta normalización y causa privada. | [Regularización declarada; controles pendientes](casos/CV-018-pagos-previsionales.md) |
+| CV-019 | Fondos regionales y transparencia | CPLT: 15/39 organismos con infracciones iniciales de acceso a información sobre aportes de casinos. | [Fiscalización documentada; no auditoría de gasto](casos/CV-019-transparencia-aportes-casinos.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -46,4 +49,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre dieciséis dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre diecinueve dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

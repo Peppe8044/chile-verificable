@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## 0.1.10 — 2026-12-22
+- CV-017, CGR 246/2026 y oficio 755 MINVU: irregularidades de dos adquisiciones 2024, instrucción correctiva actual, plazos desde recepción, distinción de diferencia de tasación y daño fiscal; remisión y disciplina anunciadas, sin dolo acreditado.
+- CV-018, incidente de abonos septiembre según respuesta IPS, origen privado declarado y controles estatales a verificar; regularización reportada.
+- CV-019, CPLT fiscalización de transparencia de aportes de casinos, universo, reincidencias y mejoras parciales; sin inferir desvío de fondos.
+- CV-003: medidas adicionales, plazo 22/12 y SISS; CDE anuncia requerimiento al tribunal, no consta resolución; S-005 en espera y S-006 ampliado.
+- 21 registros de fuentes (F122–F142), tres nuevos dossiers y tres nuevos borradores (S-021 a S-023), matriz y cola persistente actualizadas. Ninguna presentación oficial ni caso cerrado.
+
 ## 0.1.9 — 2026-12-22
 - CV-002: comparación interanual III T 2025–26 GES y no GES, denominadores, categorías A–E, niveles, cambio de canasta, diferencias entre personas/registros y mejoras/deterioros, atribución causal indeterminada.
 - CV-016: certificación discapacidad, rezago reconocido por COMPIN, plazo especial, barreras históricas INDH, plan actual y respuesta Registro Civil; comprobar avance, base jurídica y notificaciones. No dolo ni incumplimiento individual firme acreditados.

@@ -7,8 +7,8 @@ Actualizado: 22/12/2026. Nada se ha presentado como parte del proyecto.
 | S-002 | Gendarmería, egresos por causal | Borrador | — | Revisión e ingreso ciudadano |
 | S-003 | CGR, revisión decretos | Borrador | — | Verificar oficios de 22/10 y 03/12 y estado de fiscalización |
 | S-004 | Salud, GES y no GES | Borrador | — | Canasta común, series mensuales/red, causas y planes de IQ y GES por competencia |
-| S-005 | Lo Barnechea, reparación | Borrador | — | Verificar acción ambiental ya deducida y presentar si procede |
-| S-006 | SMA/Minsal, monitoreo Mapocho | Borrador | — | Separar autoridades y acotar periodo |
+| S-005 | Lo Barnechea, reparación | Borrador en espera | — | CDE anuncia medidas prejudiciales 21/12; verificar expediente tribunal y acción de fondo antes de evaluar cualquier ingreso |
+| S-006 | SMA/Minsal/SISS/Sernageomin, monitoreo Mapocho | Borrador | — | Verificar control posterior al plazo 22/12; separar autoridades, agua potable y río sin tratar |
 | S-007 | CGR, CIC 20 y 21 | Borrador | — | Pedir seguimiento público |
 | S-008 | Defensoría Niñez, medidas | Borrador | — | Consultar antecedentes públicos |
 | S-009 | CDE / Minsal / SSMS, restitución y controles Hospital de Buin | Borrador | — | Verificar fallo y ejecutoria; consultar información pública sobre recuperación y medidas |
@@ -23,6 +23,9 @@ Actualizado: 22/12/2026. Nada se ha presentado como parte del proyecto.
 | S-018 | CGR / Hospital El Carmen / SSMC: 593/2026 | Borrador | — | Fechas y estado de pagos, cobros, respaldo, sumarios y medidas 5/15/30/60 días |
 | S-019 | CGR / Energía / Vivienda: 961/2024 y seguimiento | Borrador | — | Regularización registro 2023, saldos reintegrables, 12 observaciones, acciones derivadas y celeridad sumarios |
 | S-020 | COMPIN/Minsal, Senadis y Registro Civil: certificación discapacidad | Borrador | — | Acto del plan, respuesta 27220, rezago por etapa/fecha, contactos octubre y corrección efectiva |
+| S-021 | MINVU/SERVIU RM/CGR, adquisiciones y medidas | Borrador | — | Recepción y respuestas a 755; informe 246 y seguimiento, disciplina, remisión anunciada y peritaje |
+| S-022 | IPS/SP, continuidad de beneficios | Borrador | — | Incidente septiembre, regularización, causa y controles preventivos; verificar supervisión |
+| S-023 | CPLT y municipios/GORE, aportes casinos | Borrador | — | Confirmar fechas, formatos, conciliación y seguimiento de reincidencias |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -76,3 +79,10 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-002: contrastadas glosas de septiembre 2025 y septiembre 2026; GES E −14.575 (−18,21%); proporción A +0,449 pp, C aumentó +8.996 en número. Se desglosa reducción E por nivel, no se infiere causa; nuevo decreto GES anterior a cambio amplía canasta de 87 a 90 problemas. No-GES IQ +68.003 y +37 días en mediana, CNE médica −99.698 registros, odontológica +23.069, mediana CNE −17 días. Evidencia favorable y adversa; diferencia de denominadores y limitación en dato de personas 2025; S-004 ampliado.
 - CV-016: INDH capítulo 4, Minsal y Salud Responde 05–06/10, oficio Registro Civil 1015 23/11. Reconocimiento por autoridad de rezago de 96 mil solicitudes a julio, media 9 meses y problema de avisos de rectificación; requiere verificar plazos para expedientes completos (Ley 20.422 art. 14), etapa, cohortes, responsabilidad y medidas. Origen estructural anterior; respuesta correctiva actual documentada, eficacia final no corroborada. No se localiza respuesta COMPIN a oficio 27220 ni informe consolidado posterior a octubre mediante búsqueda dirigida. MDSF 03/11 declara más de 1.800 certificaciones pendientes resueltas en Maule, sin universo regional ni serie; Registro Civil informa solo su etapa, 36 h declaradas. S-020 preparado.
 - Justicia: búsqueda focalizada de cambio posterior a urgencia 15/12 sin nuevo hito oficial localizado; no reitera conclusiones previas. Candidato separado licencias maternales COMPIN; solo índice oficial del oficio localizado, íntegro inaccesible; no se afirma incumplimiento. Mantener demás casos abiertos con fechas de última revisión previas. Sin denuncias ni solicitudes ingresadas.
+
+## Revisión adicional 22/12/2026 — vivienda, pagos, transparencia y Mapocho
+- CV-017: nuevo, informe íntegro CGR 246 (07/10) y oficio MINVU 755 (26/10) verificados; dos adquisiciones originadas antes de marzo 2026, tasación Quilicura aumentó 82,9% nominal en pesos en 12 días; no daño fiscal neto ni dolo acreditado. Contrastar régimen jurídico temporal y seguimiento de instrucciones vigentes. S-021. 
+- CV-018: nuevo, IPS ORD DN 72490 confirma 53.970 rechazos de abonos de beneficios estatales de septiembre; regularización declarada (5.487 + 14.338 + 34.145), causa privada informada. No atribuir responsabilidad estatal sin probar controles y causalidad; S-022.
+- CV-019: nuevo, informe CPLT de noviembre registra 15/39 infracciones iniciales de respuesta sobre recursos de casinos; no prueba desvío de dinero. SCJ y marco legal contrastados; competencia ordinaria de municipios/GORE y fiscalizadores, no Presidencia. S-023.
+- CV-003: nuevos actos y actuaciones en expedientes SMA; res 3472 y 3473; plazo 22/12 por verificar después del vencimiento. CDE anunció petición cautelar 21/12 (extracto indexado, acceso directo bloqueado; expediente pendiente). SISS reporta >2.400 análisis sin excedencias en agua potable del universo descrito; planilla no accesible. Sernageomin informa fiscalización y comité anunciado. S-005 en espera y S-006 ampliado; no inferir calidad del río ni omisión estatal actual.
+- Justicia: nueva búsqueda dirigida a cambio probatorio de CV-001 sin hito oficial material localizado; no modifica última comprobación ni repite alertas. No se modifica estado de otros casos sin nueva prueba. Ninguna denuncia, solicitud ni acción judicial ingresada; no se cierra ningún caso.
