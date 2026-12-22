@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.12 — 2026-12-22
+- CV-003: Minsal informa tres sumarios sanitarios y medidas de vigilancia; titular declara cese al 20/12 y presenta carta del 21/12; contrastar caudal y estado por acta posterior al plazo. Pista secundaria marcada como tal, sin elevar a prueba independiente. D-310 continúa sin sanción. Fuentes F166–F171, matriz, cola y seguimiento actualizados. No se ingresaron escritos.
+
 ## 0.1.11 — 2026-12-22
 - CV-020 nuevo: cambio efectivo de calendario de la Defensoría de Víctimas por leyes 21.780/21.854, 10 regiones posteriores y 6 anteriores; seguimiento normativo, territorial y preventivo.
 - CV-021 nuevo: protección acogida por omisión coordinada en transporte escolar según comunicación judicial; oficio ministerial y acciones previas contrastadas. Ejecutoria, cumplimiento y responsabilidad individual pendientes.
