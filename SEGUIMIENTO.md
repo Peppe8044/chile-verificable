@@ -6,7 +6,7 @@ Actualizado: 22/12/2026. Nada se ha presentado como parte del proyecto.
 | S-001 | MINJUS, antecedentes decretos | Borrador | — | Contenido de respuestas verificado; acotar a datos agregados/disociados del subconjunto y protección; excluir anexos secretos |
 | S-002 | Gendarmería, egresos por causal | Borrador | — | Revisión e ingreso ciudadano |
 | S-003 | CGR, revisión decretos | Borrador | — | Verificar oficios de 22/10 y 03/12 y estado de fiscalización |
-| S-004 | Salud, GES | Borrador | — | Separar solicitudes por órgano |
+| S-004 | Salud, GES y no GES | Borrador | — | Canasta común, series mensuales/red, causas y planes de IQ y GES por competencia |
 | S-005 | Lo Barnechea, reparación | Borrador | — | Verificar acción ambiental ya deducida y presentar si procede |
 | S-006 | SMA/Minsal, monitoreo Mapocho | Borrador | — | Separar autoridades y acotar periodo |
 | S-007 | CGR, CIC 20 y 21 | Borrador | — | Pedir seguimiento público |
@@ -22,6 +22,7 @@ Actualizado: 22/12/2026. Nada se ha presentado como parte del proyecto.
 | S-017 | CGR / Salud Maule / Subsecretaría Redes / empleadores: formación de especialistas | Borrador | — | Tabla 18, estado cobros, inhabilidades, medidas 15/60 días y remisión penal anunciada |
 | S-018 | CGR / Hospital El Carmen / SSMC: 593/2026 | Borrador | — | Fechas y estado de pagos, cobros, respaldo, sumarios y medidas 5/15/30/60 días |
 | S-019 | CGR / Energía / Vivienda: 961/2024 y seguimiento | Borrador | — | Regularización registro 2023, saldos reintegrables, 12 observaciones, acciones derivadas y celeridad sumarios |
+| S-020 | COMPIN/Minsal, Senadis y Registro Civil: certificación discapacidad | Borrador | — | Acto del plan, respuesta 27220, rezago por etapa/fecha, contactos octubre y corrección efectiva |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -70,3 +71,8 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-014: ficha CGR 593/2026 verificada, pagos improcedentes, respaldos y cobros pendientes, 679 procedimientos iniciados 2017–2025 pendientes al informe. Vinculado a CV-007 sin sumar universos, plazos específicos e inicio de sumario ordenado; falta notificación y seguimiento. S-018 preparado.
 - CV-015: contraste ficha original 20/05/2025 y seguimiento 11/11/2026 CGR 961/2024. Observación contable de $1.609.910.000 en 2023 (pago 2024), fondos históricos no ejecutados/restituidos, 12 observaciones mantenidas y acciones derivadas; 7.3 subsanada. Evidencia material de persistencia durante 2026, no pérdida neta ni dolo acreditado. S-019 preparado.
 - Fichas CGR consultadas directamente, PDF íntegros aún pendientes; la revisión del asociado 593 no fue posible, no sortear restricción. No se obtuvo nuevo seguimiento de CGR de 610/593 mediante búsqueda dirigida; no prueba falta de corrección. Ninguna solicitud ni denuncia ingresada. Se preservan las fechas de las revisiones previas y casos sin hito nuevo.
+
+## Revisión adicional 22/12/2026 — salud y derechos fundamentales
+- CV-002: contrastadas glosas de septiembre 2025 y septiembre 2026; GES E −14.575 (−18,21%); proporción A +0,449 pp, C aumentó +8.996 en número. Se desglosa reducción E por nivel, no se infiere causa; nuevo decreto GES anterior a cambio amplía canasta de 87 a 90 problemas. No-GES IQ +68.003 y +37 días en mediana, CNE médica −99.698 registros, odontológica +23.069, mediana CNE −17 días. Evidencia favorable y adversa; diferencia de denominadores y limitación en dato de personas 2025; S-004 ampliado.
+- CV-016: INDH capítulo 4, Minsal y Salud Responde 05–06/10, oficio Registro Civil 1015 23/11. Reconocimiento por autoridad de rezago de 96 mil solicitudes a julio, media 9 meses y problema de avisos de rectificación; requiere verificar plazos para expedientes completos (Ley 20.422 art. 14), etapa, cohortes, responsabilidad y medidas. Origen estructural anterior; respuesta correctiva actual documentada, eficacia final no corroborada. No se localiza respuesta COMPIN a oficio 27220 ni informe consolidado posterior a octubre mediante búsqueda dirigida. MDSF 03/11 declara más de 1.800 certificaciones pendientes resueltas en Maule, sin universo regional ni serie; Registro Civil informa solo su etapa, 36 h declaradas. S-020 preparado.
+- Justicia: búsqueda focalizada de cambio posterior a urgencia 15/12 sin nuevo hito oficial localizado; no reitera conclusiones previas. Candidato separado licencias maternales COMPIN; solo índice oficial del oficio localizado, íntegro inaccesible; no se afirma incumplimiento. Mantener demás casos abiertos con fechas de última revisión previas. Sin denuncias ni solicitudes ingresadas.

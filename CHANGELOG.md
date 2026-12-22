@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.9 — 2026-12-22
+- CV-002: comparación interanual III T 2025–26 GES y no GES, denominadores, categorías A–E, niveles, cambio de canasta, diferencias entre personas/registros y mejoras/deterioros, atribución causal indeterminada.
+- CV-016: certificación discapacidad, rezago reconocido por COMPIN, plazo especial, barreras históricas INDH, plan actual y respuesta Registro Civil; comprobar avance, base jurídica y notificaciones. No dolo ni incumplimiento individual firme acreditados.
+- Incorporadas 11 referencias, S-004 ampliado y S-020 borrador, cola y matriz actualizadas. No se ingresaron solicitudes ni se cerraron casos.
+
 ## 0.1.8 — 2026-12-22
 - CV-001: verificado contenido de las dos respuestas públicas al oficio 26745; carta de reserva 23/11 e informe ministerial agregado 26/11 registrado 14/12. Sin acceso a documentos secretos; solicitud acotada. Urgencia legislativa 15/12, no ley.
 - CV-013: CGR 610, formación especialistas Maule, control de inhabilidades, cobranza y remisión penal anunciada. CV-014: CGR 593 Hospital El Carmen, pagos, respaldo, sumarios y medidas; enlaza CV-007 sin sumar universos. CV-015: CGR 961 original y seguimiento 11/11/26, registro histórico inexacto, persistencia de observaciones y corrección parcial. No dolo acreditado.
