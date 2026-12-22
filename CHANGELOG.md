@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## 0.1.11 — 2026-12-22
+- CV-020 nuevo: cambio efectivo de calendario de la Defensoría de Víctimas por leyes 21.780/21.854, 10 regiones posteriores y 6 anteriores; seguimiento normativo, territorial y preventivo.
+- CV-021 nuevo: protección acogida por omisión coordinada en transporte escolar según comunicación judicial; oficio ministerial y acciones previas contrastadas. Ejecutoria, cumplimiento y responsabilidad individual pendientes.
+- CV-001: informe Senado, desacuerdo de criterios, inconsistencia cuantitativa de Gendarmería y subprueba DL 321 de notificaciones; no extrapolar cifras ni atribuir delitos.
+- CV-005: preparación de juicio oral en Convenios Antofagasta, hechos de 2022; distinguir acusación y condena, transferencias y restitución.
+- Fuentes F143–F165, 3 borradores S-024–S-026; matriz, agenda, seguimiento y cola actualizados. No se ingresaron escritos ni se cerraron casos.
+
 ## 0.1.10 — 2026-12-22
 - CV-017, CGR 246/2026 y oficio 755 MINVU: irregularidades de dos adquisiciones 2024, instrucción correctiva actual, plazos desde recepción, distinción de diferencia de tasación y daño fiscal; remisión y disciplina anunciadas, sin dolo acreditado.
 - CV-018, incidente de abonos septiembre según respuesta IPS, origen privado declarado y controles estatales a verificar; regularización reportada.

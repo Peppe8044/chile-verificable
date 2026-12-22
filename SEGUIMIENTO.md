@@ -4,7 +4,7 @@ Actualizado: 22/12/2026. Nada se ha presentado como parte del proyecto.
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
 | S-001 | MINJUS, antecedentes decretos | Borrador | — | Contenido de respuestas verificado; acotar a datos agregados/disociados del subconjunto y protección; excluir anexos secretos |
-| S-002 | Gendarmería, egresos por causal | Borrador | — | Revisión e ingreso ciudadano |
+| S-002 | Gendarmería, egresos por causal y notificaciones | Borrador | — | Obtener presentación y denominadores; registros agregados DL 321 separados |
 | S-003 | CGR, revisión decretos | Borrador | — | Verificar oficios de 22/10 y 03/12 y estado de fiscalización |
 | S-004 | Salud, GES y no GES | Borrador | — | Canasta común, series mensuales/red, causas y planes de IQ y GES por competencia |
 | S-005 | Lo Barnechea, reparación | Borrador en espera | — | CDE anuncia medidas prejudiciales 21/12; verificar expediente tribunal y acción de fondo antes de evaluar cualquier ingreso |
@@ -26,6 +26,9 @@ Actualizado: 22/12/2026. Nada se ha presentado como parte del proyecto.
 | S-021 | MINVU/SERVIU RM/CGR, adquisiciones y medidas | Borrador | — | Recepción y respuestas a 755; informe 246 y seguimiento, disciplina, remisión anunciada y peritaje |
 | S-022 | IPS/SP, continuidad de beneficios | Borrador | — | Incidente septiembre, regularización, causa y controles preventivos; verificar supervisión |
 | S-023 | CPLT y municipios/GORE, aportes casinos | Borrador | — | Confirmar fechas, formatos, conciliación y seguimiento de reincidencias |
+| S-024 | Justicia / Servicio / Prevención / CAJ, Defensoría Víctimas | Borrador | — | Instrumentos, DFL, calendario y continuidad territorial |
+| S-025 | Municipio / SEREMIs Los Lagos, transporte escolar | Borrador | — | Ejecutoria, obligaciones de coordinación y cumplimiento disociado |
+| S-026 | CDE / MINVU / SERVIU, Convenios Antofagasta | Borrador | — | Estado patrimonial y controles posteriores; no duplicar querellas |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -86,3 +89,11 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-019: nuevo, informe CPLT de noviembre registra 15/39 infracciones iniciales de respuesta sobre recursos de casinos; no prueba desvío de dinero. SCJ y marco legal contrastados; competencia ordinaria de municipios/GORE y fiscalizadores, no Presidencia. S-023.
 - CV-003: nuevos actos y actuaciones en expedientes SMA; res 3472 y 3473; plazo 22/12 por verificar después del vencimiento. CDE anunció petición cautelar 21/12 (extracto indexado, acceso directo bloqueado; expediente pendiente). SISS reporta >2.400 análisis sin excedencias en agua potable del universo descrito; planilla no accesible. Sernageomin informa fiscalización y comité anunciado. S-005 en espera y S-006 ampliado; no inferir calidad del río ni omisión estatal actual.
 - Justicia: nueva búsqueda dirigida a cambio probatorio de CV-001 sin hito oficial material localizado; no modifica última comprobación ni repite alertas. No se modifica estado de otros casos sin nueva prueba. Ninguna denuncia, solicitud ni acción judicial ingresada; no se cierra ningún caso.
+
+## Revisión adicional 22/12/2026 — justicia, víctimas, educación y probidad
+- CV-020: nuevo. Ley 21.854 publicada 13/11; modifica Ley 21.780. Diez de 16 regiones tienen fecha posterior y seis anterior; fecha de cobertura completa adelantada. Contraste con mensaje y comisión Senado. Cambio de gestión actual, no se acredita daño ni ilegalidad; S-024 por instrumentos, continuidad y resultados.
+- CV-021: nuevo. Comunicación oficial PJ 27/11 indexada informa protección acogida por omisión arbitraria/discriminatoria y falta de coordinación Los Lagos; MINEDUC ORD 748 26/08 documenta reuniones y conocimiento. Omisión regional/municipal actual según pronunciamiento reportado; no dolo ni ejecutoria probados. Verificar 10/20 días desde ejecutoria y continuidad 2027. S-025.
+- CV-001: informe Senado 30/11 sobre boletín 18881-25; Fiscalía y DPP discrepan sobre aplicación temporal; 1.899/15.970 = 11,89% difiere del 10,7% consignado. Se documenta reconocimiento ministerial de deficiencias de avisos en libertad condicional, régimen separado; se contrastan reglas DL 321 y datos locales/anuales no intercambiables. No nuevo pronunciamiento sobre los 56 ni inferencia de culpabilidad.
+- CV-005: arista Convenios Antofagasta, Fiscalía reporta preparación oral 21/12 (extracto oficial indexado), CDE antecedentes 2023 y cuenta 2026. Hechos de 2022; acusaciones no equivalen a condena; diferenciar transferencias, daño y recuperación. S-026.
+- Candidato Comisión Verdad y Niñez: [ficha Cámara](https://camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=340072) indexada registra respuesta 29/10 a oficio 25590; contenido no localizado. [PJ 16/12](https://www.pjud.cl/prensa-y-comunicaciones/noticias-del-poder-judicial/151147) reporta reunión institucional, no acredita hechos contractuales. Próxima prueba: PDF completo, registros y deber; no abrir dossier aún.
+- CV-003: control temporal; el día 22/12 aún transcurría al momento de revisión (~15 h Chile), no se afirma incumplimiento de plazo. No hubo evidencia posterior al vencimiento que permita modificar estado. S-005 y S-006 mantienen seguimiento. No se cierran casos ni ingresan escritos. Otras materias conservan sus fechas de última revisión documental.
