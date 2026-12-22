@@ -1,6 +1,6 @@
 # CV-012 — Expulsión/cancelación de matrícula y continuidad educativa
 
-**Corte:** 21/12/2026. P1 por derechos fundamentales; indicador adverso, no auditoría de infracción ni prueba de violencia individual. [Defensoría de la Niñez, 16/12/2026](https://www.defensorianinez.cl/expedientes-de-expulsion-y-cancelacion-de-matricula-escolar-aumentaron-un-101-durante-el-primer-semestre-de-2026/) y [Observatorio, sección educación, tabla 2 y serie](https://observatorio.defensorianinez.cl/educacion/) presentan expedientes administrativos de expulsión y cancelación de matrícula.
+**Corte:** 21/12/2026. P1 por derechos fundamentales; indicador adverso, no auditoría de infracción ni prueba de violencia individual. [Defensoría de la Niñez, 16/12/2026](https://www.defensorianinez.cl/expedientes-de-expulsion-y-cancelacion-de-matricula-escolar-aumentaron-un-101-durante-el-primer-semestre-de-2026/) y [Observatorio, sección educación, tabla 2 y serie](https://observatorio.defensorianinez.cl/educacion/) presentan expedientes administrativos de expulsión y cancelación de matrícula **en establecimientos con financiamiento estatal**, con datos aportados por la Superintendencia de Educación; no es universo de todos los establecimientos del país.
 
 | Periodo comparable | Expedientes |
 |---|---:|
