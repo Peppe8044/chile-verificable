@@ -12,10 +12,13 @@ Actualizado: 21/12/2026. Nada se ha presentado como parte del proyecto.
 | S-007 | CGR, CIC 20 y 21 | Borrador | — | Pedir seguimiento público |
 | S-008 | Defensoría Niñez, medidas | Borrador | — | Consultar antecedentes públicos |
 | S-009 | CDE / Minsal / SSMS, restitución y controles Hospital de Buin | Borrador | — | Verificar fallo y ejecutoria; consultar información pública sobre recuperación y medidas |
-| S-010 | MMA: expedientes y estado 43 decretos ambientales | Borrador | — | Contrastar estado de cada decreto y plazo vinculante |
+| S-010 | MMA: 43 decretos; CGR / CONAF / SERNAPESCA / SBAP: seguimiento 177 | Borrador | — | Estado y plazo de cada decreto; verificar correcciones separadas DS 1/2024 |
 | S-011 | CGR / SSMC: CIC 25 y cumplimiento instrucciones | Borrador | — | Estado posterior a 23/10 por entidad y respuesta al oficio 15/12 |
-| S-012 | CGR / SERMIG / PDI / Niñez / RR.EE.: Informe 541, protección y reserva | Borrador | — | Seguimiento posterior a 13/10; resoluciones y verificación de medidas |
+| S-012 | CGR / SERMIG / PDI / Niñez / RR.EE.: Informe 541, protección y reserva | Borrador | — | PDF y descargos; seguimiento posterior a 13/10, visitas, remisión a Fiscalía y examen de cuentas |
 | S-013 | CGR / SSM / Hospital / municipio / Subsecretaría: SAMU Talca | Borrador | — | Verificar recepción, plazo, avances, denominadores y respuestas de oficios 31265–31269 |
+| S-014 | CGR / Servicio Protección Especializada / Subsecretaría Niñez: 276 y 933 | Borrador | — | Recepción, estado de acciones 15/60 días, protección y seguimiento de controles y recuperaciones |
+| S-015 | CGR / Carabineros / Seguridad Pública: 732 | Borrador | — | Recepción y medidas, agregado de control 2026, verificación nacional |
+| S-016 | Supereduc / Mineduc / SEREMI: convivencia y continuidad | Borrador | — | Desagregación mensual, resultados y cumplimiento de reubicación, formación y apoyo |
 
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
@@ -49,3 +52,11 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - [CV-009](casos/CV-009-samu-talca.md): incorporadas conclusiones oficiales de Informe CGR 658/2026, brechas y transgresiones explícitas de procedimientos de traslado y coordinación, descargos y exigencias correctivas. Se registran diferencias de periodo y aritmética en la ficha; PDF íntegro, anexos y seguimiento pendientes. No se atribuye dolo ni se afirma incumplimiento de plazo posterior. S-013 preparado.
 - [CV-001](casos/CV-001-justicia.md): localizadas dos respuestas oficiales a oficio 26745, oficio ministerial 8333 con medidas declaradas y solicitud adicional a CGR del 03/12; no se equipara respuesta a Cámara con respuesta a Defensoría ni se acredita eficacia de las medidas.
 - Se incorpora [cola persistente](COLA-INVESTIGACION.md) por caso/sector: evidencia ya revisada, prueba pendiente, prioridad, próxima acción y reglas de cierre. No se han ingresado solicitudes.
+
+## Revisión adicional 21/12/2026 — niñez, seguridad, ambiente y educación
+- CV-008: localizada ficha original 541/2025; confirma limitaciones de seguimiento y remisión a Fiscalía de antecedentes sobre difusión del preinforme. Distingue denuncia de SERMIG. Aún faltan PDF íntegro, descargos fechados y cumplimiento posterior a 13/10; se mantiene prioridad.
+- CV-010: dos fiscalizaciones separadas del Servicio Protección Especializada; 276/2026 documenta condiciones y demoras en denuncia/registro de hechos potencialmente delictivos; 933/2024 seguimiento 22/07 acredita 13 observaciones mantenidas y dos subsanadas, más reparo $2.011.335 desestimado tras rendición. Riesgo grave y control pendiente; no dolo ni perjuicio neto acreditado. S-014 preparado.
+- CV-006: ficha CGR 177/2026 constata incumplimientos al plan vigente también en abril 2026, separados del retiro de 43 decretos. S-010 ampliado.
+- CV-011: CGR 732/2026, control de registros de patrullaje RM 2025; medidas y procedimiento disciplinario ordenados, atribución histórica; S-015 preparado.
+- CV-012: datos de Defensoría y tabla original, +101,05% expedientes interanuales, no sanciones firmes/personas; examen preliminar de deberes de reubicación y Ley 21.809; S-016 preparado. No inferir causalidad.
+- Fichas CGR consultadas directamente; PDF, anexos y recepción/estado posterior pendientes. Se registran discrepancias de fechas y límites, evidencia favorable y contraria. No se han presentado escritos.

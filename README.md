@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Versión 0.1.6 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Versión 0.1.7 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -17,10 +17,13 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-003 | Medioambiente | Los Bronces, expediente SMA D-310-2026; alerta sanitaria regional y medida de detención autorizada. | [Procedimiento en curso](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate. | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
-| CV-006 | Regulación ambiental | Retiro de 43 decretos el 12/03/2026; MMA reportó 11 reingresados al 16/11. | [Decisión actual documentada; legalidad por evaluar](casos/CV-006-decretos-ambientales.md) |
+| CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
 | CV-007 | Control administrativo | 485 suspensiones al corte marzo 2026; 11 de 77 entidades reportaron inicio de procedimientos por demoras al 15/10. | [Seguimiento de instrucciones CGR](casos/CV-007-sumarios.md) |
-| CV-008 | Niñez y migración; reserva administrativa | Tres procedimientos disciplinarios registrados por CEI; uno investiga la difusión de un preinforme reservado en junio 2026. | [Control y medidas correctivas por verificar](casos/CV-008-ninez-migrante.md) |
+| CV-008 | Niñez y migración; reserva administrativa | CGR 541/2025 confirma falta de acciones concretas de seguimiento comunicadas en descargos al preinforme y remisión de antecedentes de su difusión a Fiscalía. | [Correcciones y estado procesal pendientes](casos/CV-008-ninez-migrante.md) |
 | CV-009 | Salud, emergencias | CGR constató demoras R1/R2, brechas de flota y coordinación en SAMU Talca; medidas con seguimiento pendiente. | [Incumplimientos constatados; atribución y cumplimiento por verificar](casos/CV-009-samu-talca.md) |
+| CV-010 | Protección residencial y fondos de niñez | CGR 276/2026: demoras en denuncia y registros, brechas sanitarias; seguimiento 933/2024: 13 observaciones mantenidas, dos subsanadas y reparo desestimado. | [Fiscalización y corrección pendientes](casos/CV-010-proteccion-residencial.md) |
+| CV-011 | Seguridad y control de servicios policiales | CGR 732/2026: deficiencias de registros y control en 12 unidades RM durante 2025. | [Seguimiento de corrección, sin omisión actual probada](casos/CV-011-patrullajes.md) |
+| CV-012 | Educación y protección escolar | 1.719 expedientes de expulsión/cancelación 1S 2026 vs 855 1S 2025; no equivalen a personas ni sanciones firmes. | [Indicador adverso, causalidad pendiente](casos/CV-012-convivencia-escolar.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -39,4 +42,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre nueve dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre doce dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.7 — 2026-12-21
+- CV-008: ficha CGR 541 localizada, omisiones de seguimiento comunicadas al preinforme y remisión de antecedentes a Fiscalía; no dolo acreditado. CV-006: CGR 177 sobre plan RECOGE vigente y validaciones abril 2026, separado del retiro de decretos.
+- CV-010: dos auditorías Protección Especializada; demoras de denuncia y salud, control de tarjetas y seguimiento con observaciones mantenidas, correcciones y reparo desestimado. CV-011: control de registros policiales 2025. CV-012: datos de expedientes escolares, denominadores y ley aplicable.
+- Matriz, seguimiento y cola ampliados; S-014 a S-016 y complementos S-010/S-012, no ingresados. Fichas oficiales consultadas, PDF íntegros pendientes; no se atribuye dolo ni responsabilidad por coincidencia temporal.
+
 ## 0.1.6 — 2026-12-21
 - CV-009: ficha oficial CGR 658/2026 consultada directamente, incumplimientos en atención de urgencias SAMU Talca y exigencias de corrección; descargos, discrepancias del periodo y cálculos, competencias y atribución delimitadas. PDF íntegro pendiente.
 - CV-001: respuestas parlamentarias y oficio MINJUS 8333 sobre medidas declaradas; distingue solicitudes a Cámara y Defensoría. Seguimiento de oficio CGR 03/12.
