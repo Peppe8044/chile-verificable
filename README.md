@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **22 de diciembre de 2026**. Versión 0.1.14 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **23 de diciembre de 2026**. Versión 0.1.15 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -34,6 +34,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-020 | Protección de víctimas | Ley 21.854 reprograma 10 regiones a fecha posterior y 6 a fecha anterior; cobertura completa antes. | [Cambio normativo acreditado; impacto y ejecución pendientes](casos/CV-020-defensoria-victimas.md) |
 | CV-021 | Educación y transporte | Corte acoge protección por omisión de coordinación municipal/SEREMIs en Los Lagos, según información oficial. | [Pronunciamiento reportado; ejecutoria y cumplimiento pendientes](casos/CV-021-transporte-escolar.md) |
 | CV-022 | Derechos fundamentales y víctimas | Reducción de M$125.204 (6,83% de base 2026); Comisión reporta continuidad de 20/41 profesionales en mayo y medidas de contingencia luego de advertencia previa. | [Decisión actual documentada; posible insuficiencia administrativa, no dolo probado](casos/CV-022-comision-verdad-ninez.md) |
+| CV-023 | Salud e infraestructura | Panel recomienda reconocer 55 días de retraso de revisión MOP, todos en 2025; acto 2026 concede 94 días en dos hitos por diferencias prediales heredadas. Impacto en plazo final no acreditado. | [Hallazgo técnico; medidas correctivas actuales, sin dolo probado](casos/CV-023-hospital-coquimbo.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -52,4 +53,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre veintidós dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre veintitrés dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

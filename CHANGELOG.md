@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.15 — 2026-12-23
+- CV-023: nueva investigación de infraestructura sanitaria con recomendación original de Panel Técnico de Concesiones; 55 días administrativos de revisión en 2025, discordancia parcial 35/39, distinción del efecto en programación; extensión de 94 días a dos hitos y expropiación en 2026 por problema previo. Comparación física equivalente y examen inicial DS 130. Sin dolo ni responsabilidad judicial probada; S-028, matriz, agenda y cola actualizadas.
+- CV-003: control posterior al 22/12, MP-016 doc. 45 fechado 21/12, sin acta posterior ni cambio procesal verificado. F211–226 incorporadas. Se mantiene seguimiento sin afirmar incumplimiento posterior ni cerrar casos; ningún escrito ingresado.
+
 ## 0.1.14 — 2026-12-22
 - CV-022 nuevo: continuidad de Comisión Verdad y Niñez, decisiones de abril, advertencias y efecto presupuestario documentados; contraste institucional y prueba pendiente de cobertura y toma de razón con alcance. F189–207, S-027, cola, matriz, agenda y seguimiento. Clasificación actual/heredada diferenciada; no dolo ni falta de servicio acreditados.
 - Salud perinatal: candidato F208–210, falta fallo directo; Mapocho sin cambio documental postplazo aún verificable. Ninguna presentación oficial, ningún caso cerrado.
