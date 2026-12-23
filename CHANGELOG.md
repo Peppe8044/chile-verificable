@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.17 — 2026-12-23
+- CV-025 nuevo: CGR IF 760/2023 y seguimiento 27/04/2026 contrastados con actas CEI 11, declaración de Fiscalía y explicaciones de dirección actual, anterior y gremio. Denominadores, no sumar montos ni declarar dolo. Ausencia de respuesta registrada al cierre CEI 11, oficio 7 reiterado; verificar recepción/justificación y estado actual. S-030, agenda, matriz, cola y seguimiento.
+- F257–272 incorporadas. MP-016/D-310 sin actualización documental posterior al plazo indexado al mediodía; vigilancia P0. Ningún caso cerrado ni escrito ingresado.
+
 ## 0.1.16 — 2026-12-23
 - CV-001/003: incorporados oficios de creación CEI 17/18, mandatos, estado y fechas no publicadas de constitución/vencimiento; no equivalen a fallo ni prueban nuevos hechos. MP-016 y D-310 sin cambio documental.
 - CV-024: castigo específico de inventarios de Codelco US$122,692 millones por registros 2024–25, contraste con revisión limitada, cronología de investigación penal y acciones actuales, CEI 15/16 y comparaciones equivalentes con límites. Sin dolo judicialmente acreditado; S-029 y agenda/cola/matriz ampliadas.

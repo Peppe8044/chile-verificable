@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **23 de diciembre de 2026**. Versión 0.1.16 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **23 de diciembre de 2026**. Versión 0.1.17 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -36,6 +36,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-022 | Derechos fundamentales y víctimas | Reducción de M$125.204 (6,83% de base 2026); Comisión reporta continuidad de 20/41 profesionales en mayo y medidas de contingencia luego de advertencia previa. | [Decisión actual documentada; posible insuficiencia administrativa, no dolo probado](casos/CV-022-comision-verdad-ninez.md) |
 | CV-023 | Salud e infraestructura | Panel recomienda reconocer 55 días de retraso de revisión MOP, todos en 2025; acto 2026 concede 94 días en dos hitos por diferencias prediales heredadas. Impacto en plazo final no acreditado. | [Hallazgo técnico; medidas correctivas actuales, sin dolo probado](casos/CV-023-hospital-coquimbo.md) |
 | CV-024 | Minería estatal y patrimonio público | Codelco registra castigo de inventarios de US$122,692 millones por inconsistencias de producción 2024–2025; Fiscalía investiga, auditorías pendientes y CEI 15/16 constituida. | [Ajuste contable documentado, origen anterior; dolo no acreditado](casos/CV-024-codelco-inventarios.md) |
+| CV-025 | Alimentación escolar y fondos públicos | CGR: 284/796.043 onces estimadas entregadas en 2022, pagos fijos asociados $3.554.518.283; 19/23 observaciones mantenidas al 27/04/2026. CEI 11 registra falta de respuesta de JUNAEB al cierre; Fiscalía investiga, sin monto ilícito determinado al 07/10. | [Fiscalización; posible omisión actual, dolo no acreditado](casos/CV-025-junaeb-alimentacion.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
