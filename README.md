@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **23 de diciembre de 2026**. Versión 0.1.15 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **23 de diciembre de 2026**. Versión 0.1.16 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -12,9 +12,9 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 
 | ID | Materia | Hallazgo de partida | Estado |
 |---|---|---|---|
-| CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
+| CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
-| CV-003 | Medioambiente | CDE comunica querella penal 22/12 contra privados; IFA SMA documenta advertencia 09/11 y dos puntos sin transmisión por 294/150 días al 10/12, con antecedentes de 2022–23. Se examina eventual omisión administrativa posterior; sin dolo estatal ni condena acreditados. SISS informa suministro potable monitoreado sin excedencias. | [Alerta prioritaria, control y expedientes pendientes](casos/CV-003-mapocho.md) |
+| CV-003 | Medioambiente | CDE comunica querella penal 22/12 contra privados; IFA SMA documenta advertencia 09/11 y dos puntos sin transmisión por 294/150 días al 10/12, con antecedentes de 2022–23. Se examina eventual omisión administrativa posterior; sin dolo estatal ni condena acreditados. SISS informa suministro potable monitoreado sin excedencias; CEI 18 aprobada 21/12 para fiscalizar actos estatales actuales. | [Alerta prioritaria, control y expedientes pendientes](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate; preparación de juicio oral Convenios Antofagasta (sin condena). | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
@@ -35,6 +35,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-021 | Educación y transporte | Corte acoge protección por omisión de coordinación municipal/SEREMIs en Los Lagos, según información oficial. | [Pronunciamiento reportado; ejecutoria y cumplimiento pendientes](casos/CV-021-transporte-escolar.md) |
 | CV-022 | Derechos fundamentales y víctimas | Reducción de M$125.204 (6,83% de base 2026); Comisión reporta continuidad de 20/41 profesionales en mayo y medidas de contingencia luego de advertencia previa. | [Decisión actual documentada; posible insuficiencia administrativa, no dolo probado](casos/CV-022-comision-verdad-ninez.md) |
 | CV-023 | Salud e infraestructura | Panel recomienda reconocer 55 días de retraso de revisión MOP, todos en 2025; acto 2026 concede 94 días en dos hitos por diferencias prediales heredadas. Impacto en plazo final no acreditado. | [Hallazgo técnico; medidas correctivas actuales, sin dolo probado](casos/CV-023-hospital-coquimbo.md) |
+| CV-024 | Minería estatal y patrimonio público | Codelco registra castigo de inventarios de US$122,692 millones por inconsistencias de producción 2024–2025; Fiscalía investiga, auditorías pendientes y CEI 15/16 constituida. | [Ajuste contable documentado, origen anterior; dolo no acreditado](casos/CV-024-codelco-inventarios.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -53,4 +54,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre veintitrés dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre veinticuatro dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

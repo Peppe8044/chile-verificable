@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.16 — 2026-12-23
+- CV-001/003: incorporados oficios de creación CEI 17/18, mandatos, estado y fechas no publicadas de constitución/vencimiento; no equivalen a fallo ni prueban nuevos hechos. MP-016 y D-310 sin cambio documental.
+- CV-024: castigo específico de inventarios de Codelco US$122,692 millones por registros 2024–25, contraste con revisión limitada, cronología de investigación penal y acciones actuales, CEI 15/16 y comparaciones equivalentes con límites. Sin dolo judicialmente acreditado; S-029 y agenda/cola/matriz ampliadas.
+- F227–256 registradas, candidatos cables y ciberseguridad en cola; ningún caso cerrado ni escrito ingresado.
+
 ## 0.1.15 — 2026-12-23
 - CV-023: nueva investigación de infraestructura sanitaria con recomendación original de Panel Técnico de Concesiones; 55 días administrativos de revisión en 2025, discordancia parcial 35/39, distinción del efecto en programación; extensión de 94 días a dos hitos y expropiación en 2026 por problema previo. Comparación física equivalente y examen inicial DS 130. Sin dolo ni responsabilidad judicial probada; S-028, matriz, agenda y cola actualizadas.
 - CV-003: control posterior al 22/12, MP-016 doc. 45 fechado 21/12, sin acta posterior ni cambio procesal verificado. F211–226 incorporadas. Se mantiene seguimiento sin afirmar incumplimiento posterior ni cerrar casos; ningún escrito ingresado.
