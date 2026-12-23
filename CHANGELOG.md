@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.14 — 2026-12-22
+- CV-022 nuevo: continuidad de Comisión Verdad y Niñez, decisiones de abril, advertencias y efecto presupuestario documentados; contraste institucional y prueba pendiente de cobertura y toma de razón con alcance. F189–207, S-027, cola, matriz, agenda y seguimiento. Clasificación actual/heredada diferenciada; no dolo ni falta de servicio acreditados.
+- Salud perinatal: candidato F208–210, falta fallo directo; Mapocho sin cambio documental postplazo aún verificable. Ninguna presentación oficial, ningún caso cerrado.
+
 ## 0.1.13 — 2026-12-22
 - CV-003: querella penal comunicada por CDE y nueva coordinación de Fiscalía; informe técnico 2026 y contraste IFA 2022 acreditan brechas de monitoreo y advertencia previa. Se separa origen privado, eventual omisión fiscalizadora heredada/actual y actuación penal autónoma. D-305-2024 y eventual impedimento de PdC en D-310, sin presunción de dolo o sanción.
 - CV-001: cuenta judicial 11/12, resolución no localizada. Fuentes F172–F188, cola, matriz, seguimiento, agenda y borrador S-006 actualizados. Sin escritos ingresados ni casos cerrados.
