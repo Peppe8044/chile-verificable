@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.19 — 2026-12-23 noche
+- CV-003: F291–297, resolución escrita S-87-2026 de 21/12. Tribunal constata déficit de justificación de duración pedida por SMA, concede 10 días desde 19/12; distinguir responsabilidad actual por fundamentación de decisión jurisdiccional, no inferir dolo o daño adicional. CDE informa demanda de reparación el 22/12; S-005 suspendida, S-006 ampliada, control de eventual renovación priorizado. MP-016 49 documentos, sin acta postplazo recuperada. CV-020 búsqueda dirigida DFL/reglamento sin instrumento nuevo recuperado, no afirmar mora. Matriz, cola, registro y vías legales actualizados; ningún escrito ni cierre.
+
 ## 0.1.18 — 2026-12-23 tarde
 - CV-003: F273–282, nueve votaciones del 22/12 (7 aprobadas, 2 rechazadas) y deber constitucional de respuesta; no cierre/revocación/remoción ejecutados por acuerdos ni mora declarada.
 - CV-026: F283–290, patentes de aguas, actos pre/post 11/03 y contraste de transitorios; oficio parlamentario cita estimación no validada; dictamen y aplicación pendientes. S-031, matriz, agenda, cola y seguimiento; corrección contador README y fila S-030 en seguimiento. Sin escritos ingresados o casos cerrados.
