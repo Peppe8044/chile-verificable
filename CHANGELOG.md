@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.18 — 2026-12-23 tarde
+- CV-003: F273–282, nueve votaciones del 22/12 (7 aprobadas, 2 rechazadas) y deber constitucional de respuesta; no cierre/revocación/remoción ejecutados por acuerdos ni mora declarada.
+- CV-026: F283–290, patentes de aguas, actos pre/post 11/03 y contraste de transitorios; oficio parlamentario cita estimación no validada; dictamen y aplicación pendientes. S-031, matriz, agenda, cola y seguimiento; corrección contador README y fila S-030 en seguimiento. Sin escritos ingresados o casos cerrados.
+
 ## 0.1.17 — 2026-12-23
 - CV-025 nuevo: CGR IF 760/2023 y seguimiento 27/04/2026 contrastados con actas CEI 11, declaración de Fiscalía y explicaciones de dirección actual, anterior y gremio. Denominadores, no sumar montos ni declarar dolo. Ausencia de respuesta registrada al cierre CEI 11, oficio 7 reiterado; verificar recepción/justificación y estado actual. S-030, agenda, matriz, cola y seguimiento.
 - F257–272 incorporadas. MP-016/D-310 sin actualización documental posterior al plazo indexado al mediodía; vigilancia P0. Ningún caso cerrado ni escrito ingresado.
