@@ -1,4 +1,7 @@
 # Historial de cambios
+## 0.1.25 — 2026-12-24 noche
+- CV-032 F376–383: nuevo dossier sobre RADAR5/2026 CGR Biobío, riesgo municipal de gestión de fondos y disponibilidad, alcance regional, régimen legal y fechas; informe íntegro no accesible, fiscalizaciones futuras; sin individualizar vulnerabilidades. S-037 y seguimiento.
+- CV-003 F384–389: constatación sectorial de incumplimiento privado y clausura preventiva productiva, anuncio oficial de querella del Ejecutivo y actualización agua/riego/alimentos, querella municipal y cierre preventivo de parque; estados/actos y datos de laboratorio pendientes. S-006 ampliada; no atribuir dolo ni contaminación domiciliaria por datos de río. No escritos ingresados ni cierres.
 
 ## 0.1.24 — 2026-12-24 tarde
 - CV-003 F355–363: resoluciones D-100 del 24/12 leídas (cautelares parciales y seis de oficio, demanda admitida; no sentencia), plazos y medidas de seguimiento; actos SMA 23/12 y paralización sectorial RE2693 citada, original pendiente. Contraste de citas jurídicas sin atribuir invalidez ni dolo; S-006 ampliada y S-005 suspendida.
