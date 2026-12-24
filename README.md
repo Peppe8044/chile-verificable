@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **24 de diciembre de 2026**. Versión 0.1.23 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **24 de diciembre de 2026**. Versión 0.1.24 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -14,7 +14,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 |---|---|---|---|
 | CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
-| CV-003 | Medioambiente | S-87-2026 autoriza 10 días desde 19/12 por fundamentación insuficiente de los 30 solicitados. D-100-2026: demanda CDE 21/12, inspección judicial 23/12 registra 5/8 bombas diseñadas operativas; tribunal declara incertidumbre, sin decisión cautelar ni prueba nueva de cese o descarga. | [P0; decisión cautelar y renovación pendientes, sin dolo estatal acreditado](casos/CV-003-mapocho.md) |
+| CV-003 | Medioambiente | 24/12: D-100 admite demanda y decreta cautelares parciales y seis medidas de oficio por riesgo de perjuicio irreparable; monitoreo, alertas, muestreos y plazos. SMA rechaza aclaración, cita paralización SERNAGEOMIN 23/12; referencias legales a revisar. | [P0; verificar cumplimiento y notificación, sin sentencia de fondo ni dolo estatal probado](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate; preparación de juicio oral Convenios Antofagasta (sin condena). | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
@@ -42,6 +42,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-028 | Prevención de desastres | 318/345 PCE dictados al corte septiembre 2026 frente a 253/345 en agosto 2024. PGRD asignación específica disminuyó M$274.299 (32,57%); devengó 13,26% de vigente a septiembre; compensaciones y fecha decreto pendientes. | [Déficit heredado, avance y ajuste documentados; fiscalización, sin dolo acreditado](casos/CV-028-gestion-riesgo-desastres.md) |
 | CV-029 | Salud, urgencias Hospital San José | CGR 1/2026 constató 44 atenciones tras 5–17 h y 24 retiros sin atención tras 5–18 h en ingresos de 12/11/2025; ordenó disciplina/medidas. Oficios 14/12/2026 exigen seguimiento. | [Riesgo asistencial prioritario; origen anterior, correcciones y eventual omisión actual por verificar, sin dolo acreditado](casos/CV-029-urgencia-hospital-san-jose.md) |
 | CV-030 | Tesorería, recaudación y probidad | CGR 687/2025 detecta 62 deudores con bienes por $78.868.935 declarados incobrables y diferencia contable histórica $1.439.157.522; seguimiento 23/11/26 mantiene 14/16 observaciones y subsana 2. | [Origen 2024; corrección parcial y posible omisión posterior por verificar; no pérdida ni dolo acreditados](casos/CV-030-tgr-incobrabilidad.md) |
+| CV-031 | Salud, vacunas y fondos públicos | CGR 603/2025 de 02/09/26 constata 762.326 dosis vencidas sin distribuir en campaña 2024 ($3.640.544.800; reparo anunciado), 58 anomalías RNI y brechas por grupo. Minsal informa explicación y revisión en Comisión Salud 30/09/26. | [Origen 2024; conciliación, reparación y recurrencia pendientes, sin dolo acreditado](casos/CV-031-vacunacion-influenza.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -60,4 +61,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre treinta dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre treinta y un dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

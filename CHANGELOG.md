@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.24 — 2026-12-24 tarde
+- CV-003 F355–363: resoluciones D-100 del 24/12 leídas (cautelares parciales y seis de oficio, demanda admitida; no sentencia), plazos y medidas de seguimiento; actos SMA 23/12 y paralización sectorial RE2693 citada, original pendiente. Contraste de citas jurídicas sin atribuir invalidez ni dolo; S-006 ampliada y S-005 suspendida.
+- CV-031 F364–375: CGR 603/2025 informe final de 02/09/26, hechos 2024; reparo anunciado $3.640.544.800 por dosis vencidas, brechas RNI y cobertura; contraste con Cámara y respuesta Minsal, normativa y datos 2026. PDF íntegro y rol reparo pendientes; S-036, cola y matriz actualizadas. CV-001 sin hitos nuevos localizados. No cierres ni escritos ingresados.
+
 ## 0.1.23 — 2026-12-24
 - CV-003 F343–347: verificación directa expediente D-100-2026, fecha efectiva demanda 21/12, resolución 22/12 y acta de inspección 23/12 (5/8 bombas diseñadas operativas, no capacidad ni cumplimiento). Incertidumbre sobre cese/controles; mantener P0 y seguimiento cautelar/S-87. S-006 complementada.
 - CV-030 F348–354: CGR 687/2025 y seguimiento 23/11/26; 14/16 observaciones mantenidas, 2 subsanadas; distinguir montos históricos, recaudación y contabilidad de perjuicio o dolo. Marco legal temporal, matriz, S-035 y cola; PDF íntegro pendiente. Ningún escrito ni cierre.
