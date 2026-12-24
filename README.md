@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **23 de diciembre de 2026**. Versión 0.1.19 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **23 de diciembre de 2026**. Versión 0.1.20 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -38,6 +38,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-024 | Minería estatal y patrimonio público | Codelco registra castigo de inventarios de US$122,692 millones por inconsistencias de producción 2024–2025; Fiscalía investiga, auditorías pendientes y CEI 15/16 constituida. | [Ajuste contable documentado, origen anterior; dolo no acreditado](casos/CV-024-codelco-inventarios.md) |
 | CV-025 | Alimentación escolar y fondos públicos | CGR: 284/796.043 onces estimadas entregadas en 2022, pagos fijos asociados $3.554.518.283; 19/23 observaciones mantenidas al 27/04/2026. CEI 11 registra falta de respuesta de JUNAEB al cierre; Fiscalía investiga, sin monto ilícito determinado al 07/10. | [Fiscalización; posible omisión actual, dolo no acreditado](casos/CV-025-junaeb-alimentacion.md) |
 | CV-026 | Aguas y patrimonio | Circular DGA 6 de 15/04/26 mantiene regla general de cálculo de patentes desde 2026; contrastar régimen transitorio especial. Oficio 31378 refiere estimación de 731.055 UTM y >4.000 usuarios 2023–26, no verificada por conciliación ni dictamen original. | [Riesgo fiscalizador; origen previo y acto actual, daño/dolo pendientes](casos/CV-026-patentes-aguas.md) |
+| CV-027 | Salud y transparencia | CPLT: 27/31 organismos incumplieron en ronda del 19/03/26; 42/97 solicitudes en tres rondas; Subsecretaría de Redes respondió a 57 días hábiles (tras prórroga) y parcialmente sobre metas, y recurrencia en 2024. 17 sumarios centrales 2024 sin conciliación de firmeza. | [Incumplimientos actuales documentados; dolo no acreditado](casos/CV-027-transparencia-listas-espera.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -56,4 +57,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre veintiséis dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre veintisiete dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

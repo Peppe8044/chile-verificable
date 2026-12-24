@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.20 — 2026-12-23 noche
+- CV-027 nuevo F298–308: CPLT tres rondas posteriores al 11/03; 27/31 y 42/97 incumplimientos, once indeterminados; Redes respuesta 57 días hábiles y parcial. Comparación 2024, seguimiento sumarios originales 2024, 17 centrales y 24 locales no conciliados; separar dolo, actos actuales y origen heredado. S-032 borrador. Agenda, cola, matriz, registro y enlaces CV-002/007 actualizados; candidato prevención emergencias F309. CV-003 sin cambio material en índice público al corte. No cierres ni escritos ingresados.
+
 ## 0.1.19 — 2026-12-23 noche
 - CV-003: F291–297, resolución escrita S-87-2026 de 21/12. Tribunal constata déficit de justificación de duración pedida por SMA, concede 10 días desde 19/12; distinguir responsabilidad actual por fundamentación de decisión jurisdiccional, no inferir dolo o daño adicional. CDE informa demanda de reparación el 22/12; S-005 suspendida, S-006 ampliada, control de eventual renovación priorizado. MP-016 49 documentos, sin acta postplazo recuperada. CV-020 búsqueda dirigida DFL/reglamento sin instrumento nuevo recuperado, no afirmar mora. Matriz, cola, registro y vías legales actualizados; ningún escrito ni cierre.
 
