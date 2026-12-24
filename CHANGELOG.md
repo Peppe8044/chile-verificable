@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.23 — 2026-12-24
+- CV-003 F343–347: verificación directa expediente D-100-2026, fecha efectiva demanda 21/12, resolución 22/12 y acta de inspección 23/12 (5/8 bombas diseñadas operativas, no capacidad ni cumplimiento). Incertidumbre sobre cese/controles; mantener P0 y seguimiento cautelar/S-87. S-006 complementada.
+- CV-030 F348–354: CGR 687/2025 y seguimiento 23/11/26; 14/16 observaciones mantenidas, 2 subsanadas; distinguir montos históricos, recaudación y contabilidad de perjuicio o dolo. Marco legal temporal, matriz, S-035 y cola; PDF íntegro pendiente. Ningún escrito ni cierre.
+
 ## 0.1.22 — 2026-12-24 mañana
 - CV-029 nuevo F326–339: informe CGR 1/2026, hechos de noviembre 2025 y oficios oficiales de diciembre 2026; obligaciones disciplinarias y correctivas, trazabilidad de conocimiento y medidas, contraste favorable Lampa. No confirmada persistencia, mora, daño individual ni dolo. S-034 borrador.
 - CV-009 F340–342: tres oficios 18/12; corroboración parcial de fecha y discrepancia cuantitativa pendiente; seguimiento ampliado. CV-003 ficha sin novedad; CEI 17 acceso limitado. Cola ampliada con candidatos TGR y vacunación. No cierres ni escritos ingresados.
