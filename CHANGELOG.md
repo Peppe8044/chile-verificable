@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.22 — 2026-12-24 mañana
+- CV-029 nuevo F326–339: informe CGR 1/2026, hechos de noviembre 2025 y oficios oficiales de diciembre 2026; obligaciones disciplinarias y correctivas, trazabilidad de conocimiento y medidas, contraste favorable Lampa. No confirmada persistencia, mora, daño individual ni dolo. S-034 borrador.
+- CV-009 F340–342: tres oficios 18/12; corroboración parcial de fecha y discrepancia cuantitativa pendiente; seguimiento ampliado. CV-003 ficha sin novedad; CEI 17 acceso limitado. Cola ampliada con candidatos TGR y vacunación. No cierres ni escritos ingresados.
+
 ## 0.1.21 — 2026-12-24 madrugada
 - CV-028 nuevo F310–325 (candidato F309): contrastadas cifras CGR y CPLT de 2024 con rendición presupuestaria de septiembre 2026. Avance PCE y déficit persistente; reducción de asignación PGRD 32,57% frente a ley inicial y ejecución septiembre 13,26% de vigente; explicación y compensaciones pendientes de conciliación. Actos posteriores al 11/03 y rectificación material sin prueba de pago erróneo. Matriz, agenda y cola; S-033 borrador. CV-003 sin novedad material localizada. No cierres ni escritos ingresados.
 
