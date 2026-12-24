@@ -1,5 +1,5 @@
 # Seguimiento público
-Actualizado: 23/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 24/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
@@ -39,6 +39,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-030 | JUNAEB / Mineduc / CGR / ChileCompra, alimentación escolar | Borrador | — | IF 760 y seguimiento, IF 553, saldos, respuesta CEI 7/13 y 5/14, control comparado |
 | S-031 | DGA/MOP/TGR/CGR, patentes por no uso | Borrador | — | Dictamen público, Circular 5, rectificación/conciliación, oficio 31378, remates agregados; no pedir reserva |
 | S-032 | CPLT / Redes / SS / Fonasa / CGR, transparencia salud | Borrador | — | Oficios, recepción, rectificación y seguimiento por órgano; metas GES EAR; estados disociados y control 17 sumarios, no pedir reserva |
+| S-033 | SENAPRED / Interior / DIPRES / CGR, planificación y PGRD | Borrador | — | Decreto de ajuste, informe de glosas, ejecución comparable, compensaciones, fechas de etapas DS86 y seguimiento CGR; no datos sensibles |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -146,3 +147,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 ## Revisión 23/12/2026 noche — fiscalización de acceso a información sanitaria
 - CV-027 F298–308, informe CPLT octubre 2026 publicado 16/11: tres rondas 19/03, 08/04 y 21/04, conductas de respuesta plenamente posteriores al cambio de mando, aunque datos solicitados 2024–25. 27/31 y 42/97 incumplimientos, 11 derivados sin constancia excluidos del numerador. Subsecretaría de Redes responde SAI3 tras oficio preliminar CPLT a 57 días hábiles, fuera de prórroga 04/06, omite metas GES; carga laboral alegada y respuesta tardía favorable parcial. Cohorte 65: 22 repetición, 20 no reiteración, 10 nueva, 2 ninguna, 11 indeterminada. 17 procesos centrales iniciados 02/05/24 elevados a sumario; ocho propuestas enviadas CGR, una a firma y ocho no terminados/imprecisos. 24 procesos locales no conciliados: no sumar. Art. 143 y plazos/prescripción por verificar. Sin dolo probado ni sanción firme localizada; fundamento de fiscalización. S-032 borrador; no se ingresaron escritos. CV-002/007 vinculados sin mezclar universos.
 - CV-003: consulta dirigida al índice MP-016 y resoluciones tribunal, CDE y reportes post 22/12: MP-016 aún 49, sin nueva acta de verificación ni rol nuevo localizado en fuentes consultadas. Priorizar comprobación antes de fin de S-87; sin alerta duplicada ni conclusión de cumplimiento. Otros casos preservados. Candidato prevención emergencias añadido a cola para contraste de planes actuales; no concluir mora de cifras históricas.
+
+## Revisión 24/12/2026 madrugada — prevención de desastres
+- CV-028 F309–325: candidato 14/12 contrastado con documentos originales CGR marzo/mayo 2024 (232 PCE, 29 PCRRD), CPLT febrero 2025 (datos 12/08/24: 253 PCE y 70 PCRRD aprobados), informe presupuesto 2027 (septiembre 2026: 318 PCE dictados, 65% PCRRD vigente informado). 27 PCE pendientes por diferencia; avance +65 desde agosto 2024, sin atribución íntegra actual. DIPRES línea PGRD M$842.253 inicial, 567.954 vigente y 75.295 devengados tercer trimestre. Reducción 32,57% de la línea, no del servicio; explicación oficial 3% servicio, priorización y gestión GORE, conciliación y decreto pendientes. No se recuperaron cortes equivalentes tercer trimestre 2025 ni primeros dos trimestres 2026. Actos adjudicación mayo y noviembre, corrección material acreditada; pago erróneo no probado. S-033 borrador. No se concluye dolo, ilegalidad de rebaja ni mora individual, sí fundamento de fiscalización y seguimiento. Sin escritos ingresados.
+- CV-003: nueva consulta directa el 24/12 al [índice MP-016](https://snifa.sma.gob.cl/MedidaProvisional/Ficha/536) conserva 49 documentos; no se localizó nuevo acto de control o decisión posterior en fuentes consultadas. Mantener P0 para comprobación antes del vencimiento S-87; no alerta redundante ni conclusión de cumplimiento. Casos previos preservados.

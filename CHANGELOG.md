@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.21 — 2026-12-24 madrugada
+- CV-028 nuevo F310–325 (candidato F309): contrastadas cifras CGR y CPLT de 2024 con rendición presupuestaria de septiembre 2026. Avance PCE y déficit persistente; reducción de asignación PGRD 32,57% frente a ley inicial y ejecución septiembre 13,26% de vigente; explicación y compensaciones pendientes de conciliación. Actos posteriores al 11/03 y rectificación material sin prueba de pago erróneo. Matriz, agenda y cola; S-033 borrador. CV-003 sin novedad material localizada. No cierres ni escritos ingresados.
+
 ## 0.1.20 — 2026-12-23 noche
 - CV-027 nuevo F298–308: CPLT tres rondas posteriores al 11/03; 27/31 y 42/97 incumplimientos, once indeterminados; Redes respuesta 57 días hábiles y parcial. Comparación 2024, seguimiento sumarios originales 2024, 17 centrales y 24 locales no conciliados; separar dolo, actos actuales y origen heredado. S-032 borrador. Agenda, cola, matriz, registro y enlaces CV-002/007 actualizados; candidato prevención emergencias F309. CV-003 sin cambio material en índice público al corte. No cierres ni escritos ingresados.
 
