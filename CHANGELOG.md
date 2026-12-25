@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.30 — 2026-12-25 tarde
+- CV-035 nuevo: informe CEI 12 aprobado 15/12 y firmado 22/12, contraste con requerimiento original FNE (2013–21), control administrativo, mejora en número de proveedores, limitaciones de cifras y fundamento para auditoría. Sin sentencia TDLC verificada ni daño/dolo estatal establecido. S-040, matriz, agenda y cola.
+- CV-003: actualización 25/12 y oficio 31659 a CGR; seguimiento de renovación anunciada 26/12 y entregas de proyectos, no aprobación ni ejecución. F426–438; 35 dossiers, sin cierres ni escritos ingresados.
+
 ## 0.1.29 — 2026-12-25 mediodía
 - CV-003 F413–425: evaluaciones originales ACHIPIA 12–14, mejora parcial y excedencias persistentes de riego, reparos analíticos y rectificaciones identificados sin imputación de dolo. Acto DGA de cierre y publicación, Minsal, alcance de reapertura por metales y contraste Valparaíso/SISS; separa riesgo Cd, Cu, agua potable y daño ecológico. Cola, matriz, agenda, seguimiento y S-006 ampliados, pendientes de revisión y nuevos datos. Sin cierres ni escritos ingresados.
 

@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **25 de diciembre de 2026**. Versión 0.1.29 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **25 de diciembre de 2026**. Versión 0.1.30 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -14,7 +14,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 |---|---|---|---|
 | CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
-| CV-003 | Medioambiente | 25/12: ACHIPIA N°14 (23/12) documenta mejora parcial, Mn/Cu aún sobre referencia en 2/3 canales medidos y deficiencias de datos a corregir; Minsal 24/12 precisa reapertura por metales. CEI y cautelares en curso. | [P0; calidad y suficiencia del control; sin dolo estatal probado](casos/CV-003-mapocho.md) |
+| CV-003 | Medioambiente | 25/12: ACHIPIA N°14 (23/12) documenta mejora parcial, Mn/Cu aún sobre referencia en 2/3 canales medidos y deficiencias de datos a corregir; Minsal 24/12 precisa reapertura por metales. Gobierno 25/12: 4/16 proyectos entregados (no aprobados), anuncio de renovación SMA 26/12; oficio CGR ampliatorio 22/12. CEI y cautelares en curso. | [P0; calidad y suficiencia del control; sin dolo estatal probado](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate; preparación de juicio oral Convenios Antofagasta (sin condena). | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
@@ -46,6 +46,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-032 | Seguridad municipal, fondos públicos | CGR RADAR5/2026: riesgos de gestión y mantenimiento en infraestructura examinada en 32/33 comunas del Biobío; fiscalizaciones anunciadas. | [P1; riesgo, competencia municipal; sin infracción ni dolo determinado](casos/CV-032-televigilancia-biobio.md) |
 | CV-033 | Probidad y ENAP | Nombramiento presidencial 17/03/26 y petición de renuncia 23/12, hecho esencial ENAP; Presidencia reconoce incompatibilidad práctica por defensa privada. Deberes de declaración/abstención verificables, cumplimiento pendiente. | [Actos actuales; riesgo de probidad, infracción/dolo no acreditados](casos/CV-033-enap-probidad.md) |
 | CV-034 | Infraestructura vial y probidad | TOP Arica, comunicación 11/05/26: 4/7 condenados, 3 absueltos y absoluciones parciales; hechos 2022–23. | [P1 alta; condenas reportadas, ejecutoria y control actual pendientes](casos/CV-034-vialidad-arica.md) |
+| CV-035 | Compras públicas, alimentación y vestuario | CEI 12, informe 22/12: controles y evaluaciones no suficientemente acreditados; convenio anterior con 1 proveedor vs 4 adjudicados 19/05/26. Requerimiento FNE por hechos 2013–21. | [P1 alta; fundamento de fiscalización, daño/dolo estatal no probados](casos/CV-035-vales-alimentacion-vestuario.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -64,4 +65,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre treinta y cuatro dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre treinta y cinco dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
