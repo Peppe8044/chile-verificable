@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.28 — 2026-12-25 mañana
+- CV-003 F409–412: presentación SERNAGEOMIN, control histórico, estados de medidas y observaciones a proyecto de remoción iniciado en la gestión actual; 15/16 actas sin conciliación. CEI 18–20 constituida 23/12, próximas comparecencias 28/12; fiscalización procedente, no ilícito ni dolo probado. Cola, matriz, agenda, seguimiento y S-006 ampliados; candidato EAT registrado con fuentes, pendiente estado normativo actual. Sin cierres, escritos o requerimientos ingresados.
+
 ## 0.1.27 — 2026-12-25 madrugada
 - CV-034, F401–408: ampliación de obras públicas y probidad, contraste Fiscalía y TOP Arica, condenas y absoluciones, hechos 2022–23; no confundir cifras de acusación con perjuicio ni decisiones judiciales con reducciones administrativas. Control actual, sentencias completas, ejecutoria y recuperación pendientes. Candidato separado O’Higgins con dos actas y oficios a recuperar; no constituye incumplimiento acreditado. S-039, matriz, agenda, seguimiento y cola ampliados, sin cierres ni escritos ingresados.
 

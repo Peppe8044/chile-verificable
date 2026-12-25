@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **25 de diciembre de 2026**. Versión 0.1.27 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **25 de diciembre de 2026**. Versión 0.1.28 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -14,7 +14,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 |---|---|---|---|
 | CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
-| CV-003 | Medioambiente | 24/12: D-100 admite demanda y decreta cautelares; SERNAGEOMIN confirma parada productiva por cumplimiento privado incompleto. Gobierno anuncia querella y medidas sanitarias/agrícolas acotadas; municipio anuncia acciones propias. | [P0; verificar medidas, plazos, datos y estados penales; sin sentencia definitiva ni dolo estatal probado](casos/CV-003-mapocho.md) |
+| CV-003 | Medioambiente | 25/12 revisión: presentación SERNAGEOMIN registra medidas históricas y proyecto sectorial aún no aprobado (ingreso 01/04); CEI constituida 23/12. Continúan cautelares D-100 y constatación de cumplimiento privado incompleto. | [P0; fiscalización de oportunidad del control, cumplimiento y plazos; sin dolo estatal probado](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate; preparación de juicio oral Convenios Antofagasta (sin condena). | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
