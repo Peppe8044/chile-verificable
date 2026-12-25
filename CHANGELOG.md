@@ -1,4 +1,9 @@
-# Historial de cambios## 0.1.26 — 2026-12-24 noche (segunda)
+# Historial de cambios
+
+## 0.1.27 — 2026-12-25 madrugada
+- CV-034, F401–408: ampliación de obras públicas y probidad, contraste Fiscalía y TOP Arica, condenas y absoluciones, hechos 2022–23; no confundir cifras de acusación con perjuicio ni decisiones judiciales con reducciones administrativas. Control actual, sentencias completas, ejecutoria y recuperación pendientes. Candidato separado O’Higgins con dos actas y oficios a recuperar; no constituye incumplimiento acreditado. S-039, matriz, agenda, seguimiento y cola ampliados, sin cierres ni escritos ingresados.
+
+## 0.1.26 — 2026-12-24 noche (segunda)
 - CV-033 F390–400: nuevo dossier ENAP. Contraste decreto 5/2026 y alcance CGR, comunicado Presidencia, hecho esencial ENAP/CMF, marco legal especial y política Rev.03 con deberes y plazos concretos. Actos actuales de nombramiento y solicitud de renuncia acreditados; cese jurídico, eventual procedimiento disciplinario y controles pendientes. Sin infracción, perjuicio ni dolo acreditados. S-038, matriz, agenda, seguimiento y cola actualizados. No duplicar asunto ambiental; no escritos ingresados ni cierres.
 
 ## 0.1.25 — 2026-12-24 noche

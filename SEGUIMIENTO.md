@@ -1,5 +1,5 @@
 # Seguimiento público
-Actualizado: 24/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 25/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
@@ -45,6 +45,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-036 | CGR / Subsal / Minsal, influenza 603/2025 | Borrador | — | Informe y recepción, rol/reparo, conciliación, bajas y registros agregados comparables, correcciones, disciplina pública y grupos objetivo |
 | S-037 | CGR / municipios y financiadores, RADAR5/2026 | Borrador | — | Informe público, periodo, auditorías, obligaciones, gastos y correcciones agregadas; sin datos operativos |
 | S-038 | Energía / CGR / CMF / ENAP, probidad y control | Borrador | — | Actos públicos, conocimiento, cese/reemplazo, estado fiscalización, constancias públicas y medidas; régimen especial ENAP |
+| S-039 | Vialidad / MOP / CGR / CDE, control de obras y probidad | Borrador | — | Fallos y firmeza, actos de control, disciplina, recuperación y universo; oficios O’Higgins como candidato aparte |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -181,3 +182,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 ## Revisión 24/12/2026 noche (segunda) — probidad ENAP
 - CV-033 F390–400: decreto original y oficio de toma de razón con alcance; comunicación Presidencia 23/12 (fuente indexada), hecho esencial a CMF y registro directo de composición. Designación y solicitud de renuncia actuales; no se ha acreditado infracción. Política Rev.03 y deberes internos/legales de declaración, abstención y mitigación con plazos diferenciados; no se sabe cuándo nació el conflicto ni si los deberes se incumplieron. Enlace CGR 23/12 no accesible directamente; acto disciplinario y cese jurídico pendientes. S-038 en borrador; no pedir documentos privados, no inferir influencia en investigación Mapocho, no acusar dolo.
 - CV-003: sin nueva fuente primaria material de requerimiento preventivo CGR nacional localizada (pista no publicada como hecho). Mantener nuevos hitos del 25/12 y 28/12; no repetir consultas de expedientes ya verificadas sin cambio. Ningún escrito ingresado ni cierre.
+
+## Revisión 25/12/2026 — madrugada, fondos e infraestructura
+- CV-034: contraste F401–408 documenta proceso penal regional, 4/7 condenados y 3 absueltos en comunicación TOP 11/05 (también absoluciones parciales), por hechos anteriores 2022–23; juicio iniciado el 23/03/26. No confundir acusación completa con fallo, ni pena sustitutiva o abono judicial con egreso administrativo. No se obtuvo ejecutoria, fallo completo ni actuaciones de corrección/restitución del MOP desde marzo. S-039 preparado, no ingresado. Riesgo histórico grave; no se acredita acto u omisión del Ejecutivo actual ni dolo suyo. No duplicar causa penal.
+- Candidato O’Higgins: actas 03/11 y 24/11 identifican oficios específicos de CGR y respuesta Vialidad; únicamente constancia parlamentaria de recepción y propuesta. Próxima prueba original y medidas, no abrir acusación. Continúan seguimientos de 25/12 (CV-003) y otros hitos sin cierre ni requerimientos ingresados.
