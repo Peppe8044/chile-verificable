@@ -1,4 +1,6 @@
-# Historial de cambios
+# Historial de cambios## 0.1.26 — 2026-12-24 noche (segunda)
+- CV-033 F390–400: nuevo dossier ENAP. Contraste decreto 5/2026 y alcance CGR, comunicado Presidencia, hecho esencial ENAP/CMF, marco legal especial y política Rev.03 con deberes y plazos concretos. Actos actuales de nombramiento y solicitud de renuncia acreditados; cese jurídico, eventual procedimiento disciplinario y controles pendientes. Sin infracción, perjuicio ni dolo acreditados. S-038, matriz, agenda, seguimiento y cola actualizados. No duplicar asunto ambiental; no escritos ingresados ni cierres.
+
 ## 0.1.25 — 2026-12-24 noche
 - CV-032 F376–383: nuevo dossier sobre RADAR5/2026 CGR Biobío, riesgo municipal de gestión de fondos y disponibilidad, alcance regional, régimen legal y fechas; informe íntegro no accesible, fiscalizaciones futuras; sin individualizar vulnerabilidades. S-037 y seguimiento.
 - CV-003 F384–389: constatación sectorial de incumplimiento privado y clausura preventiva productiva, anuncio oficial de querella del Ejecutivo y actualización agua/riego/alimentos, querella municipal y cierre preventivo de parque; estados/actos y datos de laboratorio pendientes. S-006 ampliada; no atribuir dolo ni contaminación domiciliaria por datos de río. No escritos ingresados ni cierres.

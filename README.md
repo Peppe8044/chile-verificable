@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **24 de diciembre de 2026**. Versión 0.1.25 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **24 de diciembre de 2026**. Versión 0.1.26 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -44,6 +44,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-030 | Tesorería, recaudación y probidad | CGR 687/2025 detecta 62 deudores con bienes por $78.868.935 declarados incobrables y diferencia contable histórica $1.439.157.522; seguimiento 23/11/26 mantiene 14/16 observaciones y subsana 2. | [Origen 2024; corrección parcial y posible omisión posterior por verificar; no pérdida ni dolo acreditados](casos/CV-030-tgr-incobrabilidad.md) |
 | CV-031 | Salud, vacunas y fondos públicos | CGR 603/2025 de 02/09/26 constata 762.326 dosis vencidas sin distribuir en campaña 2024 ($3.640.544.800; reparo anunciado), 58 anomalías RNI y brechas por grupo. Minsal informa explicación y revisión en Comisión Salud 30/09/26. | [Origen 2024; conciliación, reparación y recurrencia pendientes, sin dolo acreditado](casos/CV-031-vacunacion-influenza.md) |
 | CV-032 | Seguridad municipal, fondos públicos | CGR RADAR5/2026: riesgos de gestión y mantenimiento en infraestructura examinada en 32/33 comunas del Biobío; fiscalizaciones anunciadas. | [P1; riesgo, competencia municipal; sin infracción ni dolo determinado](casos/CV-032-televigilancia-biobio.md) |
+| CV-033 | Probidad y ENAP | Nombramiento presidencial 17/03/26 y petición de renuncia 23/12, hecho esencial ENAP; Presidencia reconoce incompatibilidad práctica por defensa privada. Deberes de declaración/abstención verificables, cumplimiento pendiente. | [Actos actuales; riesgo de probidad, infracción/dolo no acreditados](casos/CV-033-enap-probidad.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -62,4 +63,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre treinta y dos dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre treinta y tres dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
