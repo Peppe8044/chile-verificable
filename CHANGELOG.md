@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.29 — 2026-12-25 mediodía
+- CV-003 F413–425: evaluaciones originales ACHIPIA 12–14, mejora parcial y excedencias persistentes de riego, reparos analíticos y rectificaciones identificados sin imputación de dolo. Acto DGA de cierre y publicación, Minsal, alcance de reapertura por metales y contraste Valparaíso/SISS; separa riesgo Cd, Cu, agua potable y daño ecológico. Cola, matriz, agenda, seguimiento y S-006 ampliados, pendientes de revisión y nuevos datos. Sin cierres ni escritos ingresados.
+
 ## 0.1.28 — 2026-12-25 mañana
 - CV-003 F409–412: presentación SERNAGEOMIN, control histórico, estados de medidas y observaciones a proyecto de remoción iniciado en la gestión actual; 15/16 actas sin conciliación. CEI 18–20 constituida 23/12, próximas comparecencias 28/12; fiscalización procedente, no ilícito ni dolo probado. Cola, matriz, agenda, seguimiento y S-006 ampliados; candidato EAT registrado con fuentes, pendiente estado normativo actual. Sin cierres, escritos o requerimientos ingresados.
 
