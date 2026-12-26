@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.32 — 2026-12-26 madrugada
+- CV-037 nuevo: CPLT original sobre contratos de emergencia hídrica 2023–24 y acceso a información 2025–26; brechas de rendición, conciliación exacta de tabla 2 con diferencia aritmética (no perjuicio), contraste Dipres, glosa 06, DGA y medidas declaradas actuales. S-042, matriz, cola y agenda.
+- CV-003: oficios 31669/31673; CV-016: línea base acotada RM y búsqueda de respuesta, sin avance cuantitativo probado. F448–467; 37 dossiers y 467 registros de fuentes. Sin cierres ni escritos ingresados.
+
 ## 0.1.31 — 2026-12-25 noche
 - CV-036 nuevo: informe Servicio Civil 2025 y oficio de agosto 2026 sobre convocatoria actual SLEP Valle Cachapoal; denominadores, tendencias, errores textuales, gradualidad y deber de publicación al cierre. Brecha documentada de plataforma, sin infracción individual ni dolo establecidos. Matriz, cola, agenda, seguimiento y S-041.
 - F439–447; 36 dossiers y 447 registros de fuentes. Próximas pruebas específicas, sin cierres ni escritos ingresados.
