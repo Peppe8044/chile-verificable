@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.36 — 2026-12-26 noche
+- CV-041 nuevo: dos oficios CGR originales (HBLT/SSMS y Palmilla); procedimiento disciplinario y falta de informe oportuno, abstención acreditada e inhabilidad descartada, respectivas competencias, origen previo y posibles omisiones posteriores por acreditar. CPLT 2024: conciliación de muestra, monto de órdenes no daño; rectificación de fecha F544 (marzo informe, agosto difusión). Control DCCP actual con límites. S-046, matriz, cola y agenda.
+- CV-003 sin variación material en fichas; F543 pendiente. F545–559, 41 dossiers y 559 registros de fuentes. Sin cierres ni escritos ingresados.
+
 ## 0.1.35 — 2026-12-26 tarde
 - CV-040 nuevo: Ley 21.855 original y procedimiento de Agencia; 318 días de postergación vigente, hito previo no alcanzado con nominación oportuna y rechazo del Senado; segunda nominación en curso. Fiscalización DAI histórica (6/18), diagnóstico 2026 (237 sistemas/89 organismos) y nueva instrucción CPLT; competencias, límites y ruta legal. S-045, matriz y agenda.
 - CV-003 sin cambios en fichas frente al mediodía; vigilar nuevo acto. F520–544; 40 dossiers y 544 registros de fuentes, incluidos dos candidatos de próxima ampliación. Sin cierres ni escritos ingresados.
