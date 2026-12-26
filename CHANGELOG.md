@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.34 — 2026-12-26 mediodía
+- CV-039 nuevo: recuperación de conclusiones CEI 72 de 2025 y voto Sala 2026; actuaciones y resultados mixtos Coquimbo, separación de periodos, deber específico de electrodependencia anterior al cambio de mando y sanciones SEC Araucanía distintas; no inferir dolo ni omisión estatal. Matriz y S-044.
+- CV-003: complemento titular ficha MP-016 numeral 56, sin aceptación oficial ni confirmación nueva de renovación; otras fichas sin cambio. F493–519, 39 dossiers y 519 registros de fuentes. Sin cierres ni escritos ingresados.
+
 ## 0.1.33 — 2026-12-26 mañana
 - CV-038 nuevo: dictamen firmado D344/2026 sobre oficio ministerial de 13/03; extralimitación y falta de abstención constatadas por CGR; contraste de dos conclusiones favorables, desistimiento sin alteración y seguimiento CEI 9. Separación estricta de efectos e intención; pista de oficio 31666 aún sin pronunciamiento. S-043 y matriz/agenda/cola.
 - CV-001: moción 18927-07 original e índice en trámite; candidato CEI 72 para próxima ampliación. F468–492; 38 dossiers y 492 registros de fuentes. Sin cierres ni escritos ingresados.

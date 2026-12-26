@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **26 de diciembre de 2026**. Versión 0.1.33 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **26 de diciembre de 2026**. Versión 0.1.34 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -14,7 +14,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 |---|---|---|---|
 | CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
-| CV-003 | Medioambiente | 25/12: ACHIPIA N°14 (23/12) documenta mejora parcial, Mn/Cu aún sobre referencia en 2/3 canales medidos y deficiencias de datos a corregir; Minsal 24/12 precisa reapertura por metales. Gobierno 25/12: 4/16 proyectos entregados (no aprobados), anuncio de renovación SMA 26/12; oficio CGR ampliatorio 22/12. CEI y cautelares en curso. | [P0; calidad y suficiencia del control; sin dolo estatal probado](casos/CV-003-mapocho.md) |
+| CV-003 | Medioambiente | 25/12: ACHIPIA N°14 (23/12) documenta mejora parcial, Mn/Cu aún sobre referencia en 2/3 canales medidos y deficiencias de datos a corregir; Minsal 24/12 precisa reapertura por metales. Gobierno 25/12: 4/16 proyectos entregados (no aprobados), anuncio de renovación SMA 26/12; oficio CGR ampliatorio 22/12. 26/12: MP-016 incorpora complemento titular, sin validación SMA ni renovación oficial verificada al corte. CEI y cautelares en curso. | [P0; calidad y suficiencia del control; sin dolo estatal probado](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate; preparación de juicio oral Convenios Antofagasta (sin condena). | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
@@ -50,6 +50,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-036 | Empleo público, mérito y transparencia | Servicio Civil: 76/202 servicios bajo estándar de selección 2025; 202/12.301 ingresos reportados sin procedimiento ni resolución. Convocatoria SLEP 2026: 429 postulaciones, sin cierre registrado al 06/08. | [P1; seguimiento, infracción individual/dolo no acreditados](casos/CV-036-merito-empleo-publico.md) |
 | CV-037 | Emergencia hídrica, fondos y derechos | CPLT: 85/152 organismos con incumplimiento de acceso; 370 contratos 2023–24 por $30.192 millones; tabla de fondos con diferencia aritmética de $30.000 millones (no pérdida). | [P1 alta; conciliación, cobertura y deberes actuales pendientes, dolo no probado](casos/CV-037-emergencia-hidrica-contratos.md) |
 | CV-038 | Seguridad Pública, probidad y control | CGR D344/2026: requerimiento ministerial del 13/03/26 no ajustado a sus atribuciones ni al deber de abstención; dos alegaciones separadas desestimadas. Reconsideración desistida sin cambio de conclusión. | [P1 alta; acto actual acreditado, dolo y efectos no probados](casos/CV-038-seguridad-probidad-abstencion.md) |
+| CV-039 | Seguridad, electricidad y protección de electrodependientes | CEI 72 conclusiones de 2025, Sala 15/12/26; DPR Coquimbo reporta reducción puntual de media mensual de metros sustraídos y riesgo persistente. Deber de medición remota anterior a 11/03; SEC reporta sanciones distintas en Araucanía. | [P1 alta; evidencia mixta, sin omisión estatal acreditada](casos/CV-039-cables-continuidad-electrica.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -68,4 +69,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre treinta y ocho dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre treinta y nueve dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
