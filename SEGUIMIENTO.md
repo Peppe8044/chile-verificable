@@ -1,5 +1,5 @@
 # Seguimiento público
-Actualizado: 25/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 26/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
@@ -47,6 +47,9 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-038 | Energía / CGR / CMF / ENAP, probidad y control | Borrador | — | Actos públicos, conocimiento, cese/reemplazo, estado fiscalización, constancias públicas y medidas; régimen especial ENAP |
 | S-039 | Vialidad / MOP / CGR / CDE, control de obras y probidad | Borrador | — | Fallos y firmeza, actos de control, disciplina, recuperación y universo; oficios O’Higgins como candidato aparte |
 | S-040 | ChileCompra / Hacienda / JUNAEB / CGR, compras y beneficios | Borrador | — | Informe CEI 12: verificar Sala, notificación, auditorías, requerimiento FNE y expediente TDLC, actos de convenios, alertas y costo/efecto actual |
+| S-041 | Servicio Civil / SLEP: mérito y empleo público | Borrador | — | Cierre de convocatoria y serie, según S-041 y revisión 25/12 |
+| S-042 | Interior / delegaciones / CPLT: emergencia hídrica | Borrador | — | Conciliación del informe y glosa, según S-042 y revisión 26/12 madrugada |
+| S-043 | MSP/CGR/Cámara/Fiscalía: control de límites y abstención | Borrador | — | Informe público CEI 9, constancia de remisión/medidas y respuesta a D344, oficio 31666 separado |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -206,3 +209,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 ## Revisión 26/12/2026 madrugada — emergencia hídrica y rendición
 - Nuevo CV-037 F448–463: informe CPLT agosto/difusión 05/10, 152 solicitudes iniciales 2025–26, 85 organismos con infracciones DAI, 11 sin respuesta municipal al 31/03, tres respuestas posteriores. 370 contratos históricos $30.192.225.328; 69% financiamiento Interior/SENAPRED. Tabla 2 p.19 comprobada visualmente: suma 2024 $65.746.616.160 vs total impreso $35.746.616.160; diferencia exactamente $30.000.000.000, no pérdida ni fraude. Respuesta Interior distinta de periodo solicitado y transferencias de alcance mayor que contratos; conciliación pendiente. Dipres monitoreo 2025 y Ranco junio/octubre 2026, avance declarado con unidad familias/personas inconsistente; deber de glosa 06 actual, sin prueba de incumplimiento. S-042 preparado, no ingresado.
 - CV-003 F464–466: nuevos oficios 31669/31673 22/12; ficha MMA sin respuesta, Minería ficha no accesible; originales recuperados. Próximos hitos 26/12 y 28/12, no anticipar decisión. CV-016 F467: línea base RM 2023, etapa de expediente completo, no comparable; respuesta COMPIN y cierre aún no localizados. Sin cierres ni escritos ingresados.
+
+## Revisión 26/12/2026 mañana — control de legalidad ministerial
+- Nuevo CV-038 F468–486: D344/2026 de 01/07 confirma falta de ajuste a atribuciones y abstención por oficio 13/03 de la entonces titular MSP; no prueba entrega, daño, obstrucción ni dolo penal. Contraste: dos asuntos distintos favorables a Administración en mismo dictamen; desistimiento agosto no altera conclusiones según registro Cámara. CEI 9 informe de 30/11 registrado, PDF no recuperado; falta acta de Sala y estado de eventuales remisiones. Pista separada oficio 31666 22/12 solicita pronunciamiento CGR sobre comparecencia; falta original, relación con CEI 9 no establecida, sin respuesta registrada al corte. S-043 no ingresado. F491–492: plazos de acceso y amparo, no judiciales.
+- CV-001 F487–488: moción 18927-07 ingresada 01/12 y destinada 02/12, en trámite; no ley ni efecto retroactivo asumido; seguir deliberación y contrastar jurisprudencia original. CV-003: sin nuevo acto de renovación verificado en corte matinal; mantener vigilancia por hito anunciado sin prejuzgar. Candidato CEI 72 F489–490, documento histórico y nota aprobación diciembre, pendiente lectura sustantiva. Sin cierres ni escritos ingresados.
