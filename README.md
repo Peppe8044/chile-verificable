@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **25 de diciembre de 2026**. Versión 0.1.30 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **25 de diciembre de 2026**. Versión 0.1.31 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -47,6 +47,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-033 | Probidad y ENAP | Nombramiento presidencial 17/03/26 y petición de renuncia 23/12, hecho esencial ENAP; Presidencia reconoce incompatibilidad práctica por defensa privada. Deberes de declaración/abstención verificables, cumplimiento pendiente. | [Actos actuales; riesgo de probidad, infracción/dolo no acreditados](casos/CV-033-enap-probidad.md) |
 | CV-034 | Infraestructura vial y probidad | TOP Arica, comunicación 11/05/26: 4/7 condenados, 3 absueltos y absoluciones parciales; hechos 2022–23. | [P1 alta; condenas reportadas, ejecutoria y control actual pendientes](casos/CV-034-vialidad-arica.md) |
 | CV-035 | Compras públicas, alimentación y vestuario | CEI 12, informe 22/12: controles y evaluaciones no suficientemente acreditados; convenio anterior con 1 proveedor vs 4 adjudicados 19/05/26. Requerimiento FNE por hechos 2013–21. | [P1 alta; fundamento de fiscalización, daño/dolo estatal no probados](casos/CV-035-vales-alimentacion-vestuario.md) |
+| CV-036 | Empleo público, mérito y transparencia | Servicio Civil: 76/202 servicios bajo estándar de selección 2025; 202/12.301 ingresos reportados sin procedimiento ni resolución. Convocatoria SLEP 2026: 429 postulaciones, sin cierre registrado al 06/08. | [P1; seguimiento, infracción individual/dolo no acreditados](casos/CV-036-merito-empleo-publico.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -65,4 +66,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre treinta y cinco dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre treinta y seis dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

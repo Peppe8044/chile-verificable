@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.31 — 2026-12-25 noche
+- CV-036 nuevo: informe Servicio Civil 2025 y oficio de agosto 2026 sobre convocatoria actual SLEP Valle Cachapoal; denominadores, tendencias, errores textuales, gradualidad y deber de publicación al cierre. Brecha documentada de plataforma, sin infracción individual ni dolo establecidos. Matriz, cola, agenda, seguimiento y S-041.
+- F439–447; 36 dossiers y 447 registros de fuentes. Próximas pruebas específicas, sin cierres ni escritos ingresados.
+
 ## 0.1.30 — 2026-12-25 tarde
 - CV-035 nuevo: informe CEI 12 aprobado 15/12 y firmado 22/12, contraste con requerimiento original FNE (2013–21), control administrativo, mejora en número de proveedores, limitaciones de cifras y fundamento para auditoría. Sin sentencia TDLC verificada ni daño/dolo estatal establecido. S-040, matriz, agenda y cola.
 - CV-003: actualización 25/12 y oficio 31659 a CGR; seguimiento de renovación anunciada 26/12 y entregas de proyectos, no aprobación ni ejecución. F426–438; 35 dossiers, sin cierres ni escritos ingresados.
