@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **26 de diciembre de 2026**. Versión 0.1.34 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **26 de diciembre de 2026**. Versión 0.1.35 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -51,6 +51,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-037 | Emergencia hídrica, fondos y derechos | CPLT: 85/152 organismos con incumplimiento de acceso; 370 contratos 2023–24 por $30.192 millones; tabla de fondos con diferencia aritmética de $30.000 millones (no pérdida). | [P1 alta; conciliación, cobertura y deberes actuales pendientes, dolo no probado](casos/CV-037-emergencia-hidrica-contratos.md) |
 | CV-038 | Seguridad Pública, probidad y control | CGR D344/2026: requerimiento ministerial del 13/03/26 no ajustado a sus atribuciones ni al deber de abstención; dos alegaciones separadas desestimadas. Reconsideración desistida sin cambio de conclusión. | [P1 alta; acto actual acreditado, dolo y efectos no probados](casos/CV-038-seguridad-probidad-abstencion.md) |
 | CV-039 | Seguridad, electricidad y protección de electrodependientes | CEI 72 conclusiones de 2025, Sala 15/12/26; DPR Coquimbo reporta reducción puntual de media mensual de metros sustraídos y riesgo persistente. Deber de medición remota anterior a 11/03; SEC reporta sanciones distintas en Araucanía. | [P1 alta; evidencia mixta, sin omisión estatal acreditada](casos/CV-039-cables-continuidad-electrica.md) |
+| CV-040 | Derechos fundamentales, datos y transparencia algorítmica | Ley 21.855 posterga vigencia general 318 días por iniciativa del Ejecutivo y aprobación del Congreso; hito inicial Agencia incumplido pese a propuesta oportuna rechazada por Senado. CPLT: 6/18 incumplimientos DAI en muestra 2025; 237 sistemas en 89 organismos declarados 2026, nuevo estándar futuro. | [P1 alta; cambio normativo acreditado; dolo y daño individual no probados](casos/CV-040-proteccion-datos-transparencia-algoritmica.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -69,4 +70,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre treinta y nueve dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cuarenta dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

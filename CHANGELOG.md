@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.35 — 2026-12-26 tarde
+- CV-040 nuevo: Ley 21.855 original y procedimiento de Agencia; 318 días de postergación vigente, hito previo no alcanzado con nominación oportuna y rechazo del Senado; segunda nominación en curso. Fiscalización DAI histórica (6/18), diagnóstico 2026 (237 sistemas/89 organismos) y nueva instrucción CPLT; competencias, límites y ruta legal. S-045, matriz y agenda.
+- CV-003 sin cambios en fichas frente al mediodía; vigilar nuevo acto. F520–544; 40 dossiers y 544 registros de fuentes, incluidos dos candidatos de próxima ampliación. Sin cierres ni escritos ingresados.
+
 ## 0.1.34 — 2026-12-26 mediodía
 - CV-039 nuevo: recuperación de conclusiones CEI 72 de 2025 y voto Sala 2026; actuaciones y resultados mixtos Coquimbo, separación de periodos, deber específico de electrodependencia anterior al cambio de mando y sanciones SEC Araucanía distintas; no inferir dolo ni omisión estatal. Matriz y S-044.
 - CV-003: complemento titular ficha MP-016 numeral 56, sin aceptación oficial ni confirmación nueva de renovación; otras fichas sin cambio. F493–519, 39 dossiers y 519 registros de fuentes. Sin cierres ni escritos ingresados.
