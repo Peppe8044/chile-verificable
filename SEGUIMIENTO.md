@@ -1,5 +1,5 @@
 # Seguimiento público
-Actualizado: 26/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 27/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
@@ -52,6 +52,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-043 | MSP/CGR/Cámara/Fiscalía: control de límites y abstención | Borrador | — | Informe público CEI 9, constancia de remisión/medidas y respuesta a D344, oficio 31666 separado |
 | S-044 | DPR/MSP/SEC/Cámara: continuidad y electrodependencia | Borrador | — | Actas y medidas, recepción CEI 72, estadísticas homogéneas, protección eléctrica art.207-7 y resoluciones SEC Araucanía/correcciones |
 | S-045 | Economía/Segpres/Hacienda/CGR/CPLT: instalación Agencia y transparencia algorítmica | Borrador | — | Acta S2778, estatutos, cronograma/ejecución, seguimiento reglamentos, correcciones DAI y publicación E607, sistemas no identificadores |
+| S-049 | Niñez / municipios / Redes Asistenciales / SES / Dipres: acompañamiento art.23 | Borrador | — | Rendiciones 18, contratación y atención 2026, continuidad, informe glosa10 antes del 31/03/27, serie Salud y respuesta pública |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -232,3 +233,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - **CV-042 F560–569:** ley 2027 publicada 19/12, futura vigencia; comparación inicial nominal: apoyo instalación OLN M$1.308.339→537.170 (−58,94%), Crecer en Comunidad M$2.892.279→sin asignación; decisión programática confirmada ante Senado octubre, explicación de subejecución y reasignación FIADI. Línea OLN M$40.790.484→44.455.053 (+8,98%), FIADI M$3.855.961→10.499.955. Glosas 11/14: informes de equipos y continuidad por comuna, Maipú incluida; primer trimestre 2027, sin mora. Instalación 341/345 al cierre 2025 según BGI, discrepancia con cifra 276 CPLT; no consta 345 actualmente. Acto 405 mayo reportado, original pendiente. No se prueba falta de servicio, daño o dolo. S-047.
 - **CV-043:** F543 reclasificada y fecha corregida: fiscalización enero–febrero, portada agosto, difusión octubre. 47/50 PIIMEP sin rendición visible, 292/295 IMIV sin publicación municipal localizada (autoridad evaluadora a verificar), 73/345 sin plan visible, 37/332 informe inclusión, 93/147 sin actas OLN y 43 actualizadas (29,25%, no 37%). Censo general abril–julio 88,5% vs 81,76%; evidencia municipal favorable distinta, 23/345 cumplimiento completo. F570–579 y S-048. No imputación causal al Ejecutivo ni sanciones o fraude establecidos. 
 - CV-003: MP-016 sin cambio en recuento (56); búsqueda de renovación no recuperó nuevo acto al corte; no afirmar inexistencia/mora. Continúa prioridad P0, próximo hito CEI 28/12. Sin cierres ni escritos ingresados.
+
+## Revisión 27/12/2026 — acompañamiento profesional y rendición territorial
+- CV-044 F580–594, F561–562: ejecución financiera histórica 2025 Niñez 940.256 M$ constantes 2026, 0 NNA atendidos, 18 transferencias; 21,05% administrativo, conciliación de cuadros pendiente. Informe trimestral corrobora ausencia técnica. Eliminación de asignación ley 2026 documentada noviembre 2025, anterior al cambio de mando. Monitoreo generado septiembre cita enero 2027 para contratación, por comprobar. Glosa10 2027 exige informe de continuidad antes del 31/03/2027, sin mora. Salud independiente: 1.815/3.557 (2024) y 1.620/3.557 (2025) con contradicciones de serie; reformulación 2027 favorable y declaración ministerial de continuidad; verificar realización. S-049 preparado. No dolo o daño establecido. Oficio 6631 registra respuesta sin texto recuperado, 24752 no respuesta visible; sin presumir mora.
+- F595: candidato Más AMA en oficio de 22/12; comprobar cambios normativos/ejecución. CV-003 búsqueda dirigida S-87 sin nuevo documento indexado; próximo hito CEI 28/12, sin reconfirmar recuentos de expediente. No cierres, escritos ni solicitudes ingresados.

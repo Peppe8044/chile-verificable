@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **26 de diciembre de 2026**. Versión 0.1.37 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.38 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -55,6 +55,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-041 | Probidad, compras públicas y salud | CGR 21/10: orden disciplinaria HBLT, falta de informe oportuno SSMS; CGR 20/10: abstención vulnerada en cinco compras Palmilla, inhabilidad descartada. CPLT 2024: montos registrados, muestra 6/56 sin resolución disponible. | [P1 alta; seguimiento, sin dolo o daño probado](casos/CV-041-compras-excepcionales-probidad.md) |
 | CV-042 | Niñez y continuidad territorial | Ley 2027: apoyo instalación OLN −58,94%, línea Crecer en Comunidad eliminada por decisión programática; OLN directas +8,98%, FIADI +172,30%. Glosas 11/14 exigen seguimiento; plazo instalación marzo 2027. | [P1 alta; decisión actual acreditada, efectos y dolo no probados](casos/CV-042-oln-continuidad-presupuestaria.md) |
 | CV-043 | Probidad, derechos y transparencia municipal | CPLT sectorial enero–febrero 2026: 47/50 sin rendición PIIMEP visible y 93/147 sin actas OLN; distintas obligaciones. Fiscalización general posterior: promedio 88,5% vs 81,76% en 2025. | [P1; evidencia mixta, competencias municipales y correcciones pendientes](casos/CV-043-transparencia-municipal-sectorial.md) |
+| CV-044 | Niñez, salud y fondos públicos | Niñez: M$940.256 constantes 2026 ejecutados en 2025, 0 beneficiarios directos, 18 municipios; continuidad legal por verificar. Salud: 1.620 beneficiarios 2025, reformulación 2027 favorable; series inconsistentes. | [P1 alta; origen previo y posible omisión posterior, sin dolo probado](casos/CV-044-acompanamiento-profesional-ninez.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -73,4 +74,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cuarenta y tres dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cuarenta y cuatro dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

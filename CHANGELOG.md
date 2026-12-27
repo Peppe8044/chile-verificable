@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.38 — 2026-12-27 madrugada
+- CV-044 nuevo: acompañamiento profesional, línea Niñez municipal y Salud separadas. Monitoreo 2025 con ejecución financiera y técnica cero en Niñez, conciliación y control 18 municipios, origen de ausencia presupuestaria anterior a 11/03/26, continuidad a verificar. Diseño Salud 2027 favorable, proyecciones no realizaciones; glosa10 y deber de informe antes del 31/03/27. S-049, matriz y cola.
+- F580–595, 44 dossiers y 595 registros de fuentes; F595 candidato siguiente Más AMA. Búsqueda S-87 sin nueva resolución localizada, no recuentos reconfirmados. No cierres ni escritos ingresados.
+
 ## 0.1.37 — 2026-12-26 noche (segunda)
 - CV-042 nuevo: decisión programática actual (Crecer en Comunidad) y reducción apoyo OLN, contraste presupuesto inicial 2026/2027, aumentos directos y FIADI, calendario legal y glosas de seguimiento por comuna; origen, alternativas y límites. S-047.
 - CV-043 nuevo: fiscalización sectorial CPLT anterior al cambio de mando, fecha F543 corregida y reclasificada; mejora posterior de transparencia general municipal, criterios y denominadores no equivalentes. S-048.
