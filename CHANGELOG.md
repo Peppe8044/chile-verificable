@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.41 — 2026-12-27 tarde
+- CV-047: evidencia primaria SP, BCCh y CEI 14 sobre derivados, pérdidas incurridas vs valoración y comparación enero–noviembre, origen previo y oportunidad supervisora actual, medidas correctivas, procedimientos y vías de restitución con límites probatorios. P0 por plazo ciudadano 31/12 y P1 alta; S-052 no ingresado. F646–667; 47 dossiers, 667 registros. CV-003 búsqueda dirigida y hito 28/12. Sin cierres, acusaciones nuevas no acreditadas ni escritos.
+
 ## 0.1.40 — 2026-12-27 segunda revisión mañana
 - CV-046: derecho al cuidado, Ley 21.835, cronograma de dos leyes distintas, presupuesto/planificación territorial y riesgo de seguridad ELEAM; contraste evidencia favorable, omisiones no acreditadas, calendario y S-051. F622–642.
 - CV-001: oficio MINJUS 8351 y Ley 21.810, seguimiento del análisis de 56 decretos y deber constitucional 16/04/27; F643–645. 46 dossiers y 645 registros. Sin cierres, escritos ni dolo acreditado.
