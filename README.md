@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.39 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.40 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -57,6 +57,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-043 | Probidad, derechos y transparencia municipal | CPLT sectorial enero–febrero 2026: 47/50 sin rendición PIIMEP visible y 93/147 sin actas OLN; distintas obligaciones. Fiscalización general posterior: promedio 88,5% vs 81,76% en 2025. | [P1; evidencia mixta, competencias municipales y correcciones pendientes](casos/CV-043-transparencia-municipal-sectorial.md) |
 | CV-044 | Niñez, salud y fondos públicos | Niñez: M$940.256 constantes 2026 ejecutados en 2025, 0 beneficiarios directos, 18 municipios; continuidad legal por verificar. Salud: 1.620 beneficiarios 2025, reformulación 2027 favorable; series inconsistentes. | [P1 alta; origen previo y posible omisión posterior, sin dolo probado](casos/CV-044-acompanamiento-profesional-ninez.md) |
 | CV-045 | Salud APS y personas mayores | Transición Más AMA al per cápita 2027; piso de financiamiento por programa/comuna, anomalía de fecha glosa 22 en PDF Dipres; efectos no medidos. | [P1 alta; riesgo preventivo y deberes verificables, sin dolo probado](casos/CV-045-mas-ama-continuidad-aps.md) |
+| CV-046 | Cuidados, personas mayores, fiscalización sanitaria | ~500 ELEAM detectados sin autorización en septiembre; universo y cohortes a verificar. Ley 21.835 difiere plazo reglamentos SNAC a febrero 2027 y exige reporte trimestral; presupuesto inicial 2027 +5,17% nominal. | [P0 preventivo/P1; riesgo material y acto actual documentado, sin dolo probado](casos/CV-046-derecho-cuidados-eleam.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -75,4 +76,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cuarenta y cinco dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cuarenta y seis dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.40 — 2026-12-27 segunda revisión mañana
+- CV-046: derecho al cuidado, Ley 21.835, cronograma de dos leyes distintas, presupuesto/planificación territorial y riesgo de seguridad ELEAM; contraste evidencia favorable, omisiones no acreditadas, calendario y S-051. F622–642.
+- CV-001: oficio MINJUS 8351 y Ley 21.810, seguimiento del análisis de 56 decretos y deber constitucional 16/04/27; F643–645. 46 dossiers y 645 registros. Sin cierres, escritos ni dolo acreditado.
+
 ## 0.1.39 — 2026-12-27 mañana
 - CV-045 nuevo: Más AMA, antecedentes previos y transición 2027, obligaciones por programa/comuna, cifra/denominador históricos, fecha imposible en glosa22 PDF a corroborar con texto auténtico; proyecciones favorables sin atribución de resultados. S-050 no ingresado.
 - CV-003: reapertura 19/19 bocatomas y dos hitos operativos informados 26/12; distinguir agua cruda y potable distribuida, actos independientes pendientes, cautelar y CEI en seguimiento. F596–621 incorporadas; F595 precisada. Sin denuncias ni dolo estatal acreditado.
