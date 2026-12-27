@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.42 — 2026-12-27 noche
+- CV-048: CIC 23 y Maipú, obligación semestral Ley 21.816 y control de registro/ingresos; seguimiento de dos causas municipales independientes, sin atribución por coincidencia temporal. F668–679, S-053.
+- CV-049: condena informada por malversación de recursos Hospital Antofagasta 2015–24; distinguir perjuicio fiscal/privado, recuperación y firmeza; F680–682, S-054. CV-003 F683 citaciones CEI 18 y excepción predio F614. 49 dossiers, 683 fuentes; sin cierres ni escritos.
+
 ## 0.1.41 — 2026-12-27 tarde
 - CV-047: evidencia primaria SP, BCCh y CEI 14 sobre derivados, pérdidas incurridas vs valoración y comparación enero–noviembre, origen previo y oportunidad supervisora actual, medidas correctivas, procedimientos y vías de restitución con límites probatorios. P0 por plazo ciudadano 31/12 y P1 alta; S-052 no ingresado. F646–667; 47 dossiers, 667 registros. CV-003 búsqueda dirigida y hito 28/12. Sin cierres, acusaciones nuevas no acreditadas ni escritos.
 

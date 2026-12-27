@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.41 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.42 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -59,6 +59,8 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-045 | Salud APS y personas mayores | Transición Más AMA al per cápita 2027; piso de financiamiento por programa/comuna, anomalía de fecha glosa 22 en PDF Dipres; efectos no medidos. | [P1 alta; riesgo preventivo y deberes verificables, sin dolo probado](casos/CV-045-mas-ama-continuidad-aps.md) |
 | CV-046 | Cuidados, personas mayores, fiscalización sanitaria | ~500 ELEAM detectados sin autorización en septiembre; universo y cohortes a verificar. Ley 21.835 difiere plazo reglamentos SNAC a febrero 2027 y exige reporte trimestral; presupuesto inicial 2027 +5,17% nominal. | [P0 preventivo/P1; riesgo material y acto actual documentado, sin dolo probado](casos/CV-046-derecho-cuidados-eleam.md) |
 | CV-047 | Pensiones, derivados de tasas y fiscalización fiduciaria | SP reporta US$10.484 millones de caída combinada a 26/11, de los cuales US$7.309 millones incurridos; visación 10/03/emisión 09/04, investigación a las siete AFP. | [P1 alta y P0 plazo de recálculo 31/12; posible omisión por investigar, sin dolo probado](casos/CV-047-derivados-pensiones-supervision.md) |
+| CV-048 | Permisos de circulación y probidad municipal | CGR CIC 23: 322/345 municipios, 146.469 vehículos en 2022–25; Maipú 5.124 permisos en tabla de multas. Ley 21.816 facilita seguimiento semestral desde 02/06/26. | [P1 alta; deber actual a verificar, infracciones históricas y casos penales separados](casos/CV-048-permisos-circulacion-probidad-municipal.md) |
+| CV-049 | Malversación Hospital Regional Antofagasta y protección patrimonial de pacientes | Condena informada 24/11/26 por hechos 2015–24, $79.144.471 públicos y $38.458.454 privados. Reintegro fiscal ordenado, firmeza y ejecución pendientes. | [P1 alta; control y reparación a verificar, origen previo](casos/CV-049-hospital-antofagasta-caudales-pacientes.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -77,4 +79,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cuarenta y siete dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cuarenta y nueve dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
