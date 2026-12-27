@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.38 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.39 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -14,7 +14,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 |---|---|---|---|
 | CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
-| CV-003 | Medioambiente | 25/12: ACHIPIA N°14 (23/12) documenta mejora parcial, Mn/Cu aún sobre referencia en 2/3 canales medidos y deficiencias de datos a corregir; Minsal 24/12 precisa reapertura por metales. Gobierno 25/12: 4/16 proyectos entregados (no aprobados), anuncio de renovación SMA 26/12; oficio CGR ampliatorio 22/12. 26/12: MP-016 incorpora complemento titular, sin validación SMA ni renovación oficial verificada al corte. CEI y cautelares en curso. | [P0; calidad y suficiencia del control; sin dolo estatal probado](casos/CV-003-mapocho.md) |
+| CV-003 | Medioambiente | 25/12: ACHIPIA N°14 (23/12) documenta mejora parcial, Mn/Cu aún sobre referencia en 2/3 canales medidos y deficiencias de datos a corregir; Minsal 24/12 precisa reapertura por metales. Gobierno 25/12: 4/16 proyectos entregados (no aprobados), anuncio de renovación SMA 26/12; oficio CGR ampliatorio 22/12. 26/12: MP-016 incorpora complemento titular, sin validación SMA ni renovación oficial verificada al corte. 27/12: Gobierno informa 19/19 bocatomas reabiertas y dos hitos operativos; resolución sanitaria y renovación cautelar por contrastar. CEI y cautelares en curso. | [P0; calidad y suficiencia del control; sin dolo estatal probado](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
 | CV-005 | Fraude de fondos públicos | Confirmación de condena en Tecnodata; sentencia reportada por Fiscalía en Hospital de Buin; investigación Papaya Gate; preparación de juicio oral Convenios Antofagasta (sin condena). | [Estados procesales diferenciados](casos/CV-005-fraude-recursos-publicos.md) |
 | CV-006 | Regulación ambiental | Retiro de 43 decretos; CGR 177/2026 documenta por separado deficiencias del plan RECOGE vigente a abril 2026. | [Acto actual y seguimiento de auditoría](casos/CV-006-decretos-ambientales.md) |
@@ -56,6 +56,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-042 | Niñez y continuidad territorial | Ley 2027: apoyo instalación OLN −58,94%, línea Crecer en Comunidad eliminada por decisión programática; OLN directas +8,98%, FIADI +172,30%. Glosas 11/14 exigen seguimiento; plazo instalación marzo 2027. | [P1 alta; decisión actual acreditada, efectos y dolo no probados](casos/CV-042-oln-continuidad-presupuestaria.md) |
 | CV-043 | Probidad, derechos y transparencia municipal | CPLT sectorial enero–febrero 2026: 47/50 sin rendición PIIMEP visible y 93/147 sin actas OLN; distintas obligaciones. Fiscalización general posterior: promedio 88,5% vs 81,76% en 2025. | [P1; evidencia mixta, competencias municipales y correcciones pendientes](casos/CV-043-transparencia-municipal-sectorial.md) |
 | CV-044 | Niñez, salud y fondos públicos | Niñez: M$940.256 constantes 2026 ejecutados en 2025, 0 beneficiarios directos, 18 municipios; continuidad legal por verificar. Salud: 1.620 beneficiarios 2025, reformulación 2027 favorable; series inconsistentes. | [P1 alta; origen previo y posible omisión posterior, sin dolo probado](casos/CV-044-acompanamiento-profesional-ninez.md) |
+| CV-045 | Salud APS y personas mayores | Transición Más AMA al per cápita 2027; piso de financiamiento por programa/comuna, anomalía de fecha glosa 22 en PDF Dipres; efectos no medidos. | [P1 alta; riesgo preventivo y deberes verificables, sin dolo probado](casos/CV-045-mas-ama-continuidad-aps.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -74,4 +75,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cuarenta y cuatro dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cuarenta y cinco dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
