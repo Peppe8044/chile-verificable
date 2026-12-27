@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **26 de diciembre de 2026**. Versión 0.1.36 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **26 de diciembre de 2026**. Versión 0.1.37 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -53,6 +53,8 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-039 | Seguridad, electricidad y protección de electrodependientes | CEI 72 conclusiones de 2025, Sala 15/12/26; DPR Coquimbo reporta reducción puntual de media mensual de metros sustraídos y riesgo persistente. Deber de medición remota anterior a 11/03; SEC reporta sanciones distintas en Araucanía. | [P1 alta; evidencia mixta, sin omisión estatal acreditada](casos/CV-039-cables-continuidad-electrica.md) |
 | CV-040 | Derechos fundamentales, datos y transparencia algorítmica | Ley 21.855 posterga vigencia general 318 días por iniciativa del Ejecutivo y aprobación del Congreso; hito inicial Agencia incumplido pese a propuesta oportuna rechazada por Senado. CPLT: 6/18 incumplimientos DAI en muestra 2025; 237 sistemas en 89 organismos declarados 2026, nuevo estándar futuro. | [P1 alta; cambio normativo acreditado; dolo y daño individual no probados](casos/CV-040-proteccion-datos-transparencia-algoritmica.md) |
 | CV-041 | Probidad, compras públicas y salud | CGR 21/10: orden disciplinaria HBLT, falta de informe oportuno SSMS; CGR 20/10: abstención vulnerada en cinco compras Palmilla, inhabilidad descartada. CPLT 2024: montos registrados, muestra 6/56 sin resolución disponible. | [P1 alta; seguimiento, sin dolo o daño probado](casos/CV-041-compras-excepcionales-probidad.md) |
+| CV-042 | Niñez y continuidad territorial | Ley 2027: apoyo instalación OLN −58,94%, línea Crecer en Comunidad eliminada por decisión programática; OLN directas +8,98%, FIADI +172,30%. Glosas 11/14 exigen seguimiento; plazo instalación marzo 2027. | [P1 alta; decisión actual acreditada, efectos y dolo no probados](casos/CV-042-oln-continuidad-presupuestaria.md) |
+| CV-043 | Probidad, derechos y transparencia municipal | CPLT sectorial enero–febrero 2026: 47/50 sin rendición PIIMEP visible y 93/147 sin actas OLN; distintas obligaciones. Fiscalización general posterior: promedio 88,5% vs 81,76% en 2025. | [P1; evidencia mixta, competencias municipales y correcciones pendientes](casos/CV-043-transparencia-municipal-sectorial.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -71,4 +73,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cuarenta y un dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cuarenta y tres dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

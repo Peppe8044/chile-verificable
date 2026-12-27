@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.37 — 2026-12-26 noche (segunda)
+- CV-042 nuevo: decisión programática actual (Crecer en Comunidad) y reducción apoyo OLN, contraste presupuesto inicial 2026/2027, aumentos directos y FIADI, calendario legal y glosas de seguimiento por comuna; origen, alternativas y límites. S-047.
+- CV-043 nuevo: fiscalización sectorial CPLT anterior al cambio de mando, fecha F543 corregida y reclasificada; mejora posterior de transparencia general municipal, criterios y denominadores no equivalentes. S-048.
+- F560–579, 43 dossiers y 579 registros de fuentes; matriz, agenda, seguimiento y cola. MP-016 sin variación en recuento, renovación no localizada, sin cierres ni escritos ingresados.
+
 ## 0.1.36 — 2026-12-26 noche
 - CV-041 nuevo: dos oficios CGR originales (HBLT/SSMS y Palmilla); procedimiento disciplinario y falta de informe oportuno, abstención acreditada e inhabilidad descartada, respectivas competencias, origen previo y posibles omisiones posteriores por acreditar. CPLT 2024: conciliación de muestra, monto de órdenes no daño; rectificación de fecha F544 (marzo informe, agosto difusión). Control DCCP actual con límites. S-046, matriz, cola y agenda.
 - CV-003 sin variación material en fichas; F543 pendiente. F545–559, 41 dossiers y 559 registros de fuentes. Sin cierres ni escritos ingresados.
