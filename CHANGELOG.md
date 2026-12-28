@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.48 — 2026-12-28 noche
+- CV-052 abierto F765–775: CGR OF197666 texto oficial constata retraso de acto que regulariza convenio de asesoría etapa 2 (suscrito 22/12/25), cursa con alcance; fecha RE68/ingreso y responsabilidades por tramo pendientes. Fallo de instancia por daños 2023 comunicado 02/12; MOP línea base física y ejecución posterior, sin recepción comprobada. Matriz/cola/agenda/S-057, no dolo o pérdida fiscal actual acreditada.
+- CV-003: MP-018 reconfirmado 9 documentos, no resolución SMA nueva recuperada; sin acta CEI localizada aún. Sin cierres ni escritos.
+
 ## 0.1.47 — 2026-12-28 tarde
 - CV-051 abierto F754–764: falta de servicio municipal histórica declarada en instancia; RE3457 acreditación condicional con plazo 03/08, no mora acreditada; contraste favorable RE3601 Bellavista, corrección verificada. Matriz, cola, agenda y borrador S-056.
 - CV-003 F752–753: extracción iniciada, 10/17 iniciativas ejecutadas declaradas, Mn crudo 0,391 puntual, nuevos hitos agrícolas; no fin emergencia ni renovación motivada íntegra recuperada. CEI todavía pendiente de actas.
