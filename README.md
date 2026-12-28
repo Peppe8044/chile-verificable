@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.42 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **27 de diciembre de 2026**. Versión 0.1.43 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -12,7 +12,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 
 | ID | Materia | Hallazgo de partida | Estado |
 |---|---|---|---|
-| CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
+| CV-001 | Justicia y víctimas | 56 decretos por delitos sexuales contra menores entre 11/03 y 13/09/2026; respuesta pública agregada y constancia de entrega reservada a Cámara, sin desglose público del subconjunto; también hay egresos Ley de Drogas; divergencia jurídica y notificación en informe legislativo; CEI 17 aprobada 14/12; oficio 31177 solicita series 2019–26 y avisos, sin respuesta registrada en ficha consultada 27/12. | [Evidencia oficial identificada; pendientes de prueba](casos/CV-001-justicia.md) |
 | CV-002 | Salud | 65.447 garantías GES retrasadas al 30/09/2026 (−18,21% interanual); espera quirúrgica no GES: +68.003 registros y +37 días de mediana. | [Resultados mixtos, atribución por verificar](casos/CV-002-salud.md) |
 | CV-003 | Medioambiente | 25/12: ACHIPIA N°14 (23/12) documenta mejora parcial, Mn/Cu aún sobre referencia en 2/3 canales medidos y deficiencias de datos a corregir; Minsal 24/12 precisa reapertura por metales. Gobierno 25/12: 4/16 proyectos entregados (no aprobados), anuncio de renovación SMA 26/12; oficio CGR ampliatorio 22/12. 26/12: MP-016 incorpora complemento titular, sin validación SMA ni renovación oficial verificada al corte. 27/12: Gobierno informa 19/19 bocatomas reabiertas y dos hitos operativos; resolución sanitaria y renovación cautelar por contrastar. CEI y cautelares en curso. | [P0; calidad y suficiencia del control; sin dolo estatal probado](casos/CV-003-mapocho.md) |
 | CV-004 | Probidad | CIC N.º 20 de Contraloría: control de la prohibición legal de apuestas aplicable a determinados funcionarios. | [Seguimiento pendiente](casos/CV-004-probidad.md) |
@@ -61,6 +61,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-047 | Pensiones, derivados de tasas y fiscalización fiduciaria | SP reporta US$10.484 millones de caída combinada a 26/11, de los cuales US$7.309 millones incurridos; visación 10/03/emisión 09/04, investigación a las siete AFP. | [P1 alta y P0 plazo de recálculo 31/12; posible omisión por investigar, sin dolo probado](casos/CV-047-derivados-pensiones-supervision.md) |
 | CV-048 | Permisos de circulación y probidad municipal | CGR CIC 23: 322/345 municipios, 146.469 vehículos en 2022–25; Maipú 5.124 permisos en tabla de multas. Ley 21.816 facilita seguimiento semestral desde 02/06/26. | [P1 alta; deber actual a verificar, infracciones históricas y casos penales separados](casos/CV-048-permisos-circulacion-probidad-municipal.md) |
 | CV-049 | Malversación Hospital Regional Antofagasta y protección patrimonial de pacientes | Condena informada 24/11/26 por hechos 2015–24, $79.144.471 públicos y $38.458.454 privados. Reintegro fiscal ordenado, firmeza y ejecución pendientes. | [P1 alta; control y reparación a verificar, origen previo](casos/CV-049-hospital-antofagasta-caudales-pacientes.md) |
+| CV-050 | Probidad penitenciaria y compras públicas | Fiscalía: Alcatraz y Atacama, investigaciones distintas; DIP obligatoria escalonada Ley 21.823 y glosas 2026. Origen investigado anterior, controles actuales verificables. | [P1 alta; indicios, no condena ni dolo directivo probado](casos/CV-050-probidad-gendarmeria-control-penitenciario.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -79,4 +80,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cuarenta y nueve dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cincuenta dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

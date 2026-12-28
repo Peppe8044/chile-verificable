@@ -4,7 +4,7 @@ Actualizado: 27/12/2026. Nada se ha presentado como parte del proyecto.
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
 | S-001 | MINJUS, antecedentes decretos | Borrador | — | Contenido de respuestas verificado; acotar a datos agregados/disociados del subconjunto y protección; excluir anexos secretos |
-| S-002 | Gendarmería, egresos por causal y notificaciones | Borrador | — | Obtener presentación y denominadores; registros agregados DL 321 separados |
+| S-002 | Gendarmería, egresos por causal y notificaciones | Borrador | — | Seguir oficio Cámara 31177 (F684–685), respuesta y vacíos antes de solicitar; denominadores y avisos separados por régimen |
 | S-003 | CGR, revisión decretos | Borrador | — | Verificar oficios de 22/10 y 03/12 y estado de fiscalización |
 | S-004 | Salud, GES y no GES | Borrador | — | Canasta común, series mensuales/red, causas y planes de IQ y GES por competencia |
 | S-005 | Lo Barnechea, reparación | Suspendido; no ingresar | — | CDE informa demanda de reparación 22/12. Verificar rol, alcance e interés/legitimación de terceros (arts. 53–54); no duplicar acción |
@@ -58,6 +58,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-052 | SP/Hacienda: derivados, supervisión, restitución y recálculo | Borrador | — | CEI 7/14 sin respuesta visible; plazo 31/12 recálculo, resultado enero; cronología visación–emisión, hitos LED/RCL, expedientes, acciones arts.39/149 |
 | S-053 | CGR/Maipú/MTT/TGR/Registro Civil: permisos y reportes | Borrador | — | Notificación CIC, sumarios SIAD, respuesta oficio 16/1, conciliación multas y permisos, calendario/entregas reportes semestrales, remisión diciembre; control enero |
 | S-054 | Hospital/SS Antofagasta: recuperación y fondos de pacientes | Borrador | — | RIT 417-2026 sentencia íntegra/recursos/firmeza, restitución fiscal y privada, auditorías y medidas; enero |
+| S-055 | Gendarmería/CGR y Ministerio de Seguridad: DIP y reportes penitenciarios | Borrador | — | Verificar cobertura DIP primera etapa y glosas 13/24, correcciones y expedientes; enero y febrero 2027 |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -261,3 +262,8 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-048 F668–679: Contraloría CIC 23 constata 322/345 municipios, 146.469 vehículos 2022–25, Maipú 5.124 permisos; RPI separado. Falta universo de trámites, cuantía y estado de sumarios y respuesta Cámara. Ley 21.816 art.2 n.3 desde 02/06, deber semestral de órganos y TGR a MTT, calendario y entrega pendientes. Art.24 lista Registro Civil diciembre; no mora establecida. Paihuano investigación >$370 millones, Pirata Gate formalización hipótesis municipal ≥$398.242.913, sin relación ni sumatoria. S-053 no presentado.
 - CV-049 F680–682: condena de instancia informada por malversación a exfuncionaria del Hospital Antofagasta, hechos 2015–24, $79.144.471 públicos más $38.458.454 privados; reintegro fiscal ordenado, pago/firmeza/recuperación privada no probados. Sin dolo de administración actual; verificar controles. S-054 no presentado.
 - CV-003 F683: agenda CEI 18 lunes 28/12 dos sesiones 13:00–16:00 y 17:00–19:30. No asistencia confirmada. F614 aclara predio excluido de alzamiento de restricción comercial de lechuga según índice oficial. No nuevo acto de renovación localizado en consulta puntual; no certifica ausencia. Hito P0 mañana. Sin cierres ni escritos.
+
+## Revisión 27/12/2026 segunda noche — probidad penitenciaria y protección de víctimas
+- CV-050: F688–700, dos investigaciones oficiales independientes. Fiscalía Alcatraz reporta 33 vinculados al servicio, 49 detenciones totales e ingresos ilícitos estimados superiores a $3.900 millones; Atacama 8 formalizados en rama Gendarmería y perjuicio fiscal estimado superior a $1.000 millones. No sumar ni equiparar estimaciones, ni atribuir hechos por fecha de comunicado. Origen investigado previo a marzo, no dolo judicial ni omisión actual acreditados. Ley 21.823 como avance normativo actual de origen anterior; primer tramo DIP ya aplicable, ver cobertura; glosa 24 trimestral y 13 con plazo de 30 días, verificar recepción. S-055 no ingresado.
+- CV-001: F684–687 y F156, oficio 31177 pide series nacionales/regionales y notificaciones; ficha consultada sin respuesta registrada, no mora acreditada. Deberes de comunicación/notificación de permisos ordinarios separados de libertad condicional y rebajas. No nueva confirmación de egresos de los 56. S-002 evitar duplicar oficio vigente.
+- Mantener P0 para hitos CV-003 28/12 y CV-047 31/12, sin nueva constatación en esta ejecución. Ninguna denuncia, demanda o solicitud ingresada; no se cierra ningún caso.

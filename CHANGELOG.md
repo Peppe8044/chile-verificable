@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.43 — 2026-12-27 segunda noche
+- CV-050 abierto, F688–700: indicios investigados de corrupción penitenciaria Colina II y compras Atacama; Ley 21.823 DIP y glosas de seguimiento actuales, evidencia favorable y límites; S-055 borrador.
+- CV-001 F684–687 y F156: oficio 31177 de 14/12 y ficha sin respuesta registrada; control de permisos y avisos separado de reducciones. S-002 acotado, seguimiento y matriz actualizados.
+- 50 dossiers abiertos o en seguimiento; 700 registros de fuente. No se ingresa escrito ni se atribuye dolo sin sentencia o elementos concretos; no se cierra caso.
+
 ## 0.1.42 — 2026-12-27 noche
 - CV-048: CIC 23 y Maipú, obligación semestral Ley 21.816 y control de registro/ingresos; seguimiento de dos causas municipales independientes, sin atribución por coincidencia temporal. F668–679, S-053.
 - CV-049: condena informada por malversación de recursos Hospital Antofagasta 2015–24; distinguir perjuicio fiscal/privado, recuperación y firmeza; F680–682, S-054. CV-003 F683 citaciones CEI 18 y excepción predio F614. 49 dossiers, 683 fuentes; sin cierres ni escritos.
