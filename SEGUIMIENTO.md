@@ -1,5 +1,5 @@
 # Seguimiento público
-Actualizado: 27/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 28/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
@@ -54,7 +54,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-045 | Economía/Segpres/Hacienda/CGR/CPLT: instalación Agencia y transparencia algorítmica | Borrador | — | Acta S2778, estatutos, cronograma/ejecución, seguimiento reglamentos, correcciones DAI y publicación E607, sistemas no identificadores |
 | S-049 | Niñez / municipios / Redes Asistenciales / SES / Dipres: acompañamiento art.23 | Borrador | — | Rendiciones 18, contratación y atención 2026, continuidad, informe glosa10 antes del 31/03/27, serie Salud y respuesta pública |
 | S-050 | Minsal/Redes/Dipres/FONASA/SS: continuidad Más AMA APS | Borrador | — | Decreto, instrucciones, distribución por comuna, prestaciones, corrección glosa22 y reportes glosas 13/21/24/25 |
-| S-051 | MDSF/SSS/Minsal/Seremis: cuidados, ELEAM y reglamentos | Borrador | — | Seguimiento plan seguridad, fiscalización y resultados por cohorte; informes trimestrales, convenios, atención; glosas 2027 y oficio 636/27/2026 |
+| S-051 | MDSF/SSS/Minsal/Seremis/SENAMA/CGR: cuidados, ELEAM y reglamentos | Borrador | — | P0: informe 683-2026, notificación/plazo diciembre y corrección Puente Alto, oficios 598–600; Pitrufquén 604 y 618; respuesta SSP a 24577; glosas Salud 20/65 (31/03/27 y trimestral), otros reportes SNAC y oficio 636/27. Evitar duplicidad. |
 | S-052 | SP/Hacienda: derivados, supervisión, restitución y recálculo | Borrador | — | CEI 7/14 sin respuesta visible; plazo 31/12 recálculo, resultado enero; cronología visación–emisión, hitos LED/RCL, expedientes, acciones arts.39/149 |
 | S-053 | CGR/Maipú/MTT/TGR/Registro Civil: permisos y reportes | Borrador | — | Notificación CIC, sumarios SIAD, respuesta oficio 16/1, conciliación multas y permisos, calendario/entregas reportes semestrales, remisión diciembre; control enero |
 | S-054 | Hospital/SS Antofagasta: recuperación y fondos de pacientes | Borrador | — | RIT 417-2026 sentencia íntegra/recursos/firmeza, restitución fiscal y privada, auditorías y medidas; enero |
@@ -267,3 +267,10 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-050: F688–700, dos investigaciones oficiales independientes. Fiscalía Alcatraz reporta 33 vinculados al servicio, 49 detenciones totales e ingresos ilícitos estimados superiores a $3.900 millones; Atacama 8 formalizados en rama Gendarmería y perjuicio fiscal estimado superior a $1.000 millones. No sumar ni equiparar estimaciones, ni atribuir hechos por fecha de comunicado. Origen investigado previo a marzo, no dolo judicial ni omisión actual acreditados. Ley 21.823 como avance normativo actual de origen anterior; primer tramo DIP ya aplicable, ver cobertura; glosa 24 trimestral y 13 con plazo de 30 días, verificar recepción. S-055 no ingresado.
 - CV-001: F684–687 y F156, oficio 31177 pide series nacionales/regionales y notificaciones; ficha consultada sin respuesta registrada, no mora acreditada. Deberes de comunicación/notificación de permisos ordinarios separados de libertad condicional y rebajas. No nueva confirmación de egresos de los 56. S-002 evitar duplicar oficio vigente.
 - Mantener P0 para hitos CV-003 28/12 y CV-047 31/12, sin nueva constatación en esta ejecución. Ninguna denuncia, demanda o solicitud ingresada; no se cierra ningún caso.
+
+## Revisión 28/12/2026 — seguridad residencial y fiscalización efectiva
+
+- CV-046 F701–721: oficios 598–600 (26/11) individualizan informe CGR 683-2026 y piden cumplimiento en Puente Alto; 600 alude al plazo diciembre 2026 sin día exacto verificado. Oficios y fichas permiten seguir medidas concretas; no se recuperó el informe CGR original ni se acredita atraso o incumplimiento posterior. Antecedentes de 2016–2017 documentan riesgo previo, sin equiparar operadores ni hechos.
+- Pitrufquén: sesión efectivamente realizada 03/12, oficio 604 reitera solicitud de examen CGR de 14/09; 578, 24180 y 24810 recaban antecedentes de supervisión. Oficio 618 deja constancia de medidas de SENAMA declaradas y pide verificar continuidad. Registros públicos revisados sin respuesta visible; varios sólo índice, no certifican falta de respuesta ni vencimiento. No se encontró resolución judicial pública específica en consulta dirigida; no implica inexistencia.
+- Dipres ORD 2933 10/11 respondió oficio 24577: no conserva el detalle solicitado y deriva a SSP. El anexo no son resultados. Glosas 20 y 65, partida 16 final 2027, establecen próximos hitos de información sobre ELEAM: 31/03/27 y trimestrales. No son incumplimientos presentes. S-051 afinado y sin ingreso.
+- Prioridad P0 preventiva por plazo referido y seguridad de residentes. Atribución por establecimiento y acto aún indeterminada; no dolo o falta de servicio probados. CV-003: hoy es hito de sesiones, no se anticipan resultados; CV-047 hito 31/12. No cierres ni escritos ingresados.

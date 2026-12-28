@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.44 — 2026-12-28 madrugada
+- CV-046 F701–721: oficios de cumplimiento CGR Puente Alto (plazo referido diciembre, día sin verificar), seguimiento Pitrufquén y medidas de cuidados declaradas; respuesta Dipres y derivación SSP; glosas finales Salud 20 y 65 2027. P0 preventivo, no omisión o dolo acreditados, S-051 acotado.
+- 50 dossiers abiertos o en seguimiento; 721 registros de fuente. Se conservan agenda, cola, matriz y borradores. Ningún escrito ingresado ni caso cerrado.
+
 ## 0.1.43 — 2026-12-27 segunda noche
 - CV-050 abierto, F688–700: indicios investigados de corrupción penitenciaria Colina II y compras Atacama; Ley 21.823 DIP y glosas de seguimiento actuales, evidencia favorable y límites; S-055 borrador.
 - CV-001 F684–687 y F156: oficio 31177 de 14/12 y ficha sin respuesta registrada; control de permisos y avisos separado de reducciones. S-002 acotado, seguimiento y matriz actualizados.
