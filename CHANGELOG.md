@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.46 — 2026-12-28 antes de CEI
+- CV-003 F736–751: certificado judicial S-87 folio 106 confirma renovación de paralización 29/12–15/01; se documenta límite del certificado, actualización SNIFA, medición puntual favorable y evaluación técnica pendiente.
+- Respuesta social MDSF: contraste de capacidad y costo nominal anunciado con adjudicación regular, sin inferir cobertura, ejecución o doble financiamiento. Matriz, agenda, cola y S-006 actualizados; no nuevos dossiers ni cierre.
+- CV-047 mantiene hito 31/12; consulta puntual sin nueva extensión localizada. Ningún escrito ingresado ni nuevo dolo estatal acreditado.
+
 ## 0.1.45 — 2026-12-28 mañana
 - CV-020 F722–735: nombramiento/vacancia, ORD 4756 con retrasos ministerialmente reconocidos sin individualización y continuidad declarada, oficio 26084, presupuesto y dotación por universos; glosas 03–05 finales 2027, incluida Maipú. No se acredita mora, falta de servicio ni dolo.
 - CV-001: glosa 05, control futuro de atención y aviso previo en reducciones efectivas, no prueba nueva del subconjunto de 56 decretos. S-024, matriz, cola, seguimiento, agenda y fuentes actualizados.
