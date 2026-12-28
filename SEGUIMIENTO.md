@@ -4,7 +4,7 @@ Actualizado: 28/12/2026. Nada se ha presentado como parte del proyecto.
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
 | S-001 | MINJUS, antecedentes decretos | Borrador | — | Contenido de respuestas verificado; acotar a datos agregados/disociados del subconjunto y protección; excluir anexos secretos |
-| S-002 | Gendarmería, egresos por causal y notificaciones | Borrador | — | Seguir oficio Cámara 31177 (F684–685), respuesta y vacíos antes de solicitar; denominadores y avisos separados por régimen |
+| S-002 | Gendarmería, egresos por causal y notificaciones | Borrador | — | Seguir oficio Cámara 31177 (F684–685), respuesta y vacíos antes de solicitar; denominadores y avisos separados por régimen; glosa 05 2027 y alcance temporal |
 | S-003 | CGR, revisión decretos | Borrador | — | Verificar oficios de 22/10 y 03/12 y estado de fiscalización |
 | S-004 | Salud, GES y no GES | Borrador | — | Canasta común, series mensuales/red, causas y planes de IQ y GES por competencia |
 | S-005 | Lo Barnechea, reparación | Suspendido; no ingresar | — | CDE informa demanda de reparación 22/12. Verificar rol, alcance e interés/legitimación de terceros (arts. 53–54); no duplicar acción |
@@ -26,7 +26,7 @@ Actualizado: 28/12/2026. Nada se ha presentado como parte del proyecto.
 | S-021 | MINVU/SERVIU RM/CGR, adquisiciones y medidas | Borrador | — | Recepción y respuestas a 755; informe 246 y seguimiento, disciplina, remisión anunciada y peritaje |
 | S-022 | IPS/SP, continuidad de beneficios | Borrador | — | Incidente septiembre, regularización, causa y controles preventivos; verificar supervisión |
 | S-023 | CPLT y municipios/GORE, aportes casinos | Borrador | — | Confirmar fechas, formatos, conciliación y seguimiento de reincidencias |
-| S-024 | Justicia / Servicio / Prevención / CAJ, Defensoría Víctimas | Borrador | — | Instrumentos, DFL, calendario y continuidad territorial |
+| S-024 | Justicia / Servicio / Prevención / CAJ, Defensoría Víctimas | Borrador | — | ORD 4756 y oficio 26084, actos de dirección, plazos DFL/reglamento y conciliación 2026; glosas 03–04 hito nominal 30/04/27 y 05 trimestral (plazo exacto por verificar) |
 | S-025 | Municipio / SEREMIs Los Lagos, transporte escolar | Borrador | — | Ejecutoria, obligaciones de coordinación y cumplimiento disociado |
 | S-026 | CDE / MINVU / SERVIU, Convenios Antofagasta | Borrador | — | Estado patrimonial y controles posteriores; no duplicar querellas |
 | S-027 | Justicia / Dipres / CGR, Comisión Verdad y Niñez | Borrador | — | Alcance 154183; cronología DS 332/SIGFE, actos y ejecución; capacidad efectiva y continuidad antes de 30/04/2027, respuesta pública 25590 y no acceso a reservada 23703 |
@@ -274,3 +274,8 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - Pitrufquén: sesión efectivamente realizada 03/12, oficio 604 reitera solicitud de examen CGR de 14/09; 578, 24180 y 24810 recaban antecedentes de supervisión. Oficio 618 deja constancia de medidas de SENAMA declaradas y pide verificar continuidad. Registros públicos revisados sin respuesta visible; varios sólo índice, no certifican falta de respuesta ni vencimiento. No se encontró resolución judicial pública específica en consulta dirigida; no implica inexistencia.
 - Dipres ORD 2933 10/11 respondió oficio 24577: no conserva el detalle solicitado y deriva a SSP. El anexo no son resultados. Glosas 20 y 65, partida 16 final 2027, establecen próximos hitos de información sobre ELEAM: 31/03/27 y trimestrales. No son incumplimientos presentes. S-051 afinado y sin ingreso.
 - Prioridad P0 preventiva por plazo referido y seguridad de residentes. Atribución por establecimiento y acto aún indeterminada; no dolo o falta de servicio probados. CV-003: hoy es hito de sesiones, no se anticipan resultados; CV-047 hito 31/12. No cierres ni escritos ingresados.
+
+## Revisión 28/12/2026 mañana — CV-020 y CV-001
+- F722–735: acto inicial de nombramiento y vacancia, respuesta ORD 4756 de 15/07 (reconocimiento ministerial de retrasos y observaciones presupuestarias, sin individualización), oficio 26084/ficha sin respuesta visible, fuentes presupuestarias de universos distintos y estudio de brechas previas. No se certifica mora ni sede vacante posteriormente; buscar instrumentos y respuesta original.
+- F722/F720: glosas 03–05 del presupuesto final 2027, control de ejecución, cobertura territorial incluida Maipú, atención no cubierta y reducciones efectivas con aviso previo según antecedentes disponibles. Control futuro, no nuevas liberaciones, no prueba sobre los 56. Glosas 03–04, hito nominal 30/04/27; glosa 05 trimestral sin fecha específica de 30 días. S-024 y CV-001 afinados.
+- CV-003: sesión CEI 28/12 pendiente a este corte matinal; retomar después del hito, sin anticipar resultado. CV-047 conserva 31/12. Sin cierres ni escritos ingresados; no se han acreditado dolo ni daños individuales nuevos.

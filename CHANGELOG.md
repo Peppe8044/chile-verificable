@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.45 — 2026-12-28 mañana
+- CV-020 F722–735: nombramiento/vacancia, ORD 4756 con retrasos ministerialmente reconocidos sin individualización y continuidad declarada, oficio 26084, presupuesto y dotación por universos; glosas 03–05 finales 2027, incluida Maipú. No se acredita mora, falta de servicio ni dolo.
+- CV-001: glosa 05, control futuro de atención y aviso previo en reducciones efectivas, no prueba nueva del subconjunto de 56 decretos. S-024, matriz, cola, seguimiento, agenda y fuentes actualizados.
+- 50 dossiers abiertos o en seguimiento; 735 registros de fuente. Sin cierres ni escritos ingresados.
+
 ## 0.1.44 — 2026-12-28 madrugada
 - CV-046 F701–721: oficios de cumplimiento CGR Puente Alto (plazo referido diciembre, día sin verificar), seguimiento Pitrufquén y medidas de cuidados declaradas; respuesta Dipres y derivación SSP; glosas finales Salud 20 y 65 2027. P0 preventivo, no omisión o dolo acreditados, S-051 acotado.
 - 50 dossiers abiertos o en seguimiento; 721 registros de fuente. Se conservan agenda, cola, matriz y borradores. Ningún escrito ingresado ni caso cerrado.
