@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.47 — 2026-12-28 tarde
+- CV-051 abierto F754–764: falta de servicio municipal histórica declarada en instancia; RE3457 acreditación condicional con plazo 03/08, no mora acreditada; contraste favorable RE3601 Bellavista, corrección verificada. Matriz, cola, agenda y borrador S-056.
+- CV-003 F752–753: extracción iniciada, 10/17 iniciativas ejecutadas declaradas, Mn crudo 0,391 puntual, nuevos hitos agrícolas; no fin emergencia ni renovación motivada íntegra recuperada. CEI todavía pendiente de actas.
+- Seguimiento dirigido CV-001 sin nuevo acto; CV-047 31/12 pendiente. Sin cierre ni escritos.
+
 ## 0.1.46 — 2026-12-28 antes de CEI
 - CV-003 F736–751: certificado judicial S-87 folio 106 confirma renovación de paralización 29/12–15/01; se documenta límite del certificado, actualización SNIFA, medición puntual favorable y evaluación técnica pendiente.
 - Respuesta social MDSF: contraste de capacidad y costo nominal anunciado con adjudicación regular, sin inferir cobertura, ejecución o doble financiamiento. Matriz, agenda, cola y S-006 actualizados; no nuevos dossiers ni cierre.
