@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.53 — 2026-12-29 tarde
+- CV-003 F818–821: Tribunal publica motivación renovación 18 días; memos DSC696/700 recuperados del D-310 (16 documentos), aportes remanentes 28/12 y ≥16 derrames desde 25/11, contraste con comunicado ministerial; medidas nuevas a/f propuestas, no orden ni mora. CV-053 F822–830 nuevo, S-058: protocolo de muertes bajo cuidado estatal, aprobación actual y firma previa, obligaciones temporales/estadísticas, anomalía tabla Defensoría (296 publicado vs 287 suma desagregada, visualmente comprobada), oficios Valparaíso, sin prueba de dolo/omisión individual. CV-010 enlazado. Sin cierres ni escritos.
+
 ## 0.1.52 — 2026-12-29 mediodía
 - CV-003 F809–817: primera CEI complementada por cuenta oficial de Minería (26/11 apertura declarada, 30/11 primera inspección sectorial); cuatro días calendario no prueban mora, control SMA diferenciado. Cámara 140/154: preguntas sobre conocimiento previo, expertos e integridad, no hechos acreditados. MP-016 66 documentos, carta 28/12 sin validación; MP-018 y D-310 sin cambio. Matriz, cola, seguimiento, agenda y S-006 actualizados. Sin cierres, escritos ni dolo acreditado.
 

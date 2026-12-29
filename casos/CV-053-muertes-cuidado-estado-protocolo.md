@@ -1,0 +1,48 @@
+# CV-053 — Muertes bajo cuidado estatal y cumplimiento del protocolo de alerta temprana
+
+**29/12/2026. Estado: abierto; P0 preventivo por derecho a la vida, protección de víctimas y trazabilidad.** No es una acusación de que el Estado provocó fallecimientos. Se examina el control operativo y obligaciones de registro e investigación, con primera aplicación focalizada en protección residencial y oficios de Valparaíso. Distinto de los informes CGR de [CV-010](CV-010-proteccion-residencial.md). Los hechos de los oficios no están comprobados mediante expedientes de investigación; no se publican identificadores ni circunstancias que permitan identificar menores.
+
+## Línea base anterior al 11/03/2026
+
+[F824, Defensoría de la Niñez, Diagnóstico 2026, pp.100–101, Tabla 3](https://observatorio.defensorianinez.cl/wp-content/uploads/2026/05/Diagnostico-2026-Derecho-a-Estar-Protegido.pdf#page=14), fuente declarada Oficio SPE 00127/2026, presenta muertes **durante permanencia en programas** de intervención, no sólo en custodia física ni necesariamente vinculadas causalmente a la atención. Lectura de tabla, datos nacionales:
+| Periodo | Intervención ambulatoria | OPD | Diagnóstico | Familia acogida | Residencias | Total publicado | Suma recalculada |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Sep–dic 2021 (parcial) | 8 | 2 | 0 | 0 | 3 | 13 | 13 |
+| 2022 | 14 | 23 | 0 | 2 | 13 | 62 | 52 |
+| 2023 | 36 | 16 | 1 | 9 | 8 | 70 | 70 |
+| 2024 | 39 | 5 | 8 | 3 | 12 | 67 | 67 |
+| 2025 | 35 | 6 | 15 | 5 | 12 | 72 | 73 |
+| Ene–feb 2026 (parcial) | 5 | 0 | 0 | 3 | 4 | 12 | 12 |
+| Totales publicados | 146 | 52 | 24 | 22 | 52 | 296 | — |
+| Suma recalculada | 137 | 52 | 24 | 22 | 52 | — | 287 |
+
+**Anomalía aritmética documentada:** se cotejó la imagen de página 101 del PDF (tabla 3, página 15 del archivo) y se recalculó cada fila/columna. 2022: 52 frente a 62 publicados; 2025: 73 frente a 72; ambulatoria: 137 frente a 146. La suma de celdas es 287, nueve menos que 296 publicado. Los totales anuales impresos y de categorías suman 296. La discordancia es real en la publicación, no atribuible sólo a OCR. Falta oficio fuente para decidir qué cifras son correctas, si hubo errores de tabulación o categorías/tratamientos distintos. No implica nueve muertes omitidas ni nueve inventadas, ocultamiento ni falsedad intencional; no corregir cifras del emisor silenciosamente. El texto del diagnóstico declara 296 personas, 280 menores de 18 años y 52 en residencias; esas son cifras publicadas, no conciliación del registro. No hay denominadores de población/persona-tiempo, ni serie posterior al 11/03 ni causas verificadas. Febrero 2026 es anterior al mandato en ejercicio; no comparar con año completo ni interpretar toda muerte como violencia institucional. La Defensoría advierte explícitamente multiplicidad de causas.
+
+## Deber concreto y fechas
+- Convenio interinstitucional de septiembre de 2025, aprobado por SPE RE1283 de 12/11/2025 según considerandos del acto posterior; [F830, convenio versión censurada DIRECTEMAR, p.10](https://www.directemar.cl/directemar/site/docs/20260309/20260309140855/convenio_cooperacion_sobre_denuncia_e_investigaciones_de_muertes_censurado.pdf#page=10) corrobora compromiso de registro estadístico y publicación. [F823, INDH, 10/03/2026](https://www.indh.cl/indh-protocolo-muertes-custodia-estado/) informa firma del protocolo antes del cambio de mando (índice; apertura fallida).
+- [F822, RE456 de 08/04/2026, SPE](https://www.servicioproteccion.gob.cl/601/articles-4428_recurso_pdf.pdf), [F829, ficha publicada 13/04](https://servicioproteccion.gob.cl/portal/Repositorio/Resoluciones/4428%3AResolucion-Exenta-N-456-2026): acto aprobatorio de gestión actual, no origen del convenio. Secciones 4/5/12: vigencia al completar firmas; actos aprobatorios internos y coordinación posterior necesaria. Verificar fechas de última firma, remisión, alta de puntos focales y disponibilidad de plataforma por institución. 
+- Sección 4.2: cuidado alternativo residencial, administrado directa o indirectamente; alcance independiente del lugar de muerte conforme supuesto descrito. No trasladar automáticamente el protocolo a toda atención ambulatoria.
+- Secc.5.1–5.2: aviso inmediato a Fiscalía o policía según supuesto; reporte estadístico adicional por punto focal dentro de 72 horas. Para fallecimiento NNA en el exterior de residencia durante actividad ajena a intervención, el cómputo del reporte comienza al conocimiento del Servicio. Secc.5.3: excepción SENAMA en residencias de su ámbito (sospechosa o causa no certificada, denuncia inmediata y reporte 72 h; otros casos máximo un mes). No mezclar denuncias, reporte estadístico, registros de intervención ni resultado penal. Aplicar definición y versión para cada caso de forma reservada.
+- Secc.8–10: investigación por Ministerio Público, pericia SML y acceso a información pertinente/protección familiar según marco procesal; instituciones autónomas de derechos humanos pueden pedir estadísticas preliminares. Secc.11.1: Secretaría Técnica entrega cifras previas en marzo de cada año, revisión 30 días corridos desde envío, aprobación colegiada previa a publicación, sin fecha de publicación fija comprobada. 11.2 prevé informe histórico 2018–24 por única vez siguiendo el procedimiento; no se localizó publicación original o acto de aprobación en esta búsqueda, no se certifica inexistencia ni mora. Vigilar marzo 2027 para cifras de 2026, y verificar si hubo ciclo 2025, fecha de envío y estado de consolidación.
+- [F828, Ley 18.918 art.9](https://www.bcn.cl/leychile/navegar?idLey=18918) deber de suministrar antecedentes al Congreso, según solicitud y reserva aplicable. No aplicar sin contraste plazo constitucional de acuerdos de Cámara a solicitudes de parlamentarios. Leyes 21.302 y 20.032, deberes diferenciados de coordinación/atención y denuncia/protección ya citados en CV-010; verificar versión a fecha concreta.
+
+## Activación en Valparaíso: documentos de fiscalización de 16/11
+
+| Documento | Destinatario | Alcance |
+|---|---|---|
+| [F825, 28442](https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=342926) | Ministerio Desarrollo Social y Familia | Solicita antecedentes de fallecimientos vinculados a SPE, activación de protocolo, plazos, investigación y fiscalización. |
+| [F826, 28443](https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=342927) | Dirección SPE | Mismo asunto y requerimiento sectorial. |
+| [F827, 28444](https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=342928) | Subsecretaría Niñez | Mismo asunto y coordinación. |
+
+Las tres fichas oficiales indexadas no muestran respuestas en las copias recuperadas (rastreo anterior; apertura directa de primeras dos fallida). Se verificó contenido de oficios por sus páginas oficiales indexadas. El anexo parlamentario refiere situaciones comunicadas a quien solicitó fiscalización; no es comprobación independiente. No reproducir su información individual ni sumar tres oficios como tres muertes. No consta recepción, vencimiento, respuesta reservada ni resultado penal. No se obtuvo fuente original del Servicio, Fiscalía o tribunal que permita acreditar la aplicación del protocolo en esos supuestos.
+
+## Matriz verificable
+| Variable | Conclusión preliminar |
+|---|---|
+| Origen y deber | Riesgo y convenio previos; formalización SPE 08/04 actual. Fiscalización parlamentaria 16/11 actual, competencia del Congreso separada. Servicio debe ejecutar protección y coordinar; organizaciones colaboradoras y responsables según régimen; Ministerio Público autónomo investiga. |
+| Favorable | Convenio y aprobación formal; marco de plazos, estadísticas y trazabilidad; solicitudes de control. |
+| Desfavorable | Inexistencia de prueba accesible de cumplimiento individual, tiempos, estado de informes y contestaciones; brechas previas CGR independientes. No se acredita ausencia de control por ese vacío. |
+| Alternativas y efectos | Respuestas no indexadas o con reserva, causas médicas/externas, distinta modalidad de atención; no inferir causalidad ni comparar tasas sin denominadores. No hay daño nuevo imputable a la gestión ni dolo acreditado. |
+| Clasificación | Acto aprobatorio originado en gestión actual (alta certeza); diagnóstico anterior al mandato; posible omisión actual en la ejecución, **indeterminada**, no acreditada. Investigaciones y actos de Fiscalía/tribunales ajenos a competencia directa del Ejecutivo. |
+
+**S-058, siguiente prueba concreta:** consultar entrega de oficios 28442–28444, acuses y eventual respuesta pública disociada, acto de aprobación de todas las instituciones, fecha de habilitación de plataforma, series agregadas por institución/modalidad, denominador de casos sujetos al protocolo, porcentaje de avisos inmediatos y reportes dentro/fuera de 72 h según excepción, fechas de conocimiento y medidas correctivas. Obtener estado (no detalles de causa reservada) de informes 2018–24 y anual 2025, ciclo marzo 2027, oficio SPE 00127/2026 y conciliación de tabla, población expuesta/persona-tiempo. Contrastar con INDH, Defensoría Niñez y Ministerio Público; no publicar datos identificables, celdas pequeñas o fechas individuales que permitan inferir identidad. CGR para revisión de deberes administrativos cuando haya evidencia material; Ministerio Público para investigación penal, y Defensoría/tribunales para protección conforme competencia y legitimación. Plazos de transparencia (Ley 20.285) y acciones judiciales a verificar profesionalmente; no presentar duplicados ni solicitar en nombre de José. No hay denuncia ni demanda ingresada.
