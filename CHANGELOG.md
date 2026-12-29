@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.49 — 2026-12-28 cierre de jornada
+- CV-001: F776–777, estudio oficial de cohorte 2016 con porcentajes iguales a exposición legislativa de 2026, denominadores y composición; nuevo oficio 31509 exige trazabilidad estadística. Sin causalidad, egresos adicionales o dolo acreditados.
+- CV-003: F778–784 nuevos oficios de comisión permanente sobre fiscalización, conocimiento previo y respuesta ambiental; no resultados CEI ni prueba de omisión. Actualizados matriz, agenda, cola y borradores existentes; sin escritos.
+
 ## 0.1.48 — 2026-12-28 noche
 - CV-052 abierto F765–775: CGR OF197666 texto oficial constata retraso de acto que regulariza convenio de asesoría etapa 2 (suscrito 22/12/25), cursa con alcance; fecha RE68/ingreso y responsabilidades por tramo pendientes. Fallo de instancia por daños 2023 comunicado 02/12; MOP línea base física y ejecución posterior, sin recepción comprobada. Matriz/cola/agenda/S-057, no dolo o pérdida fiscal actual acreditada.
 - CV-003: MP-018 reconfirmado 9 documentos, no resolución SMA nueva recuperada; sin acta CEI localizada aún. Sin cierres ni escritos.

@@ -56,3 +56,7 @@ Consultar [cola persistente](COLA-INVESTIGACION.md) para prioridades, pruebas es
 Energía y servicios básicos, transporte e infraestructura, trabajo, medioambiente y agua, desarrollo regional, ciencia/tecnología y seguridad de datos, protección social y acceso a justicia: abrir caso individual cuando existan deber, indicador oficial, periodo y evidencia. No prometer cobertura de todo Chile sin completar inventario y verificación.
 
 Ver [matriz de atribución](MATRIZ-ATRIBUCION-2026.md) para distinguir resultados observados de actos, omisiones, causalidad y competencias de la administración actual.
+
+## Avance focal 28/12 — justicia y ambiente
+- CV-001 F776–777: anclar la comparación de reincidencia a cohortes, ventanas y regímenes legales equivalentes; estudio de 2016 publicado en 2019 y oficio 31509 para series y estado procesal. No atribuir cifras históricas a gestión 2026.
+- CV-003 F778–784: seguimiento de oficios de Minería y Energía sobre conocimiento anterior al incidente, fiscalización, agua, salud, cultivos y eventual revisión CGR; separar fiscalización parlamentaria de hechos acreditados. Hitos ambientales y agrarios pendientes, no cierre.
