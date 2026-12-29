@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.52 — 2026-12-29 mediodía
+- CV-003 F809–817: primera CEI complementada por cuenta oficial de Minería (26/11 apertura declarada, 30/11 primera inspección sectorial); cuatro días calendario no prueban mora, control SMA diferenciado. Cámara 140/154: preguntas sobre conocimiento previo, expertos e integridad, no hechos acreditados. MP-016 66 documentos, carta 28/12 sin validación; MP-018 y D-310 sin cambio. Matriz, cola, seguimiento, agenda y S-006 actualizados. Sin cierres, escritos ni dolo acreditado.
+
 ## 0.1.51 — 2026-12-29 mañana
 - CV-002 F796–808: desagregación completa 29 SS y verificación de sumas IQ y medianas; 17/29 con deterioro simultáneo, Los Ríos +110,31% registros y +108 días, Tarapacá mejora ambos. Series trimestrales, personas y egresos separados. Glosa29 SRA, CP30128 y cuenta Cámara posterior a referencia nominal, no se prueba mora sin primera entrega; glosa07 Los Ríos y oficio dental. S-004, matriz y cola actualizados. Sin cierres, escritos ni dolo acreditado.
 

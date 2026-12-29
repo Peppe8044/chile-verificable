@@ -67,3 +67,5 @@ Ver [matriz de atribución](MATRIZ-ATRIBUCION-2026.md) para distinguir resultado
 
 ## Avance 29/12 — salud: desagregación y obligación de informar
 - CV-002, F796–808: 29 SS comparables por registros IQ y mediana al 30/09 2025–26; 17 empeoran en ambos; Tarapacá mejora ambos. Los Ríos (+110,31% y +108 días), Ñuble y Biobío para seguimiento; desagregar desde cambio de mando y no inferir causalidad. Verificar primera remisión a comisiones exigida por glosa 29 SRA, CP30128 posterior a referencia nominal, información glosa 07 Los Ríos y respuesta al oficio dental. No hay mora definitiva ni dolo acreditados.
+
+- 29/12, CV-003 F809–817: cronología expuesta por Minería ante CEI (26/11 conocimiento/inicio, 30/11 primera visita sectorial) y requerimientos 140/154 de Cámara. Examinar control preventivo y reacción por órgano, prevención de conflictos y calidad de avisos; sin mora ni dolo acreditados. Separar indicadores/proyectos no homologados y reportes de parte de verificación independiente. Mantener próxima prueba S-006, ejecución S-87 y hitos agrícolas.
