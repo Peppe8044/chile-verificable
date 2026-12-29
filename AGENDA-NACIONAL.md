@@ -64,3 +64,6 @@ Ver [matriz de atribución](MATRIZ-ATRIBUCION-2026.md) para distinguir resultado
 ## Avance 29/12 — probidad de transferencias y control ambiental
 - CV-005.D.1: condena reportada Fibra (hechos asociados a 2022), auditoría CGR 465-2/2023; seguimiento de correcciones, rendición/restitución, convenios actuales bajo Ley 21.796 arts.23–25 y glosas 14/21; informes julio 2026 y glosa final 20 de 2027 permiten evaluar continuidad y prevención, no causalidad ni perjuicio por monto transferido.
 - CV-003: resultado de primera sesión CEI 28/12 comprobado en índice; informe y actas pendientes, oficio DGA 144/12 pide antecedentes de 2025 y dotación periodo actual. Mantener vigilancia y diferenciar órganos/deberes.
+
+## Avance 29/12 — salud: desagregación y obligación de informar
+- CV-002, F796–808: 29 SS comparables por registros IQ y mediana al 30/09 2025–26; 17 empeoran en ambos; Tarapacá mejora ambos. Los Ríos (+110,31% y +108 días), Ñuble y Biobío para seguimiento; desagregar desde cambio de mando y no inferir causalidad. Verificar primera remisión a comisiones exigida por glosa 29 SRA, CP30128 posterior a referencia nominal, información glosa 07 Los Ríos y respuesta al oficio dental. No hay mora definitiva ni dolo acreditados.

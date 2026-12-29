@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.51 — 2026-12-29 mañana
+- CV-002 F796–808: desagregación completa 29 SS y verificación de sumas IQ y medianas; 17/29 con deterioro simultáneo, Los Ríos +110,31% registros y +108 días, Tarapacá mejora ambos. Series trimestrales, personas y egresos separados. Glosa29 SRA, CP30128 y cuenta Cámara posterior a referencia nominal, no se prueba mora sin primera entrega; glosa07 Los Ríos y oficio dental. S-004, matriz y cola actualizados. Sin cierres, escritos ni dolo acreditado.
+
 ## 0.1.50 — 2026-12-29 madrugada
 - CV-005.D.1 F785–793: condena reportada Fibra, tres fraudes consumados, falta sentencia íntegra/firmeza y restitución; CGR IF465-2 de 2023 establece brechas anteriores y $430m transferidos, no monto penal de perjuicio. Control posterior Ley 21.796, glosas 14/21 e informes julio 2026 y planificación/reporte 2027 glosa 20. Sin atribuir dolo a terceros o Ejecutivo actual.
 - CV-003 F794–795: comparecencia primera sesión CEI confirmada por índice, no actas ni conclusiones; oficio DGA 144/12 sobre conocimiento y dotación. Matriz, cola, agenda, S-026/S-006 actualizados; sin escritos ni cierres.
