@@ -1,5 +1,5 @@
 # Agenda nacional — línea base y próximos análisis
-Corte inicial 21/12/2026; actualizado 28/12/2026. No presume incumplimientos legales ni asigna responsabilidad por tendencias macroeconómicas.
+Corte inicial 21/12/2026; actualizado 29/12/2026. No presume incumplimientos legales ni asigna responsabilidad por tendencias macroeconómicas.
 
 | Materia | Evidencia de partida (unidad/corte) | Próxima pregunta auditable |
 |---|---|---|
@@ -60,3 +60,7 @@ Ver [matriz de atribución](MATRIZ-ATRIBUCION-2026.md) para distinguir resultado
 ## Avance focal 28/12 — justicia y ambiente
 - CV-001 F776–777: anclar la comparación de reincidencia a cohortes, ventanas y regímenes legales equivalentes; estudio de 2016 publicado en 2019 y oficio 31509 para series y estado procesal. No atribuir cifras históricas a gestión 2026.
 - CV-003 F778–784: seguimiento de oficios de Minería y Energía sobre conocimiento anterior al incidente, fiscalización, agua, salud, cultivos y eventual revisión CGR; separar fiscalización parlamentaria de hechos acreditados. Hitos ambientales y agrarios pendientes, no cierre.
+
+## Avance 29/12 — probidad de transferencias y control ambiental
+- CV-005.D.1: condena reportada Fibra (hechos asociados a 2022), auditoría CGR 465-2/2023; seguimiento de correcciones, rendición/restitución, convenios actuales bajo Ley 21.796 arts.23–25 y glosas 14/21; informes julio 2026 y glosa final 20 de 2027 permiten evaluar continuidad y prevención, no causalidad ni perjuicio por monto transferido.
+- CV-003: resultado de primera sesión CEI 28/12 comprobado en índice; informe y actas pendientes, oficio DGA 144/12 pide antecedentes de 2025 y dotación periodo actual. Mantener vigilancia y diferenciar órganos/deberes.

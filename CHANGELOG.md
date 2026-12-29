@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.50 — 2026-12-29 madrugada
+- CV-005.D.1 F785–793: condena reportada Fibra, tres fraudes consumados, falta sentencia íntegra/firmeza y restitución; CGR IF465-2 de 2023 establece brechas anteriores y $430m transferidos, no monto penal de perjuicio. Control posterior Ley 21.796, glosas 14/21 e informes julio 2026 y planificación/reporte 2027 glosa 20. Sin atribuir dolo a terceros o Ejecutivo actual.
+- CV-003 F794–795: comparecencia primera sesión CEI confirmada por índice, no actas ni conclusiones; oficio DGA 144/12 sobre conocimiento y dotación. Matriz, cola, agenda, S-026/S-006 actualizados; sin escritos ni cierres.
+
 ## 0.1.49 — 2026-12-28 cierre de jornada
 - CV-001: F776–777, estudio oficial de cohorte 2016 con porcentajes iguales a exposición legislativa de 2026, denominadores y composición; nuevo oficio 31509 exige trazabilidad estadística. Sin causalidad, egresos adicionales o dolo acreditados.
 - CV-003: F778–784 nuevos oficios de comisión permanente sobre fiscalización, conocimiento previo y respuesta ambiental; no resultados CEI ni prueba de omisión. Actualizados matriz, agenda, cola y borradores existentes; sin escritos.
