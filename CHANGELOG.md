@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.54 — 2026-12-29 cierre
+- CV-003 F831–842: RE3562/3563 y constancia de envío 28/12 recuperadas; ≥17 eventos, persistencia de aportes, renovación y nuevas órdenes de control 30 días, término de MUT sin certificación de cumplimiento; hitos 04/01 y relativos a notificación. Monitoreo MMA anunciado y contraste PPDH RE33/163/5405, art.8/22 DS39: calendario de anteproyecto y nueva prórroga a conciliar, sin mora acreditada. Índices D-310 17/3/0, MP-018 13, MP-016 71. Sin cierre ni escritos.
+
 ## 0.1.53 — 2026-12-29 tarde
 - CV-003 F818–821: Tribunal publica motivación renovación 18 días; memos DSC696/700 recuperados del D-310 (16 documentos), aportes remanentes 28/12 y ≥16 derrames desde 25/11, contraste con comunicado ministerial; medidas nuevas a/f propuestas, no orden ni mora. CV-053 F822–830 nuevo, S-058: protocolo de muertes bajo cuidado estatal, aprobación actual y firma previa, obligaciones temporales/estadísticas, anomalía tabla Defensoría (296 publicado vs 287 suma desagregada, visualmente comprobada), oficios Valparaíso, sin prueba de dolo/omisión individual. CV-010 enlazado. Sin cierres ni escritos.
 

@@ -301,3 +301,6 @@ Antes de solicitar, buscar respuestas públicas de los oficios 140/12 y 154/12 (
  
 ### S-006 complemento
 CV-003 F818–821: seguir resolución fundada y notificación de medida a/f solicitada DSC700, transición de MUT3291/3347 y conciliación del reporte del titular de 28/12 con F809, definiciones de aporte remanente y nuevo episodio, trazabilidad de muestreo; no presentar ni interpretar fecha propuesta como vigente.
+
+### S-006 complemento — 29/12 cierre
+F831–836: obtener acuses y registros de notificación efectiva, cumplimiento por cada resuelvo RE3562/3563, consolidado de MUT, reportes 04/01 y de campañas; cotejar datos originales y resultado de evaluación SMA, sin solicitar datos privados innecesarios. F837–842: MMA, fecha efectiva primera publicación electrónica RE33, prórrogas y motivaciones, fecha de elaboración distinta de aprobación/publicación, actas comité PPDH, cronograma, presupuesto, ejecución, repositorio y series. No duplicar solicitudes ni presentar sin autorización.
