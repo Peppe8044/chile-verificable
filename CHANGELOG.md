@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.58 — 2026-12-30 revisión diurna
+- CV-010 F873–891/893–894: conocimiento institucional previo, RE00166 y metas de evaluación, tres oficios de agosto; series 0–3 y FAE comparables y límites, acciones actuales de cuidado familiar y control de rendición SINAREC. Plan auditoría 2026 evidencia riesgos previos; no afirmar mora, daño o dolo actual sin ejecución y recepción. S-014, seguimiento, agenda, matriz y cola actualizados.
+- CV-005 F892: comunicado directo de condena Fibra (pena y demás acusados); firmeza y restitución no verificadas. S-026. 22 registros nuevos de fuente, ningún cierre ni escrito.
+
 ## 0.1.57 — 2026-12-30 mañana
 - CV-025 F862–872: 11 registros de fuente; DIPRES a junio tres de ocho compromisos cumplidos, tres de tres maduros, dos con vencimiento diciembre; contrastar métrica 2027 con cobertura anterior y glosas 2026, compras e informes. Evidencia favorable de proceso, no corrección de CGR ni nuevos daño/dolo/mora probados. Cola, matriz, agenda, seguimiento y S-030: revisión tras hito mensual. Sin cierres ni escritos.
 
