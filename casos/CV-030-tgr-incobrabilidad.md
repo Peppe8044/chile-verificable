@@ -42,3 +42,42 @@ Fuentes F348–F354, consultadas 24/12/2026. No se obtuvo respuesta pública esp
 
 ### 29/12 — contraste separado de transparencia
 [CV-054](CV-054-tgr-transparencia-pronunciamientos.md), F843–845: decisión CPLT C532-25 de 2025 y rechazo judicial comunicado 29/12/26, relativo a acceso a criterios jurídicos de TGR. No versa sobre las 62 obligaciones observadas, no acredita pérdida fiscal, recuperación, ocultamiento ni incumplimiento de CGR. Seguir por separado entrega/ejecutoria y S-059; S-035 y prueba de recuperación de este caso siguen pendientes.
+
+## 30/12/2026 — contraste de cartera, suspensiones y recaudación (F852–859)
+
+**Nuevo antecedente recuperado, no nueva irregularidad acreditada.** [ORD 135 de TGR](https://www.camara.cl/verdoc.aspx?prmID=179490&prmTIPO=OFICIO_FISCALIZACION_RESPUESTA#page=3), fechado 10/08/2026 y firmado electrónicamente 20/08; [ficha de Cámara](https://www.camara.cl/fiscalizacion/oficios_fiscalizacion/detalle_oficio.aspx?prmIdOficio=328348) registra respuesta 08/09 al oficio 13879 de 15/06. ORD cita también oficio 18103 de 20/07, cuyo expediente no se recuperó. No fijar incumplimiento de plazo sin constancia de recepción y regla aplicable.
+
+| Dato nacional informado por TGR | Corte o limitación |
+|---|---|
+| $9.633.122.234.940 cartera total sumada: Cora $33.231.612, territorial $733.286.110.790, fiscal $8.899.802.892.538 | 07/07/26; saldo en cartera, no pérdida ni monto íntegramente recuperable |
+| $5.284.744.181 declarados prescritos | Respuesta de agosto a pregunta sobre 2026; límite exacto del período no explicitado; no todo el año ni prescripción ilícita probada |
+| Cero declaraciones de incobrabilidad bajo art.196 informadas durante 2026 hasta respuesta; TGR indica no iniciación de procesos desde reforma de 2024 | Declaración institucional; no prueba revalidación, corrección o inexistencia de omisiones |
+| 21.968 demandas suspendidas por motivos distintos de convenios | 06/08/26; unidad: demandas, no personas ni monto; suma de las 20 categorías |
+| 17.207 por liquidación/quiebra (78,33%); 3.135 por servicio girador (14,27%); restantes 1.626 (7,40%) | Distribución recalculada; no aval de todas las suspensiones |
+
+**Contraste legal:** [art.169 Código Tributario](https://www.bcn.cl/leychile/navegar?idNorma=6374&idParte=8573456&idVersion=2025-07-11) contempla exclusión de ejecución con acto pertinente, incluyendo regla de 2 UTM por formulario/giro/orden. TGR distingue cobro administrativo según cuantía. [Ley 20.720 art.135](https://www.bcn.cl/leychile/navegar?idLey=20720) prevé suspensión individual al dictarse resolución de liquidación. Verificar resolución y causal de cada grupo, fecha y versión legal; una suspensión no es por sí sola abandono. No sumar estos saldos con los $78.868.935 de 62 deudores ni $1.439.157.522 de diferencia histórica de auditoría CGR: universos y conceptos distintos.
+
+### Serie oficial recuperada (F856–858)
+
+Porcentaje de recuperación de cartera morosa judicial definida en cada ficha.
+
+| Año | Efectivo publicado | Estimación previa o vigente | Fuente |
+|---|---:|---:|---|
+| 2022 | 14,6% | — | F856 |
+| 2023 | 14,9% | — | F856 |
+| 2024 | 21,7% | 14,7% | F856–857 |
+| 2025 | 17,9% | 13,1% (ficha 2025); 17,3% (ficha 2026) | F856–858 |
+| 2026 | No localizado | 13,1% (ficha 2026); 13,6% (primera versión 2027) | F857–858 |
+| 2027 | No disponible | 18,0% (primera versión) | F858 |
+
+[Ficha 2025](https://www.dipres.gob.cl/597/articles-363247_doc_pdf.pdf#page=3), [ficha 2026](https://www.dipres.gob.cl/597/articles-397783_doc_pdf.pdf#page=3), [propuesta 2027](https://www.dipres.gob.cl/597/articles-430044_doc_pdf.pdf?ts=1790867684). Diferencia efectiva 2025 frente a 2024: –3,8 puntos porcentuales, anterior al cambio de mando. Estimación 2026 actualizada +0,5 puntos respecto de la ficha inicial, aún –4,3 puntos frente al efectivo 2025; no es deterioro efectivo demostrado. El cálculo 2026 abarca noviembre 2025–octubre 2026 con cohorte judicial al 30/11/25, excluyendo suspendidas, preincobrables y quiebras. No es año calendario ni todas las obligaciones fiscales; comparar universos y composición. La propuesta 2027, aún sujeta a validación, anuncia datos 2026 para enero 2027. [BGI TGR 2025](https://www.dipres.gob.cl/597/articles-406571_doc_pdf.pdf#page=5) añade antecedente favorable de digitalización de demandas; sus proyecciones de notificación 2026 no acreditan resultado.
+
+| Dimensión de atribución | Resultado al 30/12 |
+|---|---|
+| Origen, decisión, conocimiento | Deudas de origen no desglosado; auditoría original por hechos 2024; reforma 2024; oficio 2026 y seguimiento CGR noviembre. |
+| Competencia, deber, margen | TGR/Hacienda: recaudación ajustada a derecho, conciliación, revalidación y corrección; CGR verifica. Tribunales resuelven en su competencia. |
+| Evidencia favorable/desfavorable | Deterioro efectivo 2024–25 anterior; estimación 2026 revisada al alza, cartera y causales declaradas, dos correcciones CGR previas; 14 observaciones mantenidas. Prescripción agregada exige control, pero sin expedientes ni saldo atribuible. |
+| Alternativas y efecto | Antigüedad, quiebra, exclusión legal, régimen transitorio, composición de cartera, regularización. No pérdida marginal ni nexo causal actual cuantificado. |
+| Clasificación y certeza | Hallazgo CGR previo: **heredado con posible responsabilidad por omisión posterior**. Nueva evidencia agregada: **indeterminado** en cuanto a atribución, con alta certeza de cifras publicadas (autorreporte y fichas), no de legalidad individual. Sin prueba de fraude, dolo, desvío deliberado o nueva omisión específica. |
+
+S-035: priorizar conciliación por año de origen, vencimiento, hechos interruptivos/suspensivos, acto y fecha de prescripción, régimen 2024 y oportunidad de cobranza; datos agregados por causal y montos (sin contribuyentes identificables); verificar recuperación efectiva, no solo actos de revalidación. Contrastar resultado 2026 tras publicación enero 2027 con línea base y cohortes; cruzar seguimiento CGR por observación y fecha de notificación. No computar un plazo procesal a partir de la publicación; revisar con profesional. No se presentan solicitudes.

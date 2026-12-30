@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.56 — 2026-12-30 madrugada
+- CV-030 F852–859: respuesta oficial TGR con saldos y causales; línea base DIPRES recuperada 2022–25 y estimación 2026; separar prescripción, suspensión, incobrabilidad, recupero y pérdida. CV-005 F860–861: recuperación educativa 2025 autorreportada e indicador CDE nuevo 2027, no recuperación por arista ni resultado 2026. Matriz, agenda, cola, S-035 y S-009/026 ampliadas; sin nuevos dolo/omisión específica, cierres ni escritos. Hito enero 2027.
+
 ## 0.1.55 — 2026-12-29 revisión posterior
 - CV-020/CV-001 F846–851: ORD8079 19/11, R282, acta/exposición 16/11; evidencia oficial de mesa de víctimas y hito 01/12 indexado, informe final no localizado; S-024 y matriz, sin inferir mora, daño o aviso. CV-054 F843–845: decisión C532-25 anterior y rechazo Corte Santiago comunicado 29/12 por falta de legitimación, no fondo; plazo 30 días hábiles desde ejecutoria, firmeza y entrega pendientes; S-059 y vínculo separado CV-030. Sin cierres ni escritos.
 
