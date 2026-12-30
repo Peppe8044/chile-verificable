@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.57 — 2026-12-30 mañana
+- CV-025 F862–872: 11 registros de fuente; DIPRES a junio tres de ocho compromisos cumplidos, tres de tres maduros, dos con vencimiento diciembre; contrastar métrica 2027 con cobertura anterior y glosas 2026, compras e informes. Evidencia favorable de proceso, no corrección de CGR ni nuevos daño/dolo/mora probados. Cola, matriz, agenda, seguimiento y S-030: revisión tras hito mensual. Sin cierres ni escritos.
+
 ## 0.1.56 — 2026-12-30 madrugada
 - CV-030 F852–859: respuesta oficial TGR con saldos y causales; línea base DIPRES recuperada 2022–25 y estimación 2026; separar prescripción, suspensión, incobrabilidad, recupero y pérdida. CV-005 F860–861: recuperación educativa 2025 autorreportada e indicador CDE nuevo 2027, no recuperación por arista ni resultado 2026. Matriz, agenda, cola, S-035 y S-009/026 ampliadas; sin nuevos dolo/omisión específica, cierres ni escritos. Hito enero 2027.
 

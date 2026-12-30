@@ -1,5 +1,5 @@
 # Seguimiento público
-Actualizado: 29/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 30/12/2026. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
@@ -36,7 +36,7 @@ Actualizado: 29/12/2026. Nada se ha presentado como parte del proyecto.
 Priorizar S-001, S-002 y S-003 dada la existencia de actos administrativos identificados y actores fiscalizadores; S-004 en paralelo por afectación sanitaria. Ninguna solicitud sustituye atención urgente, reclamo de persona afectada ni plazo judicial.
 
 Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar estado verificable, responsable solo por rol y siguiente hito. No incluir folios que permitan acceder a datos privados.
-| S-030 | JUNAEB / Mineduc / CGR / ChileCompra, alimentación escolar | Borrador | — | IF 760 y seguimiento, IF 553, saldos, respuesta CEI 7/13 y 5/14, control comparado |
+| S-030 | JUNAEB / Mineduc / CGR / ChileCompra, alimentación escolar | Borrador | — | IF 760 y seguimiento, IF 553, saldos, respuesta CEI 7/13 y 5/14, productos DIPRES 3.1/5.1 tras cierre diciembre, glosas 06/08/09 y controles comparables |
 | S-031 | DGA/MOP/TGR/CGR, patentes por no uso | Borrador | — | Dictamen público, Circular 5, rectificación/conciliación, oficio 31378, remates agregados; no pedir reserva |
 | S-032 | CPLT / Redes / SS / Fonasa / CGR, transparencia salud | Borrador | — | Oficios, recepción, rectificación y seguimiento por órgano; metas GES EAR; estados disociados y control 17 sumarios, no pedir reserva |
 | S-033 | SENAPRED / Interior / DIPRES / CGR, planificación y PGRD | Borrador | — | Decreto de ajuste, informe de glosas, ejecución comparable, compensaciones, fechas de etapas DS86 y seguimiento CGR; no datos sensibles |
@@ -333,3 +333,6 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-030 F852–859: ORD135 TGR 10/08, firma 20/08, Cámara registro 08/09; cartera 07/07 $9.633.122.234.940 calculada, prescripción informada $5.284.744.181 a corte impreciso de respuesta, cero nuevas incobrabilidades declaradas hasta respuesta, 21.968 demandas suspendidas 06/08 (no personas). 78,33% liquidación/quiebra y 14,27% servicio girador; bases legales y composición. Sin prueba de pérdida ilícita ni de cumplimiento de CV-030 CGR. Recuperación efectiva 2024 21,7%, 2025 17,9%; 2026 estimado 13,6% (+0,5 pp respecto estimación previa 13,1%), no resultado; ventana no equivale a gestión completa. S-035: conciliación temporal/causal y resultados, enero 2027.
 - CV-005 F860–861: CDE BGI 2025 autorreporta $3.347.003.552 en dos líneas educativas (corte exacto pendiente); no atribuir a aristas penales. Indicador nuevo 2027, 50%/52% estimados; 0% 2025 no valor comparable ni prueba de fracaso; no mide caja. S-009/026: montos reclamados/reconocidos/pagados/saldo por arista; hito enero 2027.
 - Consulta SP de seguimiento: no se localizó nuevo acto que modifique el hito CV-047 ya registrado; no afirmar cumplimiento o mora antes del hito. Sin nuevos indicios suficientemente documentados de dolo actual, sin cierres ni escritos; no auditoría exhaustiva.
+
+## 30/12/2026 mañana — JUNAEB, compromisos de rediseño y control PAE
+- CV-025 F862–872: DIPRES corte junio 3/8 cumplidos, 3/3 con plazo vencido al corte; 3.1/5.1 vencen diciembre 2026, sin actualización localizada; no mora acreditada. Seguimiento CGR separado. BGI 2025 12.249 acciones autorreportadas, no escuelas únicas. Cobertura efectiva 2024 94,59%, estimaciones 2025/26 89,01%/89%; primera versión 2027 65% en universo específico con dos supervisiones, no comparación directa. Glosas 06/08/09 fijan actos e información periódica. F869–871 extractos de compras, no actos íntegros ni recepción. F872 oficio CEI 14 sin respuesta registrada, destino no visible, contrastar F265. S-030 ampliado. Sin nueva prueba de daño, dolo ni omisión individual; hito de revisión al cierre diciembre y luego datos efectivos enero 2027. Sin cierres ni escritos.
