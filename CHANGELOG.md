@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.60 — 2026-12-30 noche
+- CV-004 F908–918: recuperados CIC 20/21/26, oficio CGR 05/10 y balances de licencias, normas y hitos. Infracción agregada CIC20, rezago documentado CIC21, reducción histórica CIC26, órdenes de reintegro no cobros, avances disciplinarios y reservas de atribución. S-007 ampliado, CV-007 cruzado sin sumar cohortes, 11 registros nuevos, cola/seguimiento/matriz/agenda y README actualizados. 55 dossiers, sin cierres ni escritos.
+
 ## 0.1.59 — 2026-12-30 tarde
 - Nuevo CV-055 F895–906: conciliación de cifras de litigación, rezago de residencias y recursos, evidencia independiente CPLT 2025 y favorable de actividad 2026; no atribución causal automática, mora posterior ni dolo probados. S-060 y seguimiento; CV-008 F896/F903 complementan sin cerrar IF541.
 - CV-040 F904/F907: antecedente automatización SERMIG 2025, Acta 366-2026 PJ comunicada 30/12 (texto íntegro y fecha eficaz pendientes). 13 registros nuevos, cola, matriz, agenda, seguimiento y solicitudes actualizadas; no cierres ni escritos.

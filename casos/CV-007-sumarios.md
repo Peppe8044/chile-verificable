@@ -25,3 +25,6 @@ S-011: solicitar a CGR CIC completo, Instructivo 29, oficios, definiciones, esta
 
 ## Vinculación 23/12/2026
 [CV-027](CV-027-transparencia-listas-espera.md) incorpora tabla CPLT de 17 investigaciones de Redes del 02/05/2024 elevadas a sumarios, estados informados sin firmeza comprobada, y 24 procedimientos de servicios/hospitales no conciliados. No sumar a CIC 25 ni inferir solapamiento: revisar por expedientes disociados, deber de agilización, recepción y última actuación.
+
+## Cruce de seguimiento — 30/12/2026 noche
+[CV-004](CV-004-probidad.md) F908–918 incorpora procedimientos por licencias médicas y apuestas; rezago de reporte CIC 21 al 05/10 (196/733 entidades), 87 actos finales vs 16 resultados validados. No agregar a CIC 25 ni confundir períodos, universo, notificaciones o categorías. Nueva Ley 21.864 arts.46–47: hitos de información de licencias enero 2027; comprobar remisión y no presumir mora. Se mantiene la investigación CV-007 abierta y su siguiente paso propio.
