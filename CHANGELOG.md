@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.55 — 2026-12-29 revisión posterior
+- CV-020/CV-001 F846–851: ORD8079 19/11, R282, acta/exposición 16/11; evidencia oficial de mesa de víctimas y hito 01/12 indexado, informe final no localizado; S-024 y matriz, sin inferir mora, daño o aviso. CV-054 F843–845: decisión C532-25 anterior y rechazo Corte Santiago comunicado 29/12 por falta de legitimación, no fondo; plazo 30 días hábiles desde ejecutoria, firmeza y entrega pendientes; S-059 y vínculo separado CV-030. Sin cierres ni escritos.
+
 ## 0.1.54 — 2026-12-29 cierre
 - CV-003 F831–842: RE3562/3563 y constancia de envío 28/12 recuperadas; ≥17 eventos, persistencia de aportes, renovación y nuevas órdenes de control 30 días, término de MUT sin certificación de cumplimiento; hitos 04/01 y relativos a notificación. Monitoreo MMA anunciado y contraste PPDH RE33/163/5405, art.8/22 DS39: calendario de anteproyecto y nueva prórroga a conciliar, sin mora acreditada. Índices D-310 17/3/0, MP-018 13, MP-016 71. Sin cierre ni escritos.
 
