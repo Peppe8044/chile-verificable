@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.65 — 2026-12-31 tarde
+- CV-058 F971–981: nueva investigación P1 alta de compras y seguimiento SSA; oficios 21237/28053, IF139/2026 referido pero no recuperado, montos y observaciones del anexo parlamentario no corroborados como resultados de auditoría. S-063 borrador, cola y matriz actualizadas. 
+- IN29/2026 pp.29–32 y Ley 18.918/21.796: procedimiento especial de incumplimiento informativo, legitimación, jefe superior, notificación CGR y plazos; separado de Ley 20.285 y de juicio de cuentas. Metodología y vías jurídicas ampliadas. 11 registros nuevos, 58 dossiers y 981 registros de fuentes. Sin cierres ni escritos.
+
 ## 0.1.64 — 2026-12-31 mediodía
 - CV-057 F954–969: apertura P0 preventiva de continuidad de acceso a justicia SENADIS/CAJ; contraste BGI, ejecución, fusión presupuestaria, traslado declarado, calendario legal y convenio histórico. Término, daño y anexo 2027 final no acreditados. S-062 borrador, no ingresado.
 - CV-047 F970: oficio 637 y contraste Circular 2428 F663; solicitud expresa hasta 31/12; respuesta y resultado enero pendientes. 17 registros nuevos, 57 dossiers y 970 registros de fuentes. Sin cierres ni escritos.
