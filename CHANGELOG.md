@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.64 — 2026-12-31 mediodía
+- CV-057 F954–969: apertura P0 preventiva de continuidad de acceso a justicia SENADIS/CAJ; contraste BGI, ejecución, fusión presupuestaria, traslado declarado, calendario legal y convenio histórico. Término, daño y anexo 2027 final no acreditados. S-062 borrador, no ingresado.
+- CV-047 F970: oficio 637 y contraste Circular 2428 F663; solicitud expresa hasta 31/12; respuesta y resultado enero pendientes. 17 registros nuevos, 57 dossiers y 970 registros de fuentes. Sin cierres ni escritos.
+
 ## 0.1.63 — 2026-12-31 mañana
 - CV-003 F940–953: fondo privado inicial US$100 millones anunciado, no desembolso ni reparación acreditados; 14/22 proyectos declarados, nuevo corte Mn y tablero DEIS comprobado (2.555 resultados/139 muestras). Conciliación DGA, control marítimo y mesa regional; nueva carta MP-018. Matriz, S-006 y cola actualizados, S-005 suspendida. 14 registros nuevos (incluye declaración interesada y normas), 56 dossiers. CV-009 sin novedad probatoria en consulta dirigida. Sin escritos ni cierres.
 
