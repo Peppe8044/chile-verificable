@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **30 de diciembre de 2026**. Versión 0.1.60 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **30 de diciembre de 2026**. Versión 0.1.61 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -67,6 +67,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-053 | Derechos fundamentales, niñez y custodia estatal | RE456/2026 aprobó protocolo de aviso inmediato y reporte 72h con excepciones. Defensoría: 296 personas publicadas sep2021–feb2026, tabla suma 287, diferencia verificada visualmente; ni causalidad ni ocultamiento. Tres oficios Valparaíso 16/11 piden control de activación, sin respuesta pública verificada. | [P0 preventivo; fiscalización de ejecución y conciliación](casos/CV-053-muertes-cuidado-estado-protocolo.md) |
 | CV-054 | Transparencia TGR y criterios jurídicos | CPLT C532-25 20/03/25 acoge amparo; Corte Santiago 236-2025, fallo comunicado 29/12/26 rechaza reclamo por falta de legitimación; no examen de fondo. 30 días hábiles desde ejecutoria, entrega y firmeza pendientes. | [P1; origen previo, sin dolo ni omisión posterior acreditados](casos/CV-054-tgr-transparencia-pronunciamientos.md) |
 | CV-055 | Migración, transparencia y gestión jurídica | Cuenta 2026: inconsistencias aritméticas en dos gráficas de litigación; rezago previo y 54% de recursos históricos resueltos declarado a mayo. CPLT constató 1.160/6.543 solicitudes 2025 vencidas sin notificación registrada. | [P1 alta; corrección y seguimiento; no dolo acreditado](casos/CV-055-sermig-rezagos-transparencia-litigacion.md) |
+| CV-056 | Hospital El Carmen, urgencias y subsidio de operación | Ley 2027 confirma rebaja nominal glosa 04 M$1.819.716 (-12,83% respecto a ley 2026); carga DGC 464 vs 481 camas ocupadas con urgencias septiembre 2025/26; nuevo control trimestral. | [P0 preventivo; financiamiento, continuidad y fiscalización clínica por verificar; no dolo](casos/CV-056-hospital-el-carmen-urgencias-presupuesto.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -85,4 +86,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre cincuenta y cinco dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre cincuenta y seis dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.

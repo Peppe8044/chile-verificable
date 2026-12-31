@@ -40,7 +40,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-031 | DGA/MOP/TGR/CGR, patentes por no uso | Borrador | — | Dictamen público, Circular 5, rectificación/conciliación, oficio 31378, remates agregados; no pedir reserva |
 | S-032 | CPLT / Redes / SS / Fonasa / CGR, transparencia salud | Borrador | — | Oficios, recepción, rectificación y seguimiento por órgano; metas GES EAR; estados disociados y control 17 sumarios, no pedir reserva |
 | S-033 | SENAPRED / Interior / DIPRES / CGR, planificación y PGRD | Borrador | — | Decreto de ajuste, informe de glosas, ejecución comparable, compensaciones, fechas de etapas DS86 y seguimiento CGR; no datos sensibles |
-| S-034 | CGR / SSMN / CHSJ / Redes: seguimiento 1/2026 | Borrador | — | PDF, recepción, correcciones, actos disciplinarios públicos, respuesta oficios, series urgencia y medidas de red sin datos individuales |
+| S-034 | CGR / SSMN / CHSJ / Redes: seguimiento 1/2026 y CIC24 | Borrador | — | PDF, recepción, correcciones, actos disciplinarios públicos, respuesta oficios, oficio y validación CIC24 (30 días anunciados), resultados COMGES 1.9–1.11, series urgencia y medidas de red sin datos individuales |
 | S-035 | CGR / TGR / Hacienda, incobrabilidad 687/2025 | Borrador | — | PDF y notificación, seguimiento por observación, actos públicos de disciplina, cifras disociadas de recuperación/conciliación, fechas y régimen legal |
 | S-036 | CGR / Subsal / Minsal, influenza 603/2025 | Borrador | — | Informe y recepción, rol/reparo, conciliación, bajas y registros agregados comparables, correcciones, disciplina pública y grupos objetivo |
 | S-037 | CGR / municipios y financiadores, RADAR5/2026 | Borrador | — | Informe público, periodo, auditorías, obligaciones, gastos y correcciones agregadas; sin datos operativos |
@@ -64,6 +64,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-058 | SPE/MDSF/Subsecretaría Niñez; Fiscalía/Defensoría según competencia, protocolo muertes | Borrador | — | Respuesta 28442–44, actos/recepciones y plataforma, tasas/cómputos de aviso y registro, conciliación oficio 00127 y ciclo informes |
 | S-059 | TGR: cumplimiento decisión C532-25 | Borrador | — | Ejecutoria y notificación, entrega y plazo específico; evitar duplicar recursos |
 | S-060 | SERMIG/CPLT: conciliación indicadores y rezagos | Borrador | — | Fuente y corrección p. 37; cohortes y fiscalización DAI, recursos y actos; resultados DIPRES 2026; enero 2027 |
+| S-061 | SSMC/MINSAL/Hacienda/DIPRES/DGC/Superintendencia: Hospital El Carmen urgencias y subsidio | Borrador | — | F923 oficio 28775 y respuesta; informe fiscalización y recepción/correcciones; cálculo y plan de continuidad; glosas 05/07 2027, 30/04 y 29/08 nominales |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -349,3 +350,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 
 ## Ejecución 30/12/2026 noche
 - CV-004 F908–918: CIC20 910 funcionarios de 371 entidades, transacciones $11.490.456.871 (2024–25, no perjuicio comprobado), remisión a SCJ/órganos empleadores y MP/CDE por subconjunto de 181. CIC21 196/733 sin reporte de inicio a 05/10; 87 término, solo 16 validados; 14 sobreseimientos. F911 confirma remisiones CIC21 y 26, y $3.630.284.661 ordenados a reintegrar enero–sept.2026; cobro no consolidado. CIC26 caída 2025 previa al cambio de mando; balances reflejan avance de cierres con ampliación de universo. S-007: deberes de informe art.54 Ley 21.796 y art.46 Ley 21.864, hitos 15/01 y 30/01/27; revisar calendario Economía al cierre 31/12, sin mora futura. CV-007 no agregado. Sin escritos ni cierres.
+
+## Ejecución 30/12/2026 cierre noche
+- CV-056 F921–930: verificación de dos leyes de presupuesto misma glosa, disminución nominal -CLP 1.819.716.000 (-12,83%), no presupuesto global ni ejecución. DGC: carga promedio septiembre 464→481 con urgencias, capacidad diseño 375 (no tasa clínica), anterior al cambio de mando y persistente. Evidencia favorable dos pagos fijos 2026 y glosas de control 2027; oficio 28775 23/11, fiscalización Superintendencia y ajuste GRD 2026 no recuperados. S-061 P0 preventivo, no omisión/dolo probados.
+- CV-029 F919–920 y F929: respuesta Minsal 15/09 a CIC24, 634.587 registros de periodo anterior RM, no demoras confirmadas ni denominador total; anuncio 30 días y validación, fecha recepción/cumplimiento pendientes. COMGES permite exigir series comparables; S-034 ampliado. Sin escritos ni cierres; hitos de otros P0 preservados.
