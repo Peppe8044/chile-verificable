@@ -1,5 +1,5 @@
 # Agenda nacional — línea base y próximos análisis
-Corte inicial 21/12/2026; actualizado 30/12/2026. No presume incumplimientos legales ni asigna responsabilidad por tendencias macroeconómicas.
+Corte inicial 21/12/2026; actualizado 31/12/2026. No presume incumplimientos legales ni asigna responsabilidad por tendencias macroeconómicas.
 
 | Materia | Evidencia de partida (unidad/corte) | Próxima pregunta auditable |
 |---|---|---|
@@ -88,3 +88,5 @@ Ver [matriz de atribución](MATRIZ-ATRIBUCION-2026.md) para distinguir resultado
 - 30/12 noche: [CV-004](casos/CV-004-probidad.md) F908–918, avance probidad/licencias y fondos; original CIC20, CIC21, CIC26, oficio CGR al Senado, contraste balances Gobierno Central y leyes de presupuestos. Separar transacciones privadas/fiscales, indicios, sanciones, ejecutoria y cobro; seguimiento de corte Economía 31/12 y obligaciones 15/01 y 30/01/27. No duplicar universo CV-007.
 
 - 30/12 cierre noche: [CV-056](casos/CV-056-hospital-el-carmen-urgencias-presupuesto.md), salud/recursos, F921–930 nuevo seguimiento preventivo de disminución glosa de operación 2027 y capacidad asistencial; glosas 05/07 fijan datos periódicos, no anticipar incumplimiento. CV-029 F919–920 y F929 amplía verificación de urgencias regionales con conocimiento oficial y definición de indicadores; faltan validación y ejecución.
+
+- 31/12 madrugada: [CV-001](casos/CV-001-justicia.md) F931–939, seguimiento del control de los 56 decretos, oficios respondidos y necesidad de conciliación por etapas; comparación de actuaciones judiciales desde 2023, revisión regional en Coquimbo y norma 2024; no afirmar culpabilidad, órdenes directas ni egresos efectivos por cifras agregadas. S-001/003 y CEI 17.

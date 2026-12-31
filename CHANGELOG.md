@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.62 — 2026-12-31 madrugada
+- CV-001 F931–939: oficio distinto 26735 y dos respuestas, conciliación 56/324 por etapas; cota matemática condicional no cifra verificada. Desglose de amparos ministerial, antecedente Copiapó 2023, control Coquimbo 2026, DS 36/2024 y moción 18792-07; prueba pendiente de correspondencia, resolución y efecto. S-001/003 y cola actualizados. Nueve registros nuevos, 56 dossiers, sin cierres ni escritos.
+
 ## 0.1.61 — 2026-12-30 cierre noche
 - CV-056 F921–930: nuevo dossier de urgencias/financiamiento Hospital El Carmen. DIPRES leyes 2026 y 2027, glosa 04 -M$1.819.716 (-12,83% nominal); DGC carga septiembre 2025/26 464→481 con urgencias y pagos fijos 2026; glosas 05/07 con obligaciones futuras. No tasa ocupación clínica, no efecto futuro, ajuste GRD 2026 y auditoría sanitaria no recuperados. S-061 e índices; separación CV-014.
 - CV-029 F919–920/F929: respuesta Minsal CIC24 15/09, metas 30 días y validación, indicadores COMGES, alcance y denominadores. No incumplimiento actual acreditado ni dolo. S-034 ampliado. Doce fuentes nuevas, 56 dossiers. Sin escritos ni cierres.
