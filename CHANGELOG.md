@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.63 — 2026-12-31 mañana
+- CV-003 F940–953: fondo privado inicial US$100 millones anunciado, no desembolso ni reparación acreditados; 14/22 proyectos declarados, nuevo corte Mn y tablero DEIS comprobado (2.555 resultados/139 muestras). Conciliación DGA, control marítimo y mesa regional; nueva carta MP-018. Matriz, S-006 y cola actualizados, S-005 suspendida. 14 registros nuevos (incluye declaración interesada y normas), 56 dossiers. CV-009 sin novedad probatoria en consulta dirigida. Sin escritos ni cierres.
+
 ## 0.1.62 — 2026-12-31 madrugada
 - CV-001 F931–939: oficio distinto 26735 y dos respuestas, conciliación 56/324 por etapas; cota matemática condicional no cifra verificada. Desglose de amparos ministerial, antecedente Copiapó 2023, control Coquimbo 2026, DS 36/2024 y moción 18792-07; prueba pendiente de correspondencia, resolución y efecto. S-001/003 y cola actualizados. Nueve registros nuevos, 56 dossiers, sin cierres ni escritos.
 
