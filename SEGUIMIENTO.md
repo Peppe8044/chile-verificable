@@ -67,6 +67,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-061 | SSMC/MINSAL/Hacienda/DIPRES/DGC/Superintendencia: Hospital El Carmen urgencias y subsidio | Borrador | — | F923 oficio 28775 y respuesta; informe fiscalización y recepción/correcciones; cálculo y plan de continuidad; glosas 05/07 2027, 30/04 y 29/08 nominales |
 | S-062 | SENADIS/MDSF/Justicia/CAJ/nuevo Servicio: acceso a justicia de personas con discapacidad | Borrador | — | F954–969: respuesta oficios 547/634, anexo final Ley 2027 y recursos receptor, convenios 2026–27, continuidad de causas y recepción nuevos casos; hito enero 2027 |
 | S-063 | SSA/CGR: informe 139/2026, contratos y cumplimiento; trazabilidad oficios Cámara | Borrador | — | F971–981: conseguir IF y seguimiento en versión pública, recepción, respuesta 21237/28053, conciliar multas y actos; enero 2027 o evidencia nueva |
+| S-064 | Mujer/SernamEG: Ley 21.675, ajuste 27.02.03 y reportes | Borrador | — | F982–997: resoluciones DS18, actas/plan CAI, recepciones, cifras desagregadas seguras, ejecución y nueva ley; enero 2027 y primer trimestre |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -374,3 +375,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-058: F971–981, apertura P1; oficio 21237 y reiteración 28053 acreditados, sin respuesta visible en ficha de reiteración. 24 contratos/16 proveedores, 11/24 y 504 UTM son afirmaciones atribuidas al IF por el parlamentario, no verificación directa de informe; $949.094.431 monto de compras del grupo y no perjuicio. Búsqueda dirigida no recupera IF139; S-063 no ingresado. Separar etapa administrativa, procedimiento especial y eventual juicio de cuentas. Sin dolo ni infracción posterior acreditados.
 - F974–976: incorporado régimen de fiscalización arts.9/10 Ley 18.918 e instrucción IN29/2026 pp.29–32, con legitimación, excepciones, notificación, prueba y relevo de jefatura, más art.35 Ley 21.796. No presumir sanción ni aplicar automáticamente plazos a los oficios existentes. 
 - CV-001 y CV-029: revisión dirigida sin nuevos documentos primarios recuperados; preservar la conciliación y validación de resultados previas. No anticipar vencimiento 31/12; reanudar ante novedad o una vez transcurrido el plazo. Sin cierres ni escritos.
+
+## Revisión 31/12/2026 noche — protección frente a violencia de género
+- CV-059 F982–997: decreto 343 confirma reducción $170 millones CLP en 27.02.03, 0,58% de ley inicial 2026. Ministerio afirma continuidad; no prueba independiente de cobertura ni cierre. DS18 establece plazos nominales 12/03 y 12/05, resolución pendiente de recuperación; informe SIIVG v2 febrero y sesión CAI abril, evidencia favorable parcial. Proyecto 2027 no ley final. P0 preventivo, S-064 no ingresado.
+- CV-050: búsqueda dirigida de actualización pública sin nuevo documento primario recuperado. Mantener pendientes de la cola, no anticipar mora ni repetir sin nueva evidencia. Sin cierres, denuncias ni escritos.

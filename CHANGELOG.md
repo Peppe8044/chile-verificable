@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.66 — 2026-12-31 noche
+- CV-059 F982–997: apertura P0 preventiva, decreto 343 (reducción $170 millones, 0,58% inicial), contraste ley 2025/26, respuesta de continuidad y propuesta 2027; deberes Ley 21.675, CAI y SIIVG, plazos nominales y documentos pendientes. S-064, matriz y cola. Sin daño, infracción ni dolo acreditados. 16 registros nuevos, 59 dossiers, 997 registros de fuentes. Sin cierres ni escritos.
+
 ## 0.1.65 — 2026-12-31 tarde
 - CV-058 F971–981: nueva investigación P1 alta de compras y seguimiento SSA; oficios 21237/28053, IF139/2026 referido pero no recuperado, montos y observaciones del anexo parlamentario no corroborados como resultados de auditoría. S-063 borrador, cola y matriz actualizadas. 
 - IN29/2026 pp.29–32 y Ley 18.918/21.796: procedimiento especial de incumplimiento informativo, legitimación, jefe superior, notificación CGR y plazos; separado de Ley 20.285 y de juicio de cuentas. Metodología y vías jurídicas ampliadas. 11 registros nuevos, 58 dossiers y 981 registros de fuentes. Sin cierres ni escritos.
