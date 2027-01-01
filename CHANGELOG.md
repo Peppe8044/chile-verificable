@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.67 — 2026-12-31 cierre
+- CV-060 F998–1012: fiscalizaciones CPLT recién divulgadas, educación y entidades vinculadas locales/regionales, contraste PDF/nota y 2025–26; mejoras SLEP y brechas actuales de publicidad, denominadores y discrepancias documentados, no confundir compras con pérdidas ni atribución a Ejecutivo. S-065, agenda/matriz/cola. F1013 pista DAI para CV-055, análisis pendiente. 16 registros nuevos, 60 dossiers, 1.013 registros de fuentes. Sin cierres ni escritos.
+
 ## 0.1.66 — 2026-12-31 noche
 - CV-059 F982–997: apertura P0 preventiva, decreto 343 (reducción $170 millones, 0,58% inicial), contraste ley 2025/26, respuesta de continuidad y propuesta 2027; deberes Ley 21.675, CAI y SIIVG, plazos nominales y documentos pendientes. S-064, matriz y cola. Sin daño, infracción ni dolo acreditados. 16 registros nuevos, 59 dossiers, 997 registros de fuentes. Sin cierres ni escritos.
 

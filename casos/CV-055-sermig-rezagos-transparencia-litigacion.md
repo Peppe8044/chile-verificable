@@ -49,3 +49,6 @@ El 33,62% es la proporción remanente del primer par, no su disminución. No se 
 - Enero 2027: resultados efectivos DIPRES 2026 al publicarse, corrección/metadata p. 37, seguimiento F902 y series homogéneas y cohortes de recursos. Mantener abierto aun si se corrige la presentación mientras siga pendiente la verificación de rezagos; reapertura ante nuevos antecedentes. No repetir consultas sin hito/cambio de evidencia.
 
 Fuentes F895–906 en [registro](../fuentes.csv); en la revisión no se presentó escrito ni se solicitó información oficialmente.
+
+## Pista añadida 31/12/2026 (sin conclusión nueva)
+F1013: [minuta DAI CPLT 2026](https://www.consejotransparencia.cl/wp-content/uploads/2026/12/MINUTA.Revision-DAI-2026_v2.pdf), pp.2–3, portada agosto, incorporada al índice consultado 31/12. Fiscalización semiautomatizada enero–abril 2026, 109.196 solicitudes de 994 entidades; 6.050 corresponden a SERMIG. Corte mixto anterior/posterior al 11/03. Pendiente recuperar desglose SERMIG de las reglas y cruzar plazo/fecha de recepción, ausencia de respuesta registrada vs respuesta efectiva/atraso, universo y F902; no publicar tasa ni inferir agravamiento/mejora hasta verificar. Próximo paso S-060; no se modifica la conclusión anterior ni se presenta escrito.

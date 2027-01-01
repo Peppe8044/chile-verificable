@@ -68,6 +68,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-062 | SENADIS/MDSF/Justicia/CAJ/nuevo Servicio: acceso a justicia de personas con discapacidad | Borrador | — | F954–969: respuesta oficios 547/634, anexo final Ley 2027 y recursos receptor, convenios 2026–27, continuidad de causas y recepción nuevos casos; hito enero 2027 |
 | S-063 | SSA/CGR: informe 139/2026, contratos y cumplimiento; trazabilidad oficios Cámara | Borrador | — | F971–981: conseguir IF y seguimiento en versión pública, recepción, respuesta 21237/28053, conciliar multas y actos; enero 2027 o evidencia nueva |
 | S-064 | Mujer/SernamEG: Ley 21.675, ajuste 27.02.03 y reportes | Borrador | — | F982–997: resoluciones DS18, actas/plan CAI, recepciones, cifras desagregadas seguras, ejecución y nueva ley; enero 2027 y primer trimestre |
+| S-065 | CPLT/Mineduc/entidades vinculadas: TA educación y rendición local | Borrador | — | F998–1012: conciliar bases por órgano y criterio; sitios actuales, actos de seguimiento, sumarios y resoluciones; enero 2027 |
 
 ## Tareas abiertas en GitHub
 - [CV-001, justicia y víctimas](https://github.com/Peppe8044/chile-verificable/issues/4)
@@ -379,3 +380,8 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 ## Revisión 31/12/2026 noche — protección frente a violencia de género
 - CV-059 F982–997: decreto 343 confirma reducción $170 millones CLP en 27.02.03, 0,58% de ley inicial 2026. Ministerio afirma continuidad; no prueba independiente de cobertura ni cierre. DS18 establece plazos nominales 12/03 y 12/05, resolución pendiente de recuperación; informe SIIVG v2 febrero y sesión CAI abril, evidencia favorable parcial. Proyecto 2027 no ley final. P0 preventivo, S-064 no ingresado.
 - CV-050: búsqueda dirigida de actualización pública sin nuevo documento primario recuperado. Mantener pendientes de la cola, no anticipar mora ni repetir sin nueva evidencia. Sin cierres, denuncias ni escritos.
+
+## Revisión 31/12/2026 cierre — probidad y acceso a información
+- [CV-060](casos/CV-060-transparencia-educacion-entidades-locales.md) F998–1012: dos informes CPLT recién difundidos; 13/280 vinculadas locales/regionales sin sitio y 267 con sitio (compras 52,8%, presupuesto 54,7%), promedio 79,5 vs 73,7; 2025 257 con sitio y 50 excluidas, no usar 50/257, panel distinto. En educación, los mismos 38 SLEP suben 85,27 a 89,85; CFT casi estable; ocho universidades a la baja. PDF y comunicado difieren en promedio y compras universitarias; no imputar intención ni presentar agregado como conciliado. Normativa RE80 desde 25/04, comprobar pauta. S-065 P1 alta, no ingresado.
+- F1013 pista CV-055: informe CPLT DAI 01/01–30/04/26 nuevo en índice; 109.196 solicitudes/994 entidades, 6.050 SERMIG. Revisar resultados específicos por vigencia/fecha y universo antes de comparar con F902; corte cruza relevo. Sin nuevos resultados atribuidos todavía.
+- P0 y plazos 31/12 conservados; verificar vencimientos y actos posteriores en enero, sin declarar mora antes del cierre. Sin cierres, denuncias ni escritos.
