@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.72 — 2027-01-01
+- CV-061 F1061–1085: ocho entradas restantes del petitorio del Rol 18.328, inventario 25/25 analizado, sin certificar fallo ni vigencia consolidada. Cotejo DIPRES 2027 y ley 2026, votos c/d, ley SUE y decreto 406 recién publicado. ENE misma ventana 2025/2026 y prueba numérica en RM/Valparaíso; vigencia y acceso pendientes. G07 ya contemplaba Registro, licencia y cuidado/seguros en 2026; no inferir intención. SII REX69/94 y reporte g10 31/01, distinción tributo/autorización; caletas, vialidad y cultura. Cola, matriz, seguimiento, agenda, S-066 y README actualizados, sin escritos ni nuevo dolo acreditado.
+
 ## 0.1.71 — 2027-01-01
 - CV-061 F1044–1060: 13 entradas adicionales de Rol 18.328-26 cotejadas (17/25 acumuladas); contraevidencia favorable a evaluación ambiental y concurso público, discordancia art.22/23 FIA y continuidad sanitaria en vigilancia. SAR Alto Hospicio serie municipal 2023–25, convenio 2027 pendiente; TEA Gorbea 3 oficios de fiscalización 10/12 sin respuestas registradas, contraste Ley 21.545 y cobertura histórica, hitos enero/marzo. Sin daño, infracción, dolo ni mora acreditados. S-066, fuentes, agenda, matriz y cola; 17 registros nuevos (1.060), 61 dossiers. Sin escritos ni cierres.
 
