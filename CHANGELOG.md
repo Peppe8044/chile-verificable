@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.69 — 2027-01-01
+- CV-012 F1022–1029: texto original, plazos transitorios, evidencia favorable de existencia estudio SUSESO (portada agosto y catálogo septiembre), Circular 3929 y reporte enero; discrepancia aritmética en p.20 verificada visualmente, sin dolo. REX 324 mantiene instrucciones anteriores; presupuesto inicial 09.09.02 distingue total, asig.169 y nueva 907, sin conclusión de cobertura. CV-025 F1030–1032: revisión tras cierre diciembre; deber glosa 12 y glosas 10–11, entrega no verificada; pista final 2027 no recuperada, propuesta legislativa no vinculante. Matriz, cola, seguimiento y S-016/S-030 actualizados; 11 registros nuevos, 60 dossiers y 1.032 fuentes. Sin cierres ni escritos.
+
 ## 0.1.68 — 2027-01-01
 - CV-010 y CV-055: F1013 analizado y F1014–1020, comparación DAI 2025/26, mejora nacional y contra-tendencia Servicio Protección; fiscalización extraordinaria histórica de OCA recuperada, límites y solicitud de seguimiento. Bases por órgano inaccesibles; SERMIG no permite concluir tendencia específica. Delegaciones territoriales, salud, seguridad y ambiente en cola DAI. CV-047 F1021 oficio original y verificación tras 31/12, pago enero pendiente. Actualización S-014/S-060, matriz, agenda y cola. 8 fuentes nuevas, 60 dossiers y 1.021 registros de fuentes. Sin cierres, escritos ni nueva conclusión penal.
 
