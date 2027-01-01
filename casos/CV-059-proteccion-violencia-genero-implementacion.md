@@ -1,6 +1,6 @@
 # CV-059 — Protección frente a violencia de género: presupuesto y ejecución de la Ley 21.675
 
-**Estado:** abierto P0 preventivo por derechos fundamentales; no declaración de incumplimiento, daño, dolo o responsabilidad penal. **Revisión:** 31/12/2026, noche, Chile. Ámbito nacional; Ministerio de la Mujer y la Equidad de Género, SernamEG y Hacienda; CAI e instituciones competentes según sus atribuciones. Distinto de CV-020 (red general de víctimas) y CV-057 (asistencia jurídica a personas con discapacidad).
+**Estado:** abierto P0 preventivo por derechos fundamentales; no declaración de incumplimiento, daño, dolo o responsabilidad penal. **Revisión:** 01/01/2027, Chile. Ámbito nacional; Ministerio de la Mujer y la Equidad de Género, SernamEG y Hacienda; CAI e instituciones competentes según sus atribuciones. Distinto de CV-020 (red general de víctimas) y CV-057 (asistencia jurídica a personas con discapacidad).
 
 ## 1. Acto comprobado y denominadores
 
@@ -66,3 +66,15 @@ P0 preventivo, no alerta penal. S-064 (borrador, no presentado): contrastar anex
 - F995 [Contenido proyecto presupuestos 2027](https://www.dipres.gob.cl/597/articles-431292_doc_pdf.pdf?ts=1791249000#page=1) — proyecto 2027, autonomía física pp.1–2. Coberturas proyectadas y necesidades de infraestructura; no resultados ni cierre.
 - F996 [Índice 2027 programa prevención y atención](https://www.dipres.gob.cl/597/w3-multipropertyvalues-23689-38403.html) — consulta 31/12/2026, sección Ley, carga dinámica. No recuperado anexo final desde interfaz; no atribuir proyecto a ley.
 - F997 [DS 18 exportación texto reglamento](https://nuevo.leychile.cl/servicios/Consulta/Exportar?exportar_con_notas_al_pie=True&exportar_con_notas_bcn=True&exportar_con_notas_originales=True&exportar_formato=pdf&hddResultadoExportar=1220251..0.0%23&nombrearchivo=Decreto-18_12-ENE-2026&radioExportar=Normas#page=12) — 2026-12-06 (generación), art.25 y transitorios. Contraste texto de reglamento; informe anual a CAI en primer trimestre, no confundir con plazo especial 2026.
+
+## 01/01/2027 — contraste despacho presupuestario 2027 con Ley inicial 2026
+[F1041](https://www.camara.cl/legislacion/presupuesto/2027/Despachadas/27_MujerEquidad.pdf#page=11) (27.02.03, pp.11–12) recuperado por índice Cámara; F984 ley inicial 2026. F720 DO 19/12 y oficio CGR 17/12 confirman promulgación y correspondencia general con despacho. La Partida 27 no figura en petitoria aclarada F1033; verificar anexo consolidado Dipres, sin identificar proyecto inicial con despacho. Comparación nominal de créditos de apertura (M$ CLP), agrupando cada código de asignación a través de ítems 03,08 y 09 para evitar omitir ejecutores:
+| Concepto | Ley inicial 2026 | Despacho 2027 | Diferencia nominal |
+|---|---:|---:|---:|
+| Total programa | 29.426.549 | 29.897.612 | +471.063 (+1,60%) |
+| 007 Atención inicial | 12.943.791 | 13.316.573 | +372.782 (+2,88%) |
+| 008 Prevención | 2.648.819 | 2.725.105 | +76.286 (+2,88%) |
+| 014 Recuperación autonomía | 13.634.570 | 13.753.693 | +119.123 (+0,87%) |
+No sumar la columna de líneas al total (otros gastos y caja); no es aumento real, cobertura, pago ni comparación con presupuesto 2026 vigente al cierre. F983 reducción efectiva nominal del crédito 2026 sigue siendo un acto distinto; no imputar a él una pérdida de prestaciones.
+Glosa 05 conserva reporte semestral de casas de acogida y población atendida (glosa 07 anterior F984). Nueva glosa 07 de despacho aporta reporte semestral dentro de 30 días del cierre sobre implementación Ley 21.675, instrumentos emitidos/pendientes, SIIVG y evaluación inicial de riesgo, formación por órgano, brechas territoriales (en especial Valparaíso) y recursos asignados/ejecutados; primer hito nominal 30/07/2027, verificar cómputo. Glosa 01 exige convocatoria pública para ejecutores privados y publicidad de transferencias. Es evidencia favorable de control presupuestario y nominal, no cumplimiento. Deberes DS18, CAI y reportes previos siguen pendientes.
+**Atribución:** cambio de créditos y glosas del ejercicio 2027 de gestión actual y Congreso; resultado indeterminado. P0 preventivo S-064: ejecución 2026 comparable, cobertura/espera y dotación, reglamentos, resoluciones y recepción informe semestral (incluido 2026) y cronograma de CAI/SIIVG, revisar glosa 07 tras hito. Evitar doble conteo y exposición de víctimas. Sin daño, falta de servicio, dolo ni omisión actual acreditados.

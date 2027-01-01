@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.70 — 2027-01-01
+- CV-001/CV-047 F1033–37/F1042–43: requerimiento presidencial Rol 18.328-26, glosas revisión administrativa y auditoría/peritajes, contraste con despachos y sentencia de causa distinta. Admisibilidad no fondo; no se acredita dolo ni obstrucción ilícita. CV-057 F1038–40: despacho confirma fusión, ámbito y oficio anterior, sin prueba de interrupción. CV-059 F1041: aumento nominal 1,60% y glosa de implementación, sin prueba de ejecución. S-001/003/008/052/062/064, matriz, cola, fuentes y agenda actualizadas. 11 registros nuevos, 60 dossiers, 1.043 fuentes; sin cierres ni escritos.
+
 ## 0.1.69 — 2027-01-01
 - CV-012 F1022–1029: texto original, plazos transitorios, evidencia favorable de existencia estudio SUSESO (portada agosto y catálogo septiembre), Circular 3929 y reporte enero; discrepancia aritmética en p.20 verificada visualmente, sin dolo. REX 324 mantiene instrucciones anteriores; presupuesto inicial 09.09.02 distingue total, asig.169 y nueva 907, sin conclusión de cobertura. CV-025 F1030–1032: revisión tras cierre diciembre; deber glosa 12 y glosas 10–11, entrega no verificada; pista final 2027 no recuperada, propuesta legislativa no vinculante. Matriz, cola, seguimiento y S-016/S-030 actualizados; 11 registros nuevos, 60 dossiers y 1.032 fuentes. Sin cierres ni escritos.
 
