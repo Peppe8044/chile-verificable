@@ -1,5 +1,5 @@
 # Seguimiento público
-Actualizado: 31/12/2026. Nada se ha presentado como parte del proyecto.
+Actualizado: 01/01/2027. Nada se ha presentado como parte del proyecto.
 
 | ID | Acción | Estado | Folio / fecha | Siguiente hito |
 |---|---|---|---|---|
@@ -16,7 +16,7 @@ Actualizado: 31/12/2026. Nada se ha presentado como parte del proyecto.
 | S-011 | CGR / SSMC: CIC 25 y cumplimiento instrucciones | Borrador | — | Estado posterior a 23/10 por entidad y respuesta al oficio 15/12 |
 | S-012 | CGR / SERMIG / PDI / Niñez / RR.EE.: Informe 541, protección y reserva | Borrador | — | PDF y descargos; seguimiento posterior a 13/10, visitas, remisión a Fiscalía y examen de cuentas |
 | S-013 | CGR / SSM / Hospital / municipio / Subsecretaría: SAMU Talca | Borrador | — | Verificar recepción, plazo, avances, denominadores y respuestas de oficios 31265–31269 |
-| S-014 | CGR / Servicio Protección Especializada / Subsecretaría Niñez: 276 y 933 | Borrador | — | Recepción CGR, acciones 15/60 hábiles, respuestas 20/08, evaluación RE00166 y RE noviembre, serie 0–3 de octubre, RUT/SEG y rendición SINAREC por universo al cierre 2026 |
+| S-014 | CGR / Servicio Protección Especializada / Subsecretaría Niñez: 276 y 933 | Borrador | — | Recepción CGR, acciones 15/60 hábiles, respuestas 20/08, evaluación RE00166 y RE noviembre, serie 0–3 de octubre, RUT/SEG y rendición SINAREC por universo al cierre 2026; F1013–1020, seguimiento CPLT, bases DAI y conciliación sanciones OCA |
 | S-015 | CGR / Carabineros / Seguridad Pública: 732 | Borrador | — | Recepción y medidas, agregado de control 2026, verificación nacional |
 | S-016 | Supereduc / Mineduc / SEREMI: convivencia y continuidad | Borrador | — | Desagregación mensual, resultados y cumplimiento de reubicación, formación y apoyo |
 | S-017 | CGR / Salud Maule / Subsecretaría Redes / empleadores: formación de especialistas | Borrador | — | Tabla 18, estado cobros, inhabilidades, medidas 15/60 días y remisión penal anunciada |
@@ -63,7 +63,7 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 | S-057 | MOP/DOH/CGR: oportunidad de actos y reconstrucción colector Reñaca Norte | Borrador | — | RE68 y convenio 2, ingreso y observaciones CGR, respuesta OF197666, obras y recepción por etapa, ejecución BIP, sentencia y firmeza |
 | S-058 | SPE/MDSF/Subsecretaría Niñez; Fiscalía/Defensoría según competencia, protocolo muertes | Borrador | — | Respuesta 28442–44, actos/recepciones y plataforma, tasas/cómputos de aviso y registro, conciliación oficio 00127 y ciclo informes |
 | S-059 | TGR: cumplimiento decisión C532-25 | Borrador | — | Ejecutoria y notificación, entrega y plazo específico; evitar duplicar recursos |
-| S-060 | SERMIG/CPLT: conciliación indicadores y rezagos | Borrador | — | Fuente y corrección p. 37; cohortes y fiscalización DAI, recursos y actos; resultados DIPRES 2026; enero 2027 |
+| S-060 | SERMIG/CPLT: conciliación indicadores y rezagos | Borrador | — | Fuente y corrección p. 37; cohortes y fiscalización DAI, recursos y actos; resultados DIPRES 2026; enero 2027; desglose DAI SERMIG, bases F1016–17 y conciliación de notificación, no extrapolar mejora nacional |
 | S-061 | SSMC/MINSAL/Hacienda/DIPRES/DGC/Superintendencia: Hospital El Carmen urgencias y subsidio | Borrador | — | F923 oficio 28775 y respuesta; informe fiscalización y recepción/correcciones; cálculo y plan de continuidad; glosas 05/07 2027, 30/04 y 29/08 nominales |
 | S-062 | SENADIS/MDSF/Justicia/CAJ/nuevo Servicio: acceso a justicia de personas con discapacidad | Borrador | — | F954–969: respuesta oficios 547/634, anexo final Ley 2027 y recursos receptor, convenios 2026–27, continuidad de causas y recepción nuevos casos; hito enero 2027 |
 | S-063 | SSA/CGR: informe 139/2026, contratos y cumplimiento; trazabilidad oficios Cámara | Borrador | — | F971–981: conseguir IF y seguimiento en versión pública, recepción, respuesta 21237/28053, conciliar multas y actos; enero 2027 o evidencia nueva |
@@ -385,3 +385,9 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - [CV-060](casos/CV-060-transparencia-educacion-entidades-locales.md) F998–1012: dos informes CPLT recién difundidos; 13/280 vinculadas locales/regionales sin sitio y 267 con sitio (compras 52,8%, presupuesto 54,7%), promedio 79,5 vs 73,7; 2025 257 con sitio y 50 excluidas, no usar 50/257, panel distinto. En educación, los mismos 38 SLEP suben 85,27 a 89,85; CFT casi estable; ocho universidades a la baja. PDF y comunicado difieren en promedio y compras universitarias; no imputar intención ni presentar agregado como conciliado. Normativa RE80 desde 25/04, comprobar pauta. S-065 P1 alta, no ingresado.
 - F1013 pista CV-055: informe CPLT DAI 01/01–30/04/26 nuevo en índice; 109.196 solicitudes/994 entidades, 6.050 SERMIG. Revisar resultados específicos por vigencia/fecha y universo antes de comparar con F902; corte cruza relevo. Sin nuevos resultados atribuidos todavía.
 - P0 y plazos 31/12 conservados; verificar vencimientos y actos posteriores en enero, sin declarar mora antes del cierre. Sin cierres, denuncias ni escritos.
+
+## 01/01/2027 — vigilancia, primer corte anual
+- CV-010, F1013/F1015 p.4 y F1019–1020: 84 (23,8%) → 138 (35,94%) prórrogas tardías en Servicio Protección, 2025→2026 ene–abr; diferencia +12,14 pp, contra mejora nacional. Periodo mixto; denominadores estimados, no prueba de ocultamiento ni efecto en víctimas. Informe especial 2025 recuperado: 2 respuestas tardías pero completas en pronunciamientos; 38/40 actos publicados; 617/1.589 registros de fiscalización negativos 2021–24, no tasa de instituciones; discrepancia sobre sanciones y seguimiento pendientes. S-014, P0 protección y P1 alta control.
+- CV-055: F1013 ahora analizado con F1014–18. Nacional 5,18→2,25% respuestas tardías, 2,22→1,41% prórrogas tardías, 3,07→1,69% vencidas sin notificación registrada. Comparación igual ventana, universo cambia; corte cruza relevo. SERMIG entradas 6.543→6.050, tasas no obtenidas; bases enlazadas no accesibles. DPR Maule 10/10→15/15 y DPP Los Andes 2/2→7/7 vencidas sin respuesta registrada; verificar notificaciones/fechas/medidas. No son prueba de intencionalidad.
+- CV-047 F1021 oficio original recuperado, fecha calendario 31/12 cumplida conforme F663; respuesta/acto modificatorio no recuperados en búsqueda limitada; no certificar vigencia absoluta ni exclusión. Hito pago enero.
+- P0 restantes vigentes, inclusive CV-001 y CV-003; consultas dirigidas sin nueva actuación localizada para CEI o medidas ambientales; no afirmar ausencia de actos ni cierre. Próxima revisión de informes de ejecución y oficios pendientes. Sin nuevos escritos, casos cerrados ni dolo acreditado.

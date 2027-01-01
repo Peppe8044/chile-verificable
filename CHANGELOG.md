@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.68 — 2027-01-01
+- CV-010 y CV-055: F1013 analizado y F1014–1020, comparación DAI 2025/26, mejora nacional y contra-tendencia Servicio Protección; fiscalización extraordinaria histórica de OCA recuperada, límites y solicitud de seguimiento. Bases por órgano inaccesibles; SERMIG no permite concluir tendencia específica. Delegaciones territoriales, salud, seguridad y ambiente en cola DAI. CV-047 F1021 oficio original y verificación tras 31/12, pago enero pendiente. Actualización S-014/S-060, matriz, agenda y cola. 8 fuentes nuevas, 60 dossiers y 1.021 registros de fuentes. Sin cierres, escritos ni nueva conclusión penal.
+
 ## 0.1.67 — 2026-12-31 cierre
 - CV-060 F998–1012: fiscalizaciones CPLT recién divulgadas, educación y entidades vinculadas locales/regionales, contraste PDF/nota y 2025–26; mejoras SLEP y brechas actuales de publicidad, denominadores y discrepancias documentados, no confundir compras con pérdidas ni atribución a Ejecutivo. S-065, agenda/matriz/cola. F1013 pista DAI para CV-055, análisis pendiente. 16 registros nuevos, 60 dossiers, 1.013 registros de fuentes. Sin cierres ni escritos.
 

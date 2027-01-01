@@ -1,5 +1,5 @@
 # Agenda nacional — línea base y próximos análisis
-Corte inicial 21/12/2026; actualizado 31/12/2026. No presume incumplimientos legales ni asigna responsabilidad por tendencias macroeconómicas.
+Corte inicial 21/12/2026; actualizado 01/01/2027. No presume incumplimientos legales ni asigna responsabilidad por tendencias macroeconómicas.
 
 | Materia | Evidencia de partida (unidad/corte) | Próxima pregunta auditable |
 |---|---|---|
@@ -100,3 +100,5 @@ Ver [matriz de atribución](MATRIZ-ATRIBUCION-2026.md) para distinguir resultado
 - 31/12 noche: [CV-059](casos/CV-059-proteccion-violencia-genero-implementacion.md), protección de víctimas, derechos y presupuesto, F982–997. Decisión específica actual de ajuste 27.02.03, base nominal 2025/26 y propuesta 2027, contrastar continuidad y obligaciones Ley 21.675/DS18; P0 preventivo S-064. No dar por acreditados daño, incumplimiento ni dolo.
 
 - 31/12 cierre: [CV-060](casos/CV-060-transparencia-educacion-entidades-locales.md), probidad, fondos de educación pública y entidades vinculadas municipales/regionales, F998–1012. Contrastar avance de los mismos 38 SLEP con brechas de compras y presupuesto; 13/280 vinculadas sin sitio, diferencia 2025 entre 257 puntuadas y 50 separadas; no equiparar con 345 municipios. Conciliar PDF/comunicado universitario, cambios de pauta y bases por órgano. P1 alta S-065. CV-055 F1013 incorpora pista oficial DAI 2026 para próximo análisis, corte enero–abril cruza relevo.
+
+- 01/01/2027: [CV-010](casos/CV-010-proteccion-residencial.md) protección y probidad, nueva comparación de prórrogas DAI y antecedente CPLT OCA 2025; contrastar medidas desde 11/03, discrepancia de sanciones, cumplimiento de publicidad y control patrimonial. [CV-055](casos/CV-055-sermig-rezagos-transparencia-litigacion.md) DAI nacional mejora, datos SERMIG no desglosados y dos delegaciones con ausencia de respuesta registrada recurrente en universos pequeños. F1013–1020; expandir por órgano a salud, seguridad y medioambiente una vez obtenidas bases, sin causalidad automática. [CV-047](casos/CV-047-derivados-pensiones-supervision.md) F1021 original y seguimiento posterior a 31/12; pago enero pendiente.
