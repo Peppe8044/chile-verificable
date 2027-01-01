@@ -1,5 +1,8 @@
 # Historial de cambios
 
+## 0.1.71 — 2027-01-01
+- CV-061 F1044–1060: 13 entradas adicionales de Rol 18.328-26 cotejadas (17/25 acumuladas); contraevidencia favorable a evaluación ambiental y concurso público, discordancia art.22/23 FIA y continuidad sanitaria en vigilancia. SAR Alto Hospicio serie municipal 2023–25, convenio 2027 pendiente; TEA Gorbea 3 oficios de fiscalización 10/12 sin respuestas registradas, contraste Ley 21.545 y cobertura histórica, hitos enero/marzo. Sin daño, infracción, dolo ni mora acreditados. S-066, fuentes, agenda, matriz y cola; 17 registros nuevos (1.060), 61 dossiers. Sin escritos ni cierres.
+
 ## 0.1.70 — 2027-01-01
 - CV-001/CV-047 F1033–37/F1042–43: requerimiento presidencial Rol 18.328-26, glosas revisión administrativa y auditoría/peritajes, contraste con despachos y sentencia de causa distinta. Admisibilidad no fondo; no se acredita dolo ni obstrucción ilícita. CV-057 F1038–40: despacho confirma fusión, ámbito y oficio anterior, sin prueba de interrupción. CV-059 F1041: aumento nominal 1,60% y glosa de implementación, sin prueba de ejecución. S-001/003/008/052/062/064, matriz, cola, fuentes y agenda actualizadas. 11 registros nuevos, 60 dossiers, 1.043 fuentes; sin cierres ni escritos.
 

@@ -399,3 +399,9 @@ Cada issue y revisión deberá enlazar fuente oficial, definir objetivo, indicar
 - CV-057 F1038–40: despacho demuestra modificación específica y criterios, oficio 29656 y no respuesta registrada; cese no probado. S-062, verificación enero.
 - CV-059 F1041: despacho +1,60% nominal y glosa 07; ejecución/prestaciones pendientes, sin daño probado. S-064.
 - CV-025: intento dirigido a Partida 09 despachada desde índice Cámara no recuperó documento; F1032 se mantiene como pista, no ley verificada. Reabrir al localizar anexo. No cierres.
+
+
+## 01/01/2027 — complemento de control constitucional, salud y probidad
+- [CV-061](casos/CV-061-control-constitucional-presupuesto-2027.md), F1044–1060: cotejo de otras 13 entradas, 17/25 acumuladas con CV-001 y CV-047; oposición ejecutiva a excepción SEIA y concurso FIA, no prueba de ejecución, delito ni intención ilícita. TC 18.328 fondo no recuperado; quedan a–d,j,q,t,u. Glosas no individualizadas requieren texto vigente.
+- SAR La Tortuga: cuentas municipales 2024 y 2025, 67.405/57.588/50.817 atenciones 2023–25, aporte mixto, cambios de red previos; no recuperado acto/horario 2027. P0 preventivo, verificar SS/municipio.
+- TEA Gorbea: F1052–55, tres oficios 10/12 y 0/3 respuestas en fichas al corte; eventuales incumplimientos, no hallazgo ni mora. F1048 Ley 21.545, F1049 86 salas en 29 SS reportadas para 2024–25; hito 31/01 g53 y marzo transitorio 3, no vencidos en 2027; F1058–59 normativa técnica previa, fecha efectiva de elaboración y operación pendientes. P0; S-066 borrador. Sin escritos, cierres, daño o dolo nuevos acreditados.

@@ -1,7 +1,7 @@
 # Chile Verificable
 **Observatorio ciudadano independiente de cumplimiento estatal y rendición de cuentas.**
 
-Corte inicial: **21 de diciembre de 2026**. Actualizado **1 de enero de 2027**. Versión 0.1.70 — investigación preliminar, abierta y no partidaria.
+Corte inicial: **21 de diciembre de 2026**. Actualizado **1 de enero de 2027**. Versión 0.1.71 — investigación preliminar, abierta y no partidaria.
 
 ## Propósito
 Contrastar obligaciones jurídicas, resultados públicos y actuaciones de las instituciones chilenas mediante evidencia verificable. Proponer correcciones y vías legales cuando existan antecedentes suficientes. Aplicar el mismo estándar a todas las administraciones y poderes del Estado.
@@ -72,6 +72,7 @@ No somos un organismo estatal, partido, tribunal ni estudio jurídico. Este repo
 | CV-058 | Salud, compras y probidad | F971–981: oficios 21237/28053 y reiteración sin respuesta visible; anexo parlamentario refiere 24 tratos directos 2023–24 por $949,1 millones (monto del grupo, no pérdida), 11/24 con respaldo insuficiente y multas 504 UTM; original IF 139/2026 no recuperado. IN29/2026 precisa procedimiento de control. | [P1 alta; verificación primaria pendiente, sin dolo acreditado](casos/CV-058-salud-antofagasta-contrataciones-seguimiento.md) |
 | CV-059 | Protección víctimas y derechos fundamentales | F982–997: decreto 343 actual acredita $170 millones de reducción en 27.02.03 (0,58% ley inicial); respuesta oficial afirma continuidad; hitos CAI/SIIVG cruzan relevo y cumplimiento posterior no verificado; proyecto 2027 no equivale a ley. F1041: despacho 2027 +1,60% nominal total vs inicial 2026; glosa 07 control de implementación. No ejecución. | [P0 preventivo; sin daño, ilegalidad ni dolo probados](casos/CV-059-proteccion-violencia-genero-implementacion.md) |
 | CV-060 | Probidad, educación y fondos locales/regionales | F998–1012: 71 entidades educativas; 38 SLEP 85,27→89,85%; adquisiciones SLEP 67,37%; 13/280 entidades vinculadas sin sitio TA, compras 52,8% entre 267 con sitio; índice 73,7→79,5 con composición distinta. Discrepancias PDF/nota universidades y denominador local 2025 documentadas. | [P1 alta; incumplimientos de publicidad, mejoras y conciliación pendiente; sin dolo](casos/CV-060-transparencia-educacion-entidades-locales.md) |
+| CV-061 | Salud, derechos, ambiente, probidad y fondos regionales | F1044–1060: 13 entradas del Rol 18.328 cotejadas (17/25 con CV-001/047); oposición ejecutiva a excepciones SEIA y concurso FIA, plazo y continuidad sanitaria impugnados. SAR La Tortuga 67.405→57.588→50.817 atenciones 2023–25, cofinanciamiento previo; horario 2027 no certificado. TEA: 86 salas/29 SS reportadas para 2024–25; 3 oficios Gorbea 10/12 sin respuesta registrada, no prueba de incumplimiento. | [P0 preventivo y P1 controles; sin dolo ni daño acreditado](casos/CV-061-control-constitucional-presupuesto-2027.md) |
 
 Los estados no equivalen a una declaración de ilegalidad. Las cifras de decretos, personas, egresos, prestaciones y denuncias se mantienen separadas.
 
@@ -90,4 +91,4 @@ Los estados no equivalen a una declaración de ilegalidad. Las cifras de decreto
 ## Compromisos
 Evidencia oficial primaria, contexto completo, fechas y unidades, derecho a réplica, rectificación visible, protección de víctimas y presunción de inocencia. Las dudas no se presentan como hechos, ni las fallas de políticas como delitos. No se publican identificadores de víctimas, fichas clínicas, domicilios ni datos personales innecesarios. Los aportes deben orientarse a obligaciones y resultados institucionales, no al hostigamiento.
 
-La investigación cubre sesenta dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
+La investigación cubre sesenta y un dossiers concretos y planifica ampliaciones. No es una auditoría exhaustiva de todos los organismos de Chile ni asesoría jurídica individual.
