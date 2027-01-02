@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.74 — 2027-01-02
+- CV-057 F1108–16: contraste A1/H 2026–27, favorable continuidad formal de asesoría y representación y ausencia de indicador directo de cobertura en ambos H; sin prueba de continuidad efectiva. Anexo DIPRES 21.07.01 y evaluación ex ante no recuperados. 
+- CV-062/CV-057: proyecto de facilitación penal anunciado 10/12/2025, presentación de guía 20/05/2026, edición junio y capacitación octubre notificada 06/11; barreras reconocidas sin diagnóstico completo ni tasas. Competencia autónoma; no sustitución de CAJ/SENADIS. Cola, matriz y S-062/067 actualizados, sin escritos ni cierres.
+
 ## 0.1.73 — 2027-01-01
 - Nuevo CV-062 (F1086–1104/06–07): Ley 21.812, origen anterior y promulgación actual, calendario de planta 221+136+239+223, reglamentos de bonos/evaluación dictados en plazos transitorios y canal interno/estructura comprobados. Contacto 24h (deber desde 2022 F1107) y metas 2027 pendientes de acreditación material; O'Higgins tres unidades locales, siete fiscales regionales reportados y línea base UGEN anterior. Ley inicial Partida 23 +15,30% nominal, glosas 02–04; no ejecución acreditada. S-067 no ingresado, matriz y cola actualizadas.
 - CV-021 F1105 oficio inicial recuperado, delimita consulta SAE/SLEP/DAEM, sin nuevo fallo ni confirmación de ejecución. CV-003 permanece abierto. No nuevos casos de dolo acreditado ni escritos.
