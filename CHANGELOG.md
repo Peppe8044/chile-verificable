@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.76 — 2027-01-02
+- CV-002 F1129–1132: crédito inicial final PPI 2026/27 +0,69% nominal; contingencias −39,73%, 29 nuevas asignaciones de dirección M$305.262.951 y conciliación de otras filas. Los Ríos 018 y 218 separadas, no inferir recorte neto ni mejora; contraste diseño DIPRES y proyecto base ajustada.
+- Glosas finales g01–03/05/08/09 con hitos de enero, marzo y abril; seguimiento de dotación, capacidad y continuidad no GRD. Glosa 04 Los Ríos 2026 pasa a g05 en 2027; no confundir con glosa 07 del SS. Anexo final GRD y 16.37.01 pendientes; no mora de nuevos controles ni dolo acreditados. Matriz, agenda, cola y S-004 actualizados; sin cierres ni escritos.
+
 ## 0.1.75 — 2027-01-02
 - CV-020 F1117–1128: línea base BGI 2025, crédito 32.02.02 inicial 2026 y despacho 2027, variación −9,23% nominal; personal −47,13%; no inferir despidos ni pérdida efectiva de cobertura. DIPRES variación −12,1% sobre base ajustada; no mezclar unidades/bases.
 - F1122 ejecución 1S2026 42,3%, frente a 39,4% reportado 1S2025 (cautela Partida 05); personal 23,0% frente a 44,2%. Deuda flotante M$134.745 explica parte del total, F1123 aumenta M$8.686; F1124–25/28 contextualizan excedibilidad y origen, no afirmar infracción ni certificar regularización final. BGI etapas exceden total por 524: no inferir duplicados sin conciliación.
