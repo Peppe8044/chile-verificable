@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.77 — 2027-01-02
+- CV-047 F1133–1143: RE1359 y Diario Oficial confirman primer hito de ajuste 13/10 anterior en cuatro días a publicidad oficial; comunicaciones directas y efecto jurídico pendientes, no ilegalidad ni dolo acreditados. Oficios Hacienda 26046/26551 originales, fichas sin respuesta registrada; contraste favorable IEF BCCh y minutas CTI previas.
+- Seguimiento S-052, agenda, cola persistente, matriz, fuentes y dossier actualizados. 11 registros nuevos, 62 dossiers y 1.143 registros de fuentes. P0 pago enero y P1 alta legalidad/supervisión. No cierres ni escritos.
+
 ## 0.1.76 — 2027-01-02
 - CV-002 F1129–1132: crédito inicial final PPI 2026/27 +0,69% nominal; contingencias −39,73%, 29 nuevas asignaciones de dirección M$305.262.951 y conciliación de otras filas. Los Ríos 018 y 218 separadas, no inferir recorte neto ni mejora; contraste diseño DIPRES y proyecto base ajustada.
 - Glosas finales g01–03/05/08/09 con hitos de enero, marzo y abril; seguimiento de dotación, capacidad y continuidad no GRD. Glosa 04 Los Ríos 2026 pasa a g05 en 2027; no confundir con glosa 07 del SS. Anexo final GRD y 16.37.01 pendientes; no mora de nuevos controles ni dolo acreditados. Matriz, agenda, cola y S-004 actualizados; sin cierres ni escritos.
