@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 0.1.75 — 2027-01-02
+- CV-020 F1117–1128: línea base BGI 2025, crédito 32.02.02 inicial 2026 y despacho 2027, variación −9,23% nominal; personal −47,13%; no inferir despidos ni pérdida efectiva de cobertura. DIPRES variación −12,1% sobre base ajustada; no mezclar unidades/bases.
+- F1122 ejecución 1S2026 42,3%, frente a 39,4% reportado 1S2025 (cautela Partida 05); personal 23,0% frente a 44,2%. Deuda flotante M$134.745 explica parte del total, F1123 aumenta M$8.686; F1124–25/28 contextualizan excedibilidad y origen, no afirmar infracción ni certificar regularización final. BGI etapas exceden total por 524: no inferir duplicados sin conciliación.
+- CV-020/CV-001: A1 continuidad y traspaso; despacho g02/03 añade rendición para víctimas sexuales, NNA, coordinación durante beneficios/ejecución y espera. Final 32.02.02 y acuses 2026 pendientes; no afirmar nueva obligación vigente sin cotejo. S-024/S-001/003 refinados; sin escritos ni cierres.
+
 ## 0.1.74 — 2027-01-02
 - CV-057 F1108–16: contraste A1/H 2026–27, favorable continuidad formal de asesoría y representación y ausencia de indicador directo de cobertura en ambos H; sin prueba de continuidad efectiva. Anexo DIPRES 21.07.01 y evaluación ex ante no recuperados. 
 - CV-062/CV-057: proyecto de facilitación penal anunciado 10/12/2025, presentación de guía 20/05/2026, edición junio y capacitación octubre notificada 06/11; barreras reconocidas sin diagnóstico completo ni tasas. Competencia autónoma; no sustitución de CAJ/SENADIS. Cola, matriz y S-062/067 actualizados, sin escritos ni cierres.
