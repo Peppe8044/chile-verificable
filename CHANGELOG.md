@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 0.1.73 — 2027-01-01
+- Nuevo CV-062 (F1086–1104/06–07): Ley 21.812, origen anterior y promulgación actual, calendario de planta 221+136+239+223, reglamentos de bonos/evaluación dictados en plazos transitorios y canal interno/estructura comprobados. Contacto 24h (deber desde 2022 F1107) y metas 2027 pendientes de acreditación material; O'Higgins tres unidades locales, siete fiscales regionales reportados y línea base UGEN anterior. Ley inicial Partida 23 +15,30% nominal, glosas 02–04; no ejecución acreditada. S-067 no ingresado, matriz y cola actualizadas.
+- CV-021 F1105 oficio inicial recuperado, delimita consulta SAE/SLEP/DAEM, sin nuevo fallo ni confirmación de ejecución. CV-003 permanece abierto. No nuevos casos de dolo acreditado ni escritos.
+
 ## 0.1.72 — 2027-01-01
 - CV-061 F1061–1085: ocho entradas restantes del petitorio del Rol 18.328, inventario 25/25 analizado, sin certificar fallo ni vigencia consolidada. Cotejo DIPRES 2027 y ley 2026, votos c/d, ley SUE y decreto 406 recién publicado. ENE misma ventana 2025/2026 y prueba numérica en RM/Valparaíso; vigencia y acceso pendientes. G07 ya contemplaba Registro, licencia y cuidado/seguros en 2026; no inferir intención. SII REX69/94 y reporte g10 31/01, distinción tributo/autorización; caletas, vialidad y cultura. Cola, matriz, seguimiento, agenda, S-066 y README actualizados, sin escritos ni nuevo dolo acreditado.
 
